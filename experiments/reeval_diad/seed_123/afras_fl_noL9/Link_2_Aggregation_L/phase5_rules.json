@@ -1,0 +1,146 @@
+[
+  {
+    "rule_id": 0,
+    "antecedents": [
+      [
+        "pkt_len_min",
+        "Low"
+      ],
+      [
+        "avg_pkt_size",
+        "Low"
+      ]
+    ],
+    "consequent": "RATE_LIMIT",
+    "consequent_action": 1,
+    "confidence": 0.6976643598615917,
+    "support": 2312,
+    "cell_id": 5
+  },
+  {
+    "rule_id": 1,
+    "antecedents": [
+      [
+        "pkt_len_min",
+        "Low"
+      ],
+      [
+        "avg_pkt_size",
+        "Low"
+      ]
+    ],
+    "consequent": "ALLOW",
+    "consequent_action": 0,
+    "confidence": 0.9890162368672397,
+    "support": 2238,
+    "cell_id": 6
+  },
+  {
+    "rule_id": 2,
+    "antecedents": [
+      [
+        "pkt_len_min",
+        "Low"
+      ],
+      [
+        "avg_pkt_size",
+        "Low"
+      ]
+    ],
+    "consequent": "BLOCK",
+    "consequent_action": 2,
+    "confidence": 1.0,
+    "support": 1429,
+    "cell_id": 34
+  },
+  {
+    "rule_id": 3,
+    "antecedents": [
+      [
+        "pkt_len_min",
+        "Low"
+      ],
+      [
+        "avg_pkt_size",
+        "Medium"
+      ]
+    ],
+    "consequent": "BLOCK",
+    "consequent_action": 2,
+    "confidence": 0.9372197309417041,
+    "support": 3490,
+    "cell_id": 35
+  },
+  {
+    "rule_id": 4,
+    "antecedents": [
+      [
+        "pkt_len_min",
+        "Medium"
+      ],
+      [
+        "avg_pkt_size",
+        "Medium"
+      ]
+    ],
+    "consequent": "BLOCK",
+    "consequent_action": 2,
+    "confidence": 0.8243243243243243,
+    "support": 148,
+    "cell_id": 41
+  },
+  {
+    "rule_id": 5,
+    "antecedents": [
+      [
+        "pkt_len_min",
+        "High"
+      ],
+      [
+        "avg_pkt_size",
+        "Medium"
+      ]
+    ],
+    "consequent": "RATE_LIMIT",
+    "consequent_action": 1,
+    "confidence": 1.0,
+    "support": 128,
+    "cell_id": 43
+  },
+  {
+    "rule_id": 6,
+    "antecedents": [
+      [
+        "pkt_len_min",
+        "High"
+      ],
+      [
+        "avg_pkt_size",
+        "High"
+      ]
+    ],
+    "consequent": "RATE_LIMIT",
+    "consequent_action": 1,
+    "confidence": 0.9960915689558906,
+    "support": 1791,
+    "cell_id": 44
+  },
+  {
+    "rule_id": 7,
+    "antecedents": [
+      [
+        "pkt_len_min",
+        "High"
+      ],
+      [
+        "avg_pkt_size",
+        "High"
+      ]
+    ],
+    "consequent": "BLOCK",
+    "consequent_action": 2,
+    "confidence": 1.0,
+    "support": 334,
+    "cell_id": 47
+  }
+]

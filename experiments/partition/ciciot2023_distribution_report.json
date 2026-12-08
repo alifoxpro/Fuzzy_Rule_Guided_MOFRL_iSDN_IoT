@@ -1,0 +1,76 @@
+{
+  "dataset": "CICIoT2023",
+  "total_lfa_rows": 46162182,
+  "severity_counts": {
+    "High": 36618684,
+    "Medium": 8090738,
+    "Low": 1452760
+  },
+  "links": {
+    "Link_1_Core": {
+      "total": 6314492,
+      "counts": {
+        "High": 4616218,
+        "Medium": 1565787,
+        "Low": 132487
+      },
+      "percentages": {
+        "High": 73.11,
+        "Medium": 24.8,
+        "Low": 2.1
+      }
+    },
+    "Link_2_Aggregation_L": {
+      "total": 5001761,
+      "counts": {
+        "High": 3692974,
+        "Medium": 1044844,
+        "Low": 263943
+      },
+      "percentages": {
+        "High": 73.83,
+        "Medium": 20.89,
+        "Low": 5.28
+      }
+    },
+    "Link_3_Aggregation_R": {
+      "total": 4252343,
+      "counts": {
+        "High": 923243,
+        "Medium": 3131071,
+        "Low": 198029
+      },
+      "percentages": {
+        "High": 21.71,
+        "Medium": 73.63,
+        "Low": 4.66
+      }
+    },
+    "Link_4_Edge_L": {
+      "total": 1773077,
+      "counts": {
+        "High": 461621,
+        "Medium": 783185,
+        "Low": 528271
+      },
+      "percentages": {
+        "High": 26.04,
+        "Medium": 44.17,
+        "Low": 29.79
+      }
+    },
+    "Link_5_Edge_R": {
+      "total": 3742368,
+      "counts": {
+        "High": 1846487,
+        "Medium": 1565851,
+        "Low": 330030
+      },
+      "percentages": {
+        "High": 49.34,
+        "Medium": 41.84,
+        "Low": 8.82
+      }
+    }
+  }
+}

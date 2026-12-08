@@ -7,3 +7,7 @@ mamba_cache/
 round_ckpts/
 *.bak_*
 results_reviewer/
+
+# processed dataset windows (derived from the public datasets; rebuild with scripts/reeval_*/build_dataset*.py)
+experiments/reeval_*/data/*.npz
+experiments/**/afras_fl*/**/phase[123]_*.npz

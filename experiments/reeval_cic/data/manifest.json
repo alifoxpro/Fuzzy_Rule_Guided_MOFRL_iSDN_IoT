@@ -1,0 +1,8002 @@
+{
+ "files": [
+  {
+   "file": "part-00064-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 476,
+     "DDoS-UDP_Flood": 323,
+     "DDoS-TCP_Flood": 277,
+     "DDoS-RSTFINFlood": 243,
+     "DDoS-SynonymousIP_Flood": 221,
+     "DDoS-PSHACK_Flood": 217,
+     "DDoS-SYN_Flood": 216,
+     "Mirai-udpplain": 53,
+     "Mirai-greeth_flood": 51,
+     "Mirai-greip_flood": 47,
+     "DDoS-ICMP_Fragmentation": 36,
+     "DDoS-ACK_Fragmentation": 23,
+     "DDoS-UDP_Fragmentation": 14,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 876,
+     "DoS-TCP_Flood": 718,
+     "DoS-SYN_Flood": 587,
+     "DoS-HTTP_Flood": 19
+    },
+    "2": {
+     "BenignTraffic": 1626,
+     "Recon-HostDiscovery": 230,
+     "Recon-OSScan": 146,
+     "Recon-PortScan": 133,
+     "VulnerabilityScan": 62,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00109-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 454,
+     "DDoS-UDP_Flood": 334,
+     "DDoS-RSTFINFlood": 247,
+     "DDoS-PSHACK_Flood": 244,
+     "DDoS-TCP_Flood": 242,
+     "DDoS-SYN_Flood": 230,
+     "DDoS-SynonymousIP_Flood": 229,
+     "Mirai-greeth_flood": 60,
+     "Mirai-udpplain": 55,
+     "Mirai-greip_flood": 46,
+     "DDoS-ICMP_Fragmentation": 28,
+     "DDoS-UDP_Fragmentation": 17,
+     "DDoS-ACK_Fragmentation": 13,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 902,
+     "DoS-TCP_Flood": 703,
+     "DoS-SYN_Flood": 581,
+     "DoS-HTTP_Flood": 14
+    },
+    "2": {
+     "BenignTraffic": 1649,
+     "Recon-HostDiscovery": 188,
+     "Recon-OSScan": 163,
+     "Recon-PortScan": 132,
+     "VulnerabilityScan": 62,
+     "Recon-PingSweep": 6
+    }
+   }
+  },
+  {
+   "file": "part-00001-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 440,
+     "DDoS-UDP_Flood": 352,
+     "DDoS-TCP_Flood": 263,
+     "DDoS-PSHACK_Flood": 246,
+     "DDoS-RSTFINFlood": 241,
+     "DDoS-SYN_Flood": 219,
+     "DDoS-SynonymousIP_Flood": 219,
+     "Mirai-greeth_flood": 61,
+     "Mirai-udpplain": 48,
+     "Mirai-greip_flood": 43,
+     "DDoS-ICMP_Fragmentation": 33,
+     "DDoS-ACK_Fragmentation": 19,
+     "DDoS-UDP_Fragmentation": 14,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 924,
+     "DoS-TCP_Flood": 700,
+     "DoS-SYN_Flood": 554,
+     "DoS-HTTP_Flood": 22
+    },
+    "2": {
+     "BenignTraffic": 1697,
+     "Recon-HostDiscovery": 218,
+     "Recon-OSScan": 120,
+     "Recon-PortScan": 119,
+     "VulnerabilityScan": 40,
+     "Recon-PingSweep": 6
+    }
+   }
+  },
+  {
+   "file": "part-00055-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 424,
+     "DDoS-UDP_Flood": 336,
+     "DDoS-RSTFINFlood": 263,
+     "DDoS-TCP_Flood": 258,
+     "DDoS-SYN_Flood": 251,
+     "DDoS-PSHACK_Flood": 250,
+     "DDoS-SynonymousIP_Flood": 221,
+     "Mirai-greeth_flood": 56,
+     "Mirai-greip_flood": 48,
+     "Mirai-udpplain": 45,
+     "DDoS-ICMP_Fragmentation": 16,
+     "DDoS-UDP_Fragmentation": 15,
+     "DDoS-ACK_Fragmentation": 14,
+     "DDoS-SlowLoris": 2,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 907,
+     "DoS-TCP_Flood": 710,
+     "DoS-SYN_Flood": 558,
+     "DoS-HTTP_Flood": 25
+    },
+    "2": {
+     "BenignTraffic": 1645,
+     "Recon-HostDiscovery": 224,
+     "Recon-OSScan": 134,
+     "Recon-PortScan": 122,
+     "VulnerabilityScan": 70,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00066-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 442,
+     "DDoS-UDP_Flood": 321,
+     "DDoS-PSHACK_Flood": 267,
+     "DDoS-SYN_Flood": 263,
+     "DDoS-TCP_Flood": 252,
+     "DDoS-RSTFINFlood": 226,
+     "DDoS-SynonymousIP_Flood": 214,
+     "Mirai-greeth_flood": 55,
+     "Mirai-greip_flood": 42,
+     "Mirai-udpplain": 39,
+     "DDoS-ICMP_Fragmentation": 29,
+     "DDoS-ACK_Fragmentation": 25,
+     "DDoS-UDP_Fragmentation": 21,
+     "DDoS-HTTP_Flood": 4
+    },
+    "1": {
+     "DoS-UDP_Flood": 921,
+     "DoS-TCP_Flood": 731,
+     "DoS-SYN_Flood": 526,
+     "DoS-HTTP_Flood": 22
+    },
+    "2": {
+     "BenignTraffic": 1684,
+     "Recon-HostDiscovery": 196,
+     "Recon-OSScan": 152,
+     "Recon-PortScan": 117,
+     "VulnerabilityScan": 49,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00160-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 407,
+     "DDoS-UDP_Flood": 329,
+     "DDoS-TCP_Flood": 272,
+     "DDoS-PSHACK_Flood": 269,
+     "DDoS-SYN_Flood": 264,
+     "DDoS-RSTFINFlood": 231,
+     "DDoS-SynonymousIP_Flood": 207,
+     "Mirai-udpplain": 53,
+     "Mirai-greip_flood": 49,
+     "Mirai-greeth_flood": 49,
+     "DDoS-ICMP_Fragmentation": 28,
+     "DDoS-UDP_Fragmentation": 21,
+     "DDoS-ACK_Fragmentation": 19,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 897,
+     "DoS-TCP_Flood": 750,
+     "DoS-SYN_Flood": 532,
+     "DoS-HTTP_Flood": 21
+    },
+    "2": {
+     "BenignTraffic": 1659,
+     "Recon-HostDiscovery": 196,
+     "Recon-PortScan": 143,
+     "Recon-OSScan": 136,
+     "VulnerabilityScan": 65,
+     "Recon-PingSweep": 1
+    }
+   }
+  },
+  {
+   "file": "part-00006-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 433,
+     "DDoS-UDP_Flood": 310,
+     "DDoS-RSTFINFlood": 265,
+     "DDoS-SYN_Flood": 264,
+     "DDoS-TCP_Flood": 256,
+     "DDoS-PSHACK_Flood": 236,
+     "DDoS-SynonymousIP_Flood": 193,
+     "Mirai-greeth_flood": 68,
+     "Mirai-udpplain": 68,
+     "Mirai-greip_flood": 45,
+     "DDoS-ICMP_Fragmentation": 23,
+     "DDoS-ACK_Fragmentation": 22,
+     "DDoS-UDP_Fragmentation": 17
+    },
+    "1": {
+     "DoS-UDP_Flood": 885,
+     "DoS-TCP_Flood": 697,
+     "DoS-SYN_Flood": 588,
+     "DoS-HTTP_Flood": 30
+    },
+    "2": {
+     "BenignTraffic": 1688,
+     "Recon-HostDiscovery": 178,
+     "Recon-OSScan": 145,
+     "Recon-PortScan": 127,
+     "VulnerabilityScan": 57,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00042-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 446,
+     "DDoS-UDP_Flood": 327,
+     "DDoS-TCP_Flood": 259,
+     "DDoS-PSHACK_Flood": 252,
+     "DDoS-SYN_Flood": 251,
+     "DDoS-RSTFINFlood": 229,
+     "DDoS-SynonymousIP_Flood": 214,
+     "Mirai-greeth_flood": 75,
+     "Mirai-udpplain": 52,
+     "Mirai-greip_flood": 36,
+     "DDoS-ICMP_Fragmentation": 24,
+     "DDoS-UDP_Fragmentation": 15,
+     "DDoS-ACK_Fragmentation": 14,
+     "DDoS-HTTP_Flood": 3,
+     "DDoS-SlowLoris": 3
+    },
+    "1": {
+     "DoS-UDP_Flood": 893,
+     "DoS-TCP_Flood": 738,
+     "DoS-SYN_Flood": 545,
+     "DoS-HTTP_Flood": 24
+    },
+    "2": {
+     "BenignTraffic": 1678,
+     "Recon-HostDiscovery": 182,
+     "Recon-PortScan": 140,
+     "Recon-OSScan": 137,
+     "VulnerabilityScan": 54,
+     "Recon-PingSweep": 9
+    }
+   }
+  },
+  {
+   "file": "part-00126-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 459,
+     "DDoS-UDP_Flood": 335,
+     "DDoS-PSHACK_Flood": 270,
+     "DDoS-TCP_Flood": 256,
+     "DDoS-SYN_Flood": 235,
+     "DDoS-RSTFINFlood": 234,
+     "DDoS-SynonymousIP_Flood": 202,
+     "Mirai-greeth_flood": 61,
+     "Mirai-udpplain": 55,
+     "Mirai-greip_flood": 34,
+     "DDoS-ICMP_Fragmentation": 22,
+     "DDoS-ACK_Fragmentation": 20,
+     "DDoS-UDP_Fragmentation": 13,
+     "DDoS-SlowLoris": 4
+    },
+    "1": {
+     "DoS-UDP_Flood": 930,
+     "DoS-TCP_Flood": 692,
+     "DoS-SYN_Flood": 559,
+     "DoS-HTTP_Flood": 19
+    },
+    "2": {
+     "BenignTraffic": 1658,
+     "Recon-HostDiscovery": 196,
+     "Recon-OSScan": 164,
+     "Recon-PortScan": 116,
+     "VulnerabilityScan": 64,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00127-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 440,
+     "DDoS-UDP_Flood": 310,
+     "DDoS-PSHACK_Flood": 274,
+     "DDoS-RSTFINFlood": 260,
+     "DDoS-TCP_Flood": 258,
+     "DDoS-SYN_Flood": 228,
+     "DDoS-SynonymousIP_Flood": 200,
+     "Mirai-greeth_flood": 74,
+     "Mirai-udpplain": 49,
+     "Mirai-greip_flood": 38,
+     "DDoS-ICMP_Fragmentation": 24,
+     "DDoS-ACK_Fragmentation": 21,
+     "DDoS-UDP_Fragmentation": 20,
+     "DDoS-SlowLoris": 3,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 885,
+     "DoS-TCP_Flood": 717,
+     "DoS-SYN_Flood": 585,
+     "DoS-HTTP_Flood": 13
+    },
+    "2": {
+     "BenignTraffic": 1644,
+     "Recon-HostDiscovery": 208,
+     "Recon-OSScan": 142,
+     "Recon-PortScan": 141,
+     "VulnerabilityScan": 62,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00020-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 433,
+     "DDoS-UDP_Flood": 313,
+     "DDoS-TCP_Flood": 275,
+     "DDoS-RSTFINFlood": 249,
+     "DDoS-SYN_Flood": 245,
+     "DDoS-PSHACK_Flood": 238,
+     "DDoS-SynonymousIP_Flood": 217,
+     "Mirai-udpplain": 64,
+     "Mirai-greeth_flood": 62,
+     "Mirai-greip_flood": 42,
+     "DDoS-ICMP_Fragmentation": 24,
+     "DDoS-UDP_Fragmentation": 22,
+     "DDoS-ACK_Fragmentation": 15,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 922,
+     "DoS-TCP_Flood": 707,
+     "DoS-SYN_Flood": 552,
+     "DoS-HTTP_Flood": 19
+    },
+    "2": {
+     "BenignTraffic": 1692,
+     "Recon-HostDiscovery": 193,
+     "Recon-OSScan": 140,
+     "Recon-PortScan": 116,
+     "VulnerabilityScan": 57,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00134-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 446,
+     "DDoS-UDP_Flood": 304,
+     "DDoS-SYN_Flood": 270,
+     "DDoS-RSTFINFlood": 248,
+     "DDoS-TCP_Flood": 246,
+     "DDoS-PSHACK_Flood": 234,
+     "DDoS-SynonymousIP_Flood": 221,
+     "Mirai-greeth_flood": 65,
+     "Mirai-greip_flood": 57,
+     "Mirai-udpplain": 48,
+     "DDoS-ICMP_Fragmentation": 25,
+     "DDoS-UDP_Fragmentation": 17,
+     "DDoS-ACK_Fragmentation": 13,
+     "DDoS-SlowLoris": 5,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 876,
+     "DoS-TCP_Flood": 754,
+     "DoS-SYN_Flood": 556,
+     "DoS-HTTP_Flood": 14
+    },
+    "2": {
+     "BenignTraffic": 1679,
+     "Recon-HostDiscovery": 211,
+     "Recon-PortScan": 132,
+     "Recon-OSScan": 125,
+     "VulnerabilityScan": 49,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00037-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 444,
+     "DDoS-UDP_Flood": 326,
+     "DDoS-TCP_Flood": 307,
+     "DDoS-RSTFINFlood": 236,
+     "DDoS-PSHACK_Flood": 231,
+     "DDoS-SynonymousIP_Flood": 226,
+     "DDoS-SYN_Flood": 214,
+     "Mirai-udpplain": 58,
+     "Mirai-greeth_flood": 58,
+     "Mirai-greip_flood": 36,
+     "DDoS-ICMP_Fragmentation": 31,
+     "DDoS-UDP_Fragmentation": 18,
+     "DDoS-ACK_Fragmentation": 13,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 884,
+     "DoS-TCP_Flood": 779,
+     "DoS-SYN_Flood": 518,
+     "DoS-HTTP_Flood": 19
+    },
+    "2": {
+     "BenignTraffic": 1679,
+     "Recon-HostDiscovery": 183,
+     "Recon-PortScan": 145,
+     "Recon-OSScan": 131,
+     "VulnerabilityScan": 60,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00032-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 411,
+     "DDoS-UDP_Flood": 312,
+     "DDoS-RSTFINFlood": 259,
+     "DDoS-TCP_Flood": 258,
+     "DDoS-SYN_Flood": 251,
+     "DDoS-PSHACK_Flood": 250,
+     "DDoS-SynonymousIP_Flood": 228,
+     "Mirai-greeth_flood": 69,
+     "Mirai-greip_flood": 46,
+     "Mirai-udpplain": 42,
+     "DDoS-ICMP_Fragmentation": 35,
+     "DDoS-ACK_Fragmentation": 22,
+     "DDoS-UDP_Fragmentation": 13,
+     "DDoS-HTTP_Flood": 3,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 866,
+     "DoS-TCP_Flood": 755,
+     "DoS-SYN_Flood": 559,
+     "DoS-HTTP_Flood": 20
+    },
+    "2": {
+     "BenignTraffic": 1697,
+     "Recon-HostDiscovery": 181,
+     "Recon-OSScan": 134,
+     "Recon-PortScan": 111,
+     "VulnerabilityScan": 73,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00148-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 414,
+     "DDoS-UDP_Flood": 327,
+     "DDoS-TCP_Flood": 304,
+     "DDoS-PSHACK_Flood": 260,
+     "DDoS-SYN_Flood": 240,
+     "DDoS-RSTFINFlood": 236,
+     "DDoS-SynonymousIP_Flood": 200,
+     "Mirai-udpplain": 52,
+     "Mirai-greeth_flood": 49,
+     "Mirai-greip_flood": 45,
+     "DDoS-ICMP_Fragmentation": 34,
+     "DDoS-ACK_Fragmentation": 21,
+     "DDoS-UDP_Fragmentation": 16,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 865,
+     "DoS-TCP_Flood": 741,
+     "DoS-SYN_Flood": 576,
+     "DoS-HTTP_Flood": 18
+    },
+    "2": {
+     "BenignTraffic": 1686,
+     "Recon-HostDiscovery": 205,
+     "Recon-OSScan": 157,
+     "Recon-PortScan": 104,
+     "VulnerabilityScan": 44,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00168-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 440,
+     "DDoS-UDP_Flood": 325,
+     "DDoS-TCP_Flood": 267,
+     "DDoS-PSHACK_Flood": 256,
+     "DDoS-RSTFINFlood": 240,
+     "DDoS-SYN_Flood": 232,
+     "DDoS-SynonymousIP_Flood": 226,
+     "Mirai-greeth_flood": 54,
+     "Mirai-udpplain": 52,
+     "Mirai-greip_flood": 36,
+     "DDoS-ICMP_Fragmentation": 34,
+     "DDoS-ACK_Fragmentation": 22,
+     "DDoS-UDP_Fragmentation": 12,
+     "DDoS-SlowLoris": 3,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 899,
+     "DoS-TCP_Flood": 717,
+     "DoS-SYN_Flood": 564,
+     "DoS-HTTP_Flood": 20
+    },
+    "2": {
+     "BenignTraffic": 1675,
+     "Recon-HostDiscovery": 186,
+     "Recon-OSScan": 140,
+     "Recon-PortScan": 133,
+     "VulnerabilityScan": 62,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00119-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 419,
+     "DDoS-UDP_Flood": 327,
+     "DDoS-RSTFINFlood": 272,
+     "DDoS-PSHACK_Flood": 261,
+     "DDoS-TCP_Flood": 247,
+     "DDoS-SYN_Flood": 228,
+     "DDoS-SynonymousIP_Flood": 217,
+     "Mirai-greeth_flood": 61,
+     "Mirai-udpplain": 57,
+     "Mirai-greip_flood": 45,
+     "DDoS-ICMP_Fragmentation": 27,
+     "DDoS-ACK_Fragmentation": 21,
+     "DDoS-UDP_Fragmentation": 15,
+     "DDoS-SlowLoris": 3
+    },
+    "1": {
+     "DoS-UDP_Flood": 922,
+     "DoS-TCP_Flood": 724,
+     "DoS-SYN_Flood": 532,
+     "DoS-HTTP_Flood": 22
+    },
+    "2": {
+     "BenignTraffic": 1678,
+     "Recon-HostDiscovery": 195,
+     "Recon-OSScan": 144,
+     "Recon-PortScan": 126,
+     "VulnerabilityScan": 54,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00080-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 442,
+     "DDoS-UDP_Flood": 337,
+     "DDoS-TCP_Flood": 271,
+     "DDoS-PSHACK_Flood": 266,
+     "DDoS-SYN_Flood": 248,
+     "DDoS-RSTFINFlood": 246,
+     "DDoS-SynonymousIP_Flood": 186,
+     "Mirai-greeth_flood": 51,
+     "Mirai-udpplain": 45,
+     "Mirai-greip_flood": 41,
+     "DDoS-ICMP_Fragmentation": 28,
+     "DDoS-UDP_Fragmentation": 20,
+     "DDoS-ACK_Fragmentation": 15,
+     "DDoS-HTTP_Flood": 3,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 958,
+     "DoS-TCP_Flood": 669,
+     "DoS-SYN_Flood": 555,
+     "DoS-HTTP_Flood": 18
+    },
+    "2": {
+     "BenignTraffic": 1695,
+     "Recon-HostDiscovery": 186,
+     "Recon-OSScan": 162,
+     "Recon-PortScan": 107,
+     "VulnerabilityScan": 46,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00033-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 449,
+     "DDoS-UDP_Flood": 303,
+     "DDoS-PSHACK_Flood": 271,
+     "DDoS-TCP_Flood": 255,
+     "DDoS-RSTFINFlood": 244,
+     "DDoS-SYN_Flood": 242,
+     "DDoS-SynonymousIP_Flood": 213,
+     "Mirai-udpplain": 63,
+     "Mirai-greeth_flood": 58,
+     "Mirai-greip_flood": 38,
+     "DDoS-ICMP_Fragmentation": 27,
+     "DDoS-ACK_Fragmentation": 17,
+     "DDoS-UDP_Fragmentation": 16,
+     "DDoS-HTTP_Flood": 3,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 890,
+     "DoS-TCP_Flood": 734,
+     "DoS-SYN_Flood": 548,
+     "DoS-HTTP_Flood": 28
+    },
+    "2": {
+     "BenignTraffic": 1660,
+     "Recon-HostDiscovery": 209,
+     "Recon-OSScan": 141,
+     "Recon-PortScan": 124,
+     "VulnerabilityScan": 62,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00113-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 406,
+     "DDoS-UDP_Flood": 320,
+     "DDoS-TCP_Flood": 282,
+     "DDoS-SYN_Flood": 260,
+     "DDoS-RSTFINFlood": 253,
+     "DDoS-SynonymousIP_Flood": 246,
+     "DDoS-PSHACK_Flood": 230,
+     "Mirai-greeth_flood": 59,
+     "Mirai-udpplain": 56,
+     "Mirai-greip_flood": 31,
+     "DDoS-ICMP_Fragmentation": 26,
+     "DDoS-UDP_Fragmentation": 18,
+     "DDoS-ACK_Fragmentation": 12,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 903,
+     "DoS-TCP_Flood": 704,
+     "DoS-SYN_Flood": 568,
+     "DoS-HTTP_Flood": 25
+    },
+    "2": {
+     "BenignTraffic": 1657,
+     "Recon-HostDiscovery": 211,
+     "Recon-OSScan": 155,
+     "Recon-PortScan": 126,
+     "VulnerabilityScan": 48,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00075-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 455,
+     "DDoS-UDP_Flood": 322,
+     "DDoS-TCP_Flood": 295,
+     "DDoS-RSTFINFlood": 243,
+     "DDoS-PSHACK_Flood": 237,
+     "DDoS-SYN_Flood": 231,
+     "DDoS-SynonymousIP_Flood": 202,
+     "Mirai-greeth_flood": 56,
+     "Mirai-greip_flood": 51,
+     "Mirai-udpplain": 49,
+     "DDoS-ACK_Fragmentation": 26,
+     "DDoS-ICMP_Fragmentation": 25,
+     "DDoS-UDP_Fragmentation": 6,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 905,
+     "DoS-TCP_Flood": 729,
+     "DoS-SYN_Flood": 542,
+     "DoS-HTTP_Flood": 24
+    },
+    "2": {
+     "BenignTraffic": 1664,
+     "Recon-HostDiscovery": 189,
+     "Recon-PortScan": 163,
+     "Recon-OSScan": 134,
+     "VulnerabilityScan": 47,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00151-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 435,
+     "DDoS-UDP_Flood": 336,
+     "DDoS-TCP_Flood": 273,
+     "DDoS-PSHACK_Flood": 252,
+     "DDoS-SYN_Flood": 245,
+     "DDoS-RSTFINFlood": 230,
+     "DDoS-SynonymousIP_Flood": 214,
+     "Mirai-greeth_flood": 65,
+     "Mirai-udpplain": 55,
+     "Mirai-greip_flood": 34,
+     "DDoS-UDP_Fragmentation": 24,
+     "DDoS-ICMP_Fragmentation": 23,
+     "DDoS-ACK_Fragmentation": 14
+    },
+    "1": {
+     "DoS-UDP_Flood": 927,
+     "DoS-TCP_Flood": 712,
+     "DoS-SYN_Flood": 541,
+     "DoS-HTTP_Flood": 20
+    },
+    "2": {
+     "BenignTraffic": 1714,
+     "Recon-HostDiscovery": 194,
+     "Recon-PortScan": 120,
+     "Recon-OSScan": 115,
+     "VulnerabilityScan": 56,
+     "Recon-PingSweep": 1
+    }
+   }
+  },
+  {
+   "file": "part-00052-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 427,
+     "DDoS-UDP_Flood": 343,
+     "DDoS-TCP_Flood": 289,
+     "DDoS-RSTFINFlood": 268,
+     "DDoS-PSHACK_Flood": 238,
+     "DDoS-SYN_Flood": 227,
+     "DDoS-SynonymousIP_Flood": 215,
+     "Mirai-greeth_flood": 61,
+     "Mirai-udpplain": 54,
+     "Mirai-greip_flood": 41,
+     "DDoS-UDP_Fragmentation": 16,
+     "DDoS-ICMP_Fragmentation": 14,
+     "DDoS-ACK_Fragmentation": 7
+    },
+    "1": {
+     "DoS-UDP_Flood": 948,
+     "DoS-TCP_Flood": 711,
+     "DoS-SYN_Flood": 525,
+     "DoS-HTTP_Flood": 16
+    },
+    "2": {
+     "BenignTraffic": 1678,
+     "Recon-HostDiscovery": 192,
+     "Recon-PortScan": 145,
+     "Recon-OSScan": 139,
+     "VulnerabilityScan": 44,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00121-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 419,
+     "DDoS-UDP_Flood": 313,
+     "DDoS-TCP_Flood": 300,
+     "DDoS-PSHACK_Flood": 254,
+     "DDoS-SYN_Flood": 228,
+     "DDoS-RSTFINFlood": 216,
+     "DDoS-SynonymousIP_Flood": 214,
+     "Mirai-greip_flood": 68,
+     "Mirai-udpplain": 55,
+     "Mirai-greeth_flood": 47,
+     "DDoS-ICMP_Fragmentation": 30,
+     "DDoS-UDP_Fragmentation": 27,
+     "DDoS-ACK_Fragmentation": 24,
+     "DDoS-HTTP_Flood": 3,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 878,
+     "DoS-TCP_Flood": 764,
+     "DoS-SYN_Flood": 539,
+     "DoS-HTTP_Flood": 19
+    },
+    "2": {
+     "BenignTraffic": 1699,
+     "Recon-HostDiscovery": 171,
+     "Recon-OSScan": 158,
+     "Recon-PortScan": 117,
+     "VulnerabilityScan": 50,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00000-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 413,
+     "DDoS-UDP_Flood": 336,
+     "DDoS-TCP_Flood": 290,
+     "DDoS-PSHACK_Flood": 263,
+     "DDoS-RSTFINFlood": 247,
+     "DDoS-SynonymousIP_Flood": 234,
+     "DDoS-SYN_Flood": 208,
+     "Mirai-greeth_flood": 65,
+     "Mirai-udpplain": 51,
+     "DDoS-ICMP_Fragmentation": 26,
+     "Mirai-greip_flood": 25,
+     "DDoS-UDP_Fragmentation": 20,
+     "DDoS-ACK_Fragmentation": 18,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 889,
+     "DoS-TCP_Flood": 731,
+     "DoS-SYN_Flood": 558,
+     "DoS-HTTP_Flood": 22
+    },
+    "2": {
+     "BenignTraffic": 1643,
+     "Recon-HostDiscovery": 219,
+     "Recon-OSScan": 152,
+     "Recon-PortScan": 122,
+     "VulnerabilityScan": 63,
+     "Recon-PingSweep": 1
+    }
+   }
+  },
+  {
+   "file": "part-00103-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 386,
+     "DDoS-UDP_Flood": 320,
+     "DDoS-TCP_Flood": 280,
+     "DDoS-PSHACK_Flood": 256,
+     "DDoS-SYN_Flood": 251,
+     "DDoS-SynonymousIP_Flood": 241,
+     "DDoS-RSTFINFlood": 236,
+     "Mirai-greeth_flood": 68,
+     "Mirai-udpplain": 56,
+     "Mirai-greip_flood": 43,
+     "DDoS-ICMP_Fragmentation": 30,
+     "DDoS-UDP_Fragmentation": 16,
+     "DDoS-ACK_Fragmentation": 14,
+     "DDoS-SlowLoris": 2,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 887,
+     "DoS-TCP_Flood": 725,
+     "DoS-SYN_Flood": 565,
+     "DoS-HTTP_Flood": 23
+    },
+    "2": {
+     "BenignTraffic": 1648,
+     "Recon-HostDiscovery": 223,
+     "Recon-OSScan": 152,
+     "Recon-PortScan": 116,
+     "VulnerabilityScan": 58,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00091-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 458,
+     "DDoS-UDP_Flood": 339,
+     "DDoS-RSTFINFlood": 268,
+     "DDoS-TCP_Flood": 237,
+     "DDoS-SYN_Flood": 236,
+     "DDoS-SynonymousIP_Flood": 226,
+     "DDoS-PSHACK_Flood": 222,
+     "Mirai-greeth_flood": 62,
+     "Mirai-greip_flood": 50,
+     "Mirai-udpplain": 48,
+     "DDoS-ICMP_Fragmentation": 20,
+     "DDoS-ACK_Fragmentation": 16,
+     "DDoS-UDP_Fragmentation": 13,
+     "DDoS-HTTP_Flood": 3,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 928,
+     "DoS-TCP_Flood": 723,
+     "DoS-SYN_Flood": 534,
+     "DoS-HTTP_Flood": 15
+    },
+    "2": {
+     "BenignTraffic": 1628,
+     "Recon-HostDiscovery": 208,
+     "Recon-OSScan": 156,
+     "Recon-PortScan": 138,
+     "VulnerabilityScan": 67,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00102-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 431,
+     "DDoS-UDP_Flood": 344,
+     "DDoS-TCP_Flood": 286,
+     "DDoS-RSTFINFlood": 247,
+     "DDoS-PSHACK_Flood": 241,
+     "DDoS-SynonymousIP_Flood": 221,
+     "DDoS-SYN_Flood": 220,
+     "Mirai-udpplain": 55,
+     "Mirai-greip_flood": 50,
+     "Mirai-greeth_flood": 48,
+     "DDoS-ICMP_Fragmentation": 24,
+     "DDoS-ACK_Fragmentation": 21,
+     "DDoS-UDP_Fragmentation": 10,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 905,
+     "DoS-TCP_Flood": 704,
+     "DoS-SYN_Flood": 573,
+     "DoS-HTTP_Flood": 18
+    },
+    "2": {
+     "BenignTraffic": 1654,
+     "Recon-HostDiscovery": 214,
+     "Recon-OSScan": 150,
+     "Recon-PortScan": 124,
+     "VulnerabilityScan": 58
+    }
+   }
+  },
+  {
+   "file": "part-00004-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 467,
+     "DDoS-UDP_Flood": 325,
+     "DDoS-TCP_Flood": 261,
+     "DDoS-PSHACK_Flood": 238,
+     "DDoS-SYN_Flood": 238,
+     "DDoS-RSTFINFlood": 232,
+     "DDoS-SynonymousIP_Flood": 210,
+     "Mirai-greeth_flood": 54,
+     "Mirai-udpplain": 52,
+     "Mirai-greip_flood": 48,
+     "DDoS-ICMP_Fragmentation": 30,
+     "DDoS-UDP_Fragmentation": 22,
+     "DDoS-ACK_Fragmentation": 21,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 940,
+     "DoS-TCP_Flood": 680,
+     "DoS-SYN_Flood": 560,
+     "DoS-HTTP_Flood": 20
+    },
+    "2": {
+     "BenignTraffic": 1665,
+     "Recon-HostDiscovery": 200,
+     "Recon-OSScan": 144,
+     "Recon-PortScan": 133,
+     "VulnerabilityScan": 54,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00045-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 391,
+     "DDoS-UDP_Flood": 338,
+     "DDoS-SYN_Flood": 260,
+     "DDoS-PSHACK_Flood": 257,
+     "DDoS-RSTFINFlood": 252,
+     "DDoS-TCP_Flood": 247,
+     "DDoS-SynonymousIP_Flood": 239,
+     "Mirai-greeth_flood": 55,
+     "Mirai-udpplain": 53,
+     "Mirai-greip_flood": 43,
+     "DDoS-ICMP_Fragmentation": 29,
+     "DDoS-ACK_Fragmentation": 19,
+     "DDoS-UDP_Fragmentation": 14,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 901,
+     "DoS-TCP_Flood": 755,
+     "DoS-SYN_Flood": 527,
+     "DoS-HTTP_Flood": 17
+    },
+    "2": {
+     "BenignTraffic": 1669,
+     "Recon-HostDiscovery": 188,
+     "Recon-OSScan": 148,
+     "Recon-PortScan": 129,
+     "VulnerabilityScan": 65,
+     "Recon-PingSweep": 1
+    }
+   }
+  },
+  {
+   "file": "part-00096-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 408,
+     "DDoS-UDP_Flood": 334,
+     "DDoS-TCP_Flood": 259,
+     "DDoS-SYN_Flood": 257,
+     "DDoS-PSHACK_Flood": 256,
+     "DDoS-RSTFINFlood": 233,
+     "DDoS-SynonymousIP_Flood": 232,
+     "Mirai-udpplain": 66,
+     "Mirai-greeth_flood": 55,
+     "Mirai-greip_flood": 40,
+     "DDoS-ICMP_Fragmentation": 26,
+     "DDoS-UDP_Fragmentation": 23,
+     "DDoS-ACK_Fragmentation": 10,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 898,
+     "DoS-TCP_Flood": 744,
+     "DoS-SYN_Flood": 545,
+     "DoS-HTTP_Flood": 13
+    },
+    "2": {
+     "BenignTraffic": 1668,
+     "Recon-HostDiscovery": 210,
+     "Recon-OSScan": 148,
+     "Recon-PortScan": 127,
+     "VulnerabilityScan": 45,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00084-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 407,
+     "DDoS-UDP_Flood": 315,
+     "DDoS-PSHACK_Flood": 294,
+     "DDoS-RSTFINFlood": 249,
+     "DDoS-TCP_Flood": 245,
+     "DDoS-SYN_Flood": 241,
+     "DDoS-SynonymousIP_Flood": 191,
+     "Mirai-greeth_flood": 65,
+     "Mirai-udpplain": 60,
+     "Mirai-greip_flood": 59,
+     "DDoS-ICMP_Fragmentation": 31,
+     "DDoS-UDP_Fragmentation": 23,
+     "DDoS-ACK_Fragmentation": 16,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 882,
+     "DoS-TCP_Flood": 754,
+     "DoS-SYN_Flood": 536,
+     "DoS-HTTP_Flood": 28
+    },
+    "2": {
+     "BenignTraffic": 1622,
+     "Recon-HostDiscovery": 224,
+     "Recon-OSScan": 151,
+     "Recon-PortScan": 140,
+     "VulnerabilityScan": 59,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00159-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 402,
+     "DDoS-UDP_Flood": 353,
+     "DDoS-TCP_Flood": 285,
+     "DDoS-PSHACK_Flood": 249,
+     "DDoS-SYN_Flood": 235,
+     "DDoS-RSTFINFlood": 233,
+     "DDoS-SynonymousIP_Flood": 201,
+     "Mirai-greeth_flood": 61,
+     "Mirai-udpplain": 58,
+     "Mirai-greip_flood": 52,
+     "DDoS-ICMP_Fragmentation": 25,
+     "DDoS-ACK_Fragmentation": 22,
+     "DDoS-UDP_Fragmentation": 20,
+     "DDoS-SlowLoris": 2,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 889,
+     "DoS-TCP_Flood": 714,
+     "DoS-SYN_Flood": 569,
+     "DoS-HTTP_Flood": 28
+    },
+    "2": {
+     "BenignTraffic": 1681,
+     "Recon-HostDiscovery": 210,
+     "Recon-OSScan": 141,
+     "Recon-PortScan": 108,
+     "VulnerabilityScan": 56,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00128-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 440,
+     "DDoS-UDP_Flood": 310,
+     "DDoS-SYN_Flood": 263,
+     "DDoS-PSHACK_Flood": 262,
+     "DDoS-TCP_Flood": 250,
+     "DDoS-RSTFINFlood": 235,
+     "DDoS-SynonymousIP_Flood": 228,
+     "Mirai-udpplain": 56,
+     "Mirai-greip_flood": 46,
+     "Mirai-greeth_flood": 42,
+     "DDoS-ICMP_Fragmentation": 25,
+     "DDoS-ACK_Fragmentation": 20,
+     "DDoS-UDP_Fragmentation": 19,
+     "DDoS-HTTP_Flood": 3,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 865,
+     "DoS-TCP_Flood": 746,
+     "DoS-SYN_Flood": 568,
+     "DoS-HTTP_Flood": 21
+    },
+    "2": {
+     "BenignTraffic": 1644,
+     "Recon-HostDiscovery": 210,
+     "Recon-OSScan": 162,
+     "Recon-PortScan": 130,
+     "VulnerabilityScan": 51,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00088-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 458,
+     "DDoS-UDP_Flood": 338,
+     "DDoS-RSTFINFlood": 264,
+     "DDoS-TCP_Flood": 253,
+     "DDoS-PSHACK_Flood": 233,
+     "DDoS-SYN_Flood": 232,
+     "DDoS-SynonymousIP_Flood": 203,
+     "Mirai-greeth_flood": 65,
+     "Mirai-greip_flood": 49,
+     "Mirai-udpplain": 48,
+     "DDoS-ICMP_Fragmentation": 23,
+     "DDoS-UDP_Fragmentation": 21,
+     "DDoS-ACK_Fragmentation": 12,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 893,
+     "DoS-TCP_Flood": 739,
+     "DoS-SYN_Flood": 551,
+     "DoS-HTTP_Flood": 17
+    },
+    "2": {
+     "BenignTraffic": 1643,
+     "Recon-HostDiscovery": 207,
+     "Recon-OSScan": 151,
+     "Recon-PortScan": 140,
+     "VulnerabilityScan": 51,
+     "Recon-PingSweep": 8
+    }
+   }
+  },
+  {
+   "file": "part-00123-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 425,
+     "DDoS-UDP_Flood": 322,
+     "DDoS-TCP_Flood": 281,
+     "DDoS-SYN_Flood": 268,
+     "DDoS-RSTFINFlood": 252,
+     "DDoS-PSHACK_Flood": 228,
+     "DDoS-SynonymousIP_Flood": 219,
+     "Mirai-greeth_flood": 50,
+     "Mirai-udpplain": 48,
+     "Mirai-greip_flood": 43,
+     "DDoS-ACK_Fragmentation": 22,
+     "DDoS-ICMP_Fragmentation": 22,
+     "DDoS-UDP_Fragmentation": 17,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 896,
+     "DoS-TCP_Flood": 728,
+     "DoS-SYN_Flood": 556,
+     "DoS-HTTP_Flood": 20
+    },
+    "2": {
+     "BenignTraffic": 1647,
+     "Recon-HostDiscovery": 193,
+     "Recon-OSScan": 173,
+     "Recon-PortScan": 128,
+     "VulnerabilityScan": 55,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00081-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 434,
+     "DDoS-UDP_Flood": 356,
+     "DDoS-TCP_Flood": 254,
+     "DDoS-RSTFINFlood": 249,
+     "DDoS-PSHACK_Flood": 248,
+     "DDoS-SYN_Flood": 228,
+     "DDoS-SynonymousIP_Flood": 203,
+     "Mirai-greeth_flood": 59,
+     "Mirai-greip_flood": 51,
+     "Mirai-udpplain": 50,
+     "DDoS-ICMP_Fragmentation": 32,
+     "DDoS-UDP_Fragmentation": 22,
+     "DDoS-ACK_Fragmentation": 10,
+     "DDoS-HTTP_Flood": 4
+    },
+    "1": {
+     "DoS-UDP_Flood": 908,
+     "DoS-TCP_Flood": 744,
+     "DoS-SYN_Flood": 533,
+     "DoS-HTTP_Flood": 15
+    },
+    "2": {
+     "BenignTraffic": 1658,
+     "Recon-HostDiscovery": 220,
+     "Recon-OSScan": 138,
+     "Recon-PortScan": 118,
+     "VulnerabilityScan": 60,
+     "Recon-PingSweep": 6
+    }
+   }
+  },
+  {
+   "file": "part-00041-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 410,
+     "DDoS-UDP_Flood": 332,
+     "DDoS-RSTFINFlood": 273,
+     "DDoS-TCP_Flood": 270,
+     "DDoS-PSHACK_Flood": 247,
+     "DDoS-SYN_Flood": 237,
+     "DDoS-SynonymousIP_Flood": 198,
+     "Mirai-udpplain": 61,
+     "Mirai-greeth_flood": 55,
+     "Mirai-greip_flood": 48,
+     "DDoS-ACK_Fragmentation": 34,
+     "DDoS-ICMP_Fragmentation": 24,
+     "DDoS-UDP_Fragmentation": 10,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 933,
+     "DoS-TCP_Flood": 710,
+     "DoS-SYN_Flood": 541,
+     "DoS-HTTP_Flood": 16
+    },
+    "2": {
+     "BenignTraffic": 1664,
+     "Recon-HostDiscovery": 194,
+     "Recon-OSScan": 160,
+     "Recon-PortScan": 131,
+     "VulnerabilityScan": 50,
+     "Recon-PingSweep": 1
+    }
+   }
+  },
+  {
+   "file": "part-00027-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 433,
+     "DDoS-UDP_Flood": 322,
+     "DDoS-TCP_Flood": 266,
+     "DDoS-RSTFINFlood": 247,
+     "DDoS-SYN_Flood": 232,
+     "DDoS-PSHACK_Flood": 229,
+     "DDoS-SynonymousIP_Flood": 226,
+     "Mirai-greeth_flood": 74,
+     "Mirai-udpplain": 62,
+     "DDoS-ICMP_Fragmentation": 41,
+     "Mirai-greip_flood": 37,
+     "DDoS-ACK_Fragmentation": 14,
+     "DDoS-UDP_Fragmentation": 14,
+     "DDoS-HTTP_Flood": 3
+    },
+    "1": {
+     "DoS-UDP_Flood": 880,
+     "DoS-TCP_Flood": 731,
+     "DoS-SYN_Flood": 568,
+     "DoS-HTTP_Flood": 21
+    },
+    "2": {
+     "BenignTraffic": 1654,
+     "Recon-HostDiscovery": 198,
+     "Recon-OSScan": 162,
+     "Recon-PortScan": 132,
+     "VulnerabilityScan": 49,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00051-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 449,
+     "DDoS-UDP_Flood": 314,
+     "DDoS-PSHACK_Flood": 257,
+     "DDoS-RSTFINFlood": 246,
+     "DDoS-TCP_Flood": 245,
+     "DDoS-SYN_Flood": 229,
+     "DDoS-SynonymousIP_Flood": 218,
+     "Mirai-greeth_flood": 66,
+     "Mirai-udpplain": 49,
+     "Mirai-greip_flood": 46,
+     "DDoS-ICMP_Fragmentation": 33,
+     "DDoS-UDP_Fragmentation": 27,
+     "DDoS-ACK_Fragmentation": 14,
+     "DDoS-HTTP_Flood": 5,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 907,
+     "DoS-TCP_Flood": 737,
+     "DoS-SYN_Flood": 525,
+     "DoS-HTTP_Flood": 31
+    },
+    "2": {
+     "BenignTraffic": 1642,
+     "Recon-HostDiscovery": 217,
+     "Recon-OSScan": 177,
+     "Recon-PortScan": 99,
+     "VulnerabilityScan": 62,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00152-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 429,
+     "DDoS-UDP_Flood": 306,
+     "DDoS-RSTFINFlood": 272,
+     "DDoS-TCP_Flood": 272,
+     "DDoS-PSHACK_Flood": 254,
+     "DDoS-SYN_Flood": 235,
+     "DDoS-SynonymousIP_Flood": 214,
+     "Mirai-greeth_flood": 54,
+     "Mirai-udpplain": 52,
+     "Mirai-greip_flood": 44,
+     "DDoS-ICMP_Fragmentation": 31,
+     "DDoS-UDP_Fragmentation": 19,
+     "DDoS-ACK_Fragmentation": 17,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 914,
+     "DoS-TCP_Flood": 709,
+     "DoS-SYN_Flood": 557,
+     "DoS-HTTP_Flood": 20
+    },
+    "2": {
+     "BenignTraffic": 1661,
+     "Recon-HostDiscovery": 198,
+     "Recon-OSScan": 150,
+     "Recon-PortScan": 139,
+     "VulnerabilityScan": 47,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00035-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 406,
+     "DDoS-UDP_Flood": 317,
+     "DDoS-TCP_Flood": 285,
+     "DDoS-SYN_Flood": 265,
+     "DDoS-RSTFINFlood": 258,
+     "DDoS-PSHACK_Flood": 236,
+     "DDoS-SynonymousIP_Flood": 216,
+     "Mirai-udpplain": 60,
+     "Mirai-greeth_flood": 53,
+     "Mirai-greip_flood": 38,
+     "DDoS-ICMP_Fragmentation": 32,
+     "DDoS-UDP_Fragmentation": 20,
+     "DDoS-ACK_Fragmentation": 13,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 867,
+     "DoS-TCP_Flood": 739,
+     "DoS-SYN_Flood": 574,
+     "DoS-HTTP_Flood": 20
+    },
+    "2": {
+     "BenignTraffic": 1658,
+     "Recon-HostDiscovery": 211,
+     "Recon-OSScan": 155,
+     "Recon-PortScan": 113,
+     "VulnerabilityScan": 60,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00050-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 455,
+     "DDoS-UDP_Flood": 345,
+     "DDoS-TCP_Flood": 264,
+     "DDoS-PSHACK_Flood": 252,
+     "DDoS-RSTFINFlood": 235,
+     "DDoS-SYN_Flood": 235,
+     "DDoS-SynonymousIP_Flood": 198,
+     "Mirai-greeth_flood": 66,
+     "Mirai-greip_flood": 50,
+     "Mirai-udpplain": 47,
+     "DDoS-ICMP_Fragmentation": 21,
+     "DDoS-UDP_Fragmentation": 17,
+     "DDoS-ACK_Fragmentation": 10,
+     "DDoS-HTTP_Flood": 3,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 900,
+     "DoS-TCP_Flood": 734,
+     "DoS-SYN_Flood": 549,
+     "DoS-HTTP_Flood": 17
+    },
+    "2": {
+     "BenignTraffic": 1677,
+     "Recon-HostDiscovery": 209,
+     "Recon-OSScan": 139,
+     "Recon-PortScan": 125,
+     "VulnerabilityScan": 48,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00028-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 421,
+     "DDoS-UDP_Flood": 326,
+     "DDoS-TCP_Flood": 289,
+     "DDoS-PSHACK_Flood": 251,
+     "DDoS-SYN_Flood": 242,
+     "DDoS-RSTFINFlood": 230,
+     "DDoS-SynonymousIP_Flood": 204,
+     "Mirai-udpplain": 68,
+     "Mirai-greeth_flood": 55,
+     "Mirai-greip_flood": 43,
+     "DDoS-ICMP_Fragmentation": 33,
+     "DDoS-UDP_Fragmentation": 21,
+     "DDoS-ACK_Fragmentation": 15,
+     "DDoS-HTTP_Flood": 1,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 899,
+     "DoS-TCP_Flood": 741,
+     "DoS-SYN_Flood": 543,
+     "DoS-HTTP_Flood": 17
+    },
+    "2": {
+     "BenignTraffic": 1668,
+     "Recon-HostDiscovery": 187,
+     "Recon-OSScan": 155,
+     "Recon-PortScan": 125,
+     "VulnerabilityScan": 60,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00116-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 447,
+     "DDoS-UDP_Flood": 339,
+     "DDoS-PSHACK_Flood": 256,
+     "DDoS-TCP_Flood": 244,
+     "DDoS-RSTFINFlood": 237,
+     "DDoS-SYN_Flood": 228,
+     "DDoS-SynonymousIP_Flood": 213,
+     "Mirai-greeth_flood": 64,
+     "Mirai-udpplain": 64,
+     "Mirai-greip_flood": 37,
+     "DDoS-ICMP_Fragmentation": 32,
+     "DDoS-ACK_Fragmentation": 20,
+     "DDoS-UDP_Fragmentation": 15,
+     "DDoS-HTTP_Flood": 3,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 885,
+     "DoS-TCP_Flood": 741,
+     "DoS-SYN_Flood": 551,
+     "DoS-HTTP_Flood": 23
+    },
+    "2": {
+     "BenignTraffic": 1648,
+     "Recon-HostDiscovery": 216,
+     "Recon-OSScan": 150,
+     "Recon-PortScan": 120,
+     "VulnerabilityScan": 64,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00086-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 456,
+     "DDoS-UDP_Flood": 356,
+     "DDoS-PSHACK_Flood": 259,
+     "DDoS-RSTFINFlood": 236,
+     "DDoS-TCP_Flood": 235,
+     "DDoS-SYN_Flood": 217,
+     "DDoS-SynonymousIP_Flood": 213,
+     "Mirai-greeth_flood": 66,
+     "Mirai-greip_flood": 50,
+     "Mirai-udpplain": 48,
+     "DDoS-ICMP_Fragmentation": 31,
+     "DDoS-UDP_Fragmentation": 16,
+     "DDoS-ACK_Fragmentation": 14,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 869,
+     "DoS-TCP_Flood": 745,
+     "DoS-SYN_Flood": 560,
+     "DoS-HTTP_Flood": 26
+    },
+    "2": {
+     "BenignTraffic": 1618,
+     "Recon-HostDiscovery": 227,
+     "Recon-OSScan": 154,
+     "Recon-PortScan": 128,
+     "VulnerabilityScan": 67,
+     "Recon-PingSweep": 6
+    }
+   }
+  },
+  {
+   "file": "part-00140-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 448,
+     "DDoS-UDP_Flood": 327,
+     "DDoS-TCP_Flood": 254,
+     "DDoS-SYN_Flood": 250,
+     "DDoS-PSHACK_Flood": 244,
+     "DDoS-RSTFINFlood": 243,
+     "DDoS-SynonymousIP_Flood": 223,
+     "Mirai-greeth_flood": 57,
+     "Mirai-udpplain": 45,
+     "Mirai-greip_flood": 44,
+     "DDoS-ICMP_Fragmentation": 28,
+     "DDoS-ACK_Fragmentation": 17,
+     "DDoS-UDP_Fragmentation": 17,
+     "DDoS-HTTP_Flood": 3
+    },
+    "1": {
+     "DoS-UDP_Flood": 896,
+     "DoS-TCP_Flood": 732,
+     "DoS-SYN_Flood": 559,
+     "DoS-HTTP_Flood": 13
+    },
+    "2": {
+     "BenignTraffic": 1667,
+     "Recon-HostDiscovery": 208,
+     "Recon-OSScan": 148,
+     "Recon-PortScan": 126,
+     "VulnerabilityScan": 47,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00130-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 426,
+     "DDoS-UDP_Flood": 306,
+     "DDoS-TCP_Flood": 287,
+     "DDoS-SYN_Flood": 258,
+     "DDoS-PSHACK_Flood": 248,
+     "DDoS-RSTFINFlood": 245,
+     "DDoS-SynonymousIP_Flood": 206,
+     "Mirai-udpplain": 57,
+     "Mirai-greeth_flood": 55,
+     "Mirai-greip_flood": 49,
+     "DDoS-ICMP_Fragmentation": 24,
+     "DDoS-UDP_Fragmentation": 18,
+     "DDoS-ACK_Fragmentation": 16,
+     "DDoS-SlowLoris": 4,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 910,
+     "DoS-TCP_Flood": 716,
+     "DoS-SYN_Flood": 558,
+     "DoS-HTTP_Flood": 16
+    },
+    "2": {
+     "BenignTraffic": 1674,
+     "Recon-HostDiscovery": 192,
+     "Recon-OSScan": 152,
+     "Recon-PortScan": 119,
+     "VulnerabilityScan": 58,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00025-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 448,
+     "DDoS-UDP_Flood": 352,
+     "DDoS-TCP_Flood": 259,
+     "DDoS-PSHACK_Flood": 250,
+     "DDoS-SYN_Flood": 241,
+     "DDoS-SynonymousIP_Flood": 218,
+     "DDoS-RSTFINFlood": 215,
+     "Mirai-greeth_flood": 65,
+     "Mirai-udpplain": 49,
+     "DDoS-ICMP_Fragmentation": 33,
+     "Mirai-greip_flood": 33,
+     "DDoS-UDP_Fragmentation": 21,
+     "DDoS-ACK_Fragmentation": 9,
+     "DDoS-HTTP_Flood": 4,
+     "DDoS-SlowLoris": 3
+    },
+    "1": {
+     "DoS-UDP_Flood": 865,
+     "DoS-TCP_Flood": 725,
+     "DoS-SYN_Flood": 587,
+     "DoS-HTTP_Flood": 23
+    },
+    "2": {
+     "BenignTraffic": 1656,
+     "Recon-HostDiscovery": 196,
+     "Recon-OSScan": 147,
+     "Recon-PortScan": 131,
+     "VulnerabilityScan": 62,
+     "Recon-PingSweep": 8
+    }
+   }
+  },
+  {
+   "file": "part-00094-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 432,
+     "DDoS-UDP_Flood": 328,
+     "DDoS-TCP_Flood": 273,
+     "DDoS-RSTFINFlood": 249,
+     "DDoS-SYN_Flood": 238,
+     "DDoS-PSHACK_Flood": 236,
+     "DDoS-SynonymousIP_Flood": 221,
+     "Mirai-greeth_flood": 61,
+     "Mirai-udpplain": 54,
+     "Mirai-greip_flood": 47,
+     "DDoS-ICMP_Fragmentation": 27,
+     "DDoS-ACK_Fragmentation": 19,
+     "DDoS-UDP_Fragmentation": 14,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 888,
+     "DoS-TCP_Flood": 748,
+     "DoS-SYN_Flood": 550,
+     "DoS-HTTP_Flood": 14
+    },
+    "2": {
+     "BenignTraffic": 1653,
+     "Recon-HostDiscovery": 205,
+     "Recon-OSScan": 152,
+     "Recon-PortScan": 132,
+     "VulnerabilityScan": 57,
+     "Recon-PingSweep": 1
+    }
+   }
+  },
+  {
+   "file": "part-00047-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 438,
+     "DDoS-UDP_Flood": 293,
+     "DDoS-TCP_Flood": 278,
+     "DDoS-RSTFINFlood": 260,
+     "DDoS-SYN_Flood": 254,
+     "DDoS-PSHACK_Flood": 244,
+     "DDoS-SynonymousIP_Flood": 213,
+     "Mirai-udpplain": 59,
+     "Mirai-greeth_flood": 54,
+     "Mirai-greip_flood": 39,
+     "DDoS-ICMP_Fragmentation": 24,
+     "DDoS-UDP_Fragmentation": 22,
+     "DDoS-ACK_Fragmentation": 21,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 869,
+     "DoS-TCP_Flood": 758,
+     "DoS-SYN_Flood": 558,
+     "DoS-HTTP_Flood": 15
+    },
+    "2": {
+     "BenignTraffic": 1648,
+     "Recon-HostDiscovery": 204,
+     "Recon-OSScan": 164,
+     "Recon-PortScan": 120,
+     "VulnerabilityScan": 57,
+     "Recon-PingSweep": 7
+    }
+   }
+  },
+  {
+   "file": "part-00070-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 420,
+     "DDoS-UDP_Flood": 318,
+     "DDoS-RSTFINFlood": 287,
+     "DDoS-TCP_Flood": 276,
+     "DDoS-PSHACK_Flood": 241,
+     "DDoS-SYN_Flood": 231,
+     "DDoS-SynonymousIP_Flood": 210,
+     "Mirai-greeth_flood": 57,
+     "Mirai-udpplain": 56,
+     "Mirai-greip_flood": 43,
+     "DDoS-ICMP_Fragmentation": 28,
+     "DDoS-UDP_Fragmentation": 16,
+     "DDoS-ACK_Fragmentation": 14,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 904,
+     "DoS-TCP_Flood": 742,
+     "DoS-SYN_Flood": 538,
+     "DoS-HTTP_Flood": 16
+    },
+    "2": {
+     "BenignTraffic": 1677,
+     "Recon-HostDiscovery": 195,
+     "Recon-OSScan": 148,
+     "Recon-PortScan": 126,
+     "VulnerabilityScan": 51,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00164-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 417,
+     "DDoS-UDP_Flood": 347,
+     "DDoS-TCP_Flood": 267,
+     "DDoS-SYN_Flood": 261,
+     "DDoS-PSHACK_Flood": 249,
+     "DDoS-RSTFINFlood": 237,
+     "DDoS-SynonymousIP_Flood": 210,
+     "Mirai-greeth_flood": 52,
+     "Mirai-greip_flood": 52,
+     "Mirai-udpplain": 49,
+     "DDoS-UDP_Fragmentation": 22,
+     "DDoS-ICMP_Fragmentation": 20,
+     "DDoS-ACK_Fragmentation": 14,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 867,
+     "DoS-TCP_Flood": 744,
+     "DoS-SYN_Flood": 566,
+     "DoS-HTTP_Flood": 23
+    },
+    "2": {
+     "BenignTraffic": 1687,
+     "Recon-HostDiscovery": 194,
+     "Recon-OSScan": 150,
+     "Recon-PortScan": 110,
+     "VulnerabilityScan": 54,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00136-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 425,
+     "DDoS-UDP_Flood": 334,
+     "DDoS-RSTFINFlood": 262,
+     "DDoS-PSHACK_Flood": 258,
+     "DDoS-SYN_Flood": 250,
+     "DDoS-TCP_Flood": 250,
+     "DDoS-SynonymousIP_Flood": 219,
+     "Mirai-udpplain": 53,
+     "Mirai-greeth_flood": 45,
+     "Mirai-greip_flood": 38,
+     "DDoS-ICMP_Fragmentation": 25,
+     "DDoS-ACK_Fragmentation": 21,
+     "DDoS-UDP_Fragmentation": 15,
+     "DDoS-HTTP_Flood": 3,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 877,
+     "DoS-TCP_Flood": 793,
+     "DoS-SYN_Flood": 506,
+     "DoS-HTTP_Flood": 24
+    },
+    "2": {
+     "BenignTraffic": 1646,
+     "Recon-HostDiscovery": 193,
+     "Recon-OSScan": 175,
+     "Recon-PortScan": 113,
+     "VulnerabilityScan": 69,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00013-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 424,
+     "DDoS-UDP_Flood": 342,
+     "DDoS-SYN_Flood": 266,
+     "DDoS-TCP_Flood": 251,
+     "DDoS-RSTFINFlood": 246,
+     "DDoS-SynonymousIP_Flood": 233,
+     "DDoS-PSHACK_Flood": 230,
+     "Mirai-udpplain": 61,
+     "Mirai-greeth_flood": 52,
+     "Mirai-greip_flood": 34,
+     "DDoS-ICMP_Fragmentation": 23,
+     "DDoS-ACK_Fragmentation": 19,
+     "DDoS-UDP_Fragmentation": 18,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 895,
+     "DoS-TCP_Flood": 747,
+     "DoS-SYN_Flood": 541,
+     "DoS-HTTP_Flood": 17
+    },
+    "2": {
+     "BenignTraffic": 1643,
+     "Recon-HostDiscovery": 222,
+     "Recon-OSScan": 173,
+     "Recon-PortScan": 103,
+     "VulnerabilityScan": 58,
+     "Recon-PingSweep": 1
+    }
+   }
+  },
+  {
+   "file": "part-00003-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 423,
+     "DDoS-UDP_Flood": 339,
+     "DDoS-TCP_Flood": 264,
+     "DDoS-RSTFINFlood": 258,
+     "DDoS-PSHACK_Flood": 245,
+     "DDoS-SYN_Flood": 238,
+     "DDoS-SynonymousIP_Flood": 215,
+     "Mirai-greeth_flood": 58,
+     "Mirai-greip_flood": 55,
+     "Mirai-udpplain": 52,
+     "DDoS-ACK_Fragmentation": 20,
+     "DDoS-ICMP_Fragmentation": 19,
+     "DDoS-UDP_Fragmentation": 12,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 923,
+     "DoS-TCP_Flood": 721,
+     "DoS-SYN_Flood": 534,
+     "DoS-HTTP_Flood": 22
+    },
+    "2": {
+     "BenignTraffic": 1657,
+     "Recon-HostDiscovery": 196,
+     "Recon-OSScan": 170,
+     "Recon-PortScan": 117,
+     "VulnerabilityScan": 57,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00106-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 432,
+     "DDoS-UDP_Flood": 317,
+     "DDoS-TCP_Flood": 287,
+     "DDoS-RSTFINFlood": 265,
+     "DDoS-SYN_Flood": 249,
+     "DDoS-PSHACK_Flood": 232,
+     "DDoS-SynonymousIP_Flood": 209,
+     "Mirai-greeth_flood": 58,
+     "Mirai-udpplain": 49,
+     "Mirai-greip_flood": 48,
+     "DDoS-ICMP_Fragmentation": 27,
+     "DDoS-ACK_Fragmentation": 13,
+     "DDoS-UDP_Fragmentation": 13,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 944,
+     "DoS-TCP_Flood": 710,
+     "DoS-SYN_Flood": 524,
+     "DoS-HTTP_Flood": 22
+    },
+    "2": {
+     "BenignTraffic": 1674,
+     "Recon-HostDiscovery": 188,
+     "Recon-OSScan": 148,
+     "Recon-PortScan": 128,
+     "VulnerabilityScan": 57,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00069-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 435,
+     "DDoS-UDP_Flood": 326,
+     "DDoS-TCP_Flood": 295,
+     "DDoS-SYN_Flood": 254,
+     "DDoS-PSHACK_Flood": 239,
+     "DDoS-RSTFINFlood": 213,
+     "DDoS-SynonymousIP_Flood": 201,
+     "Mirai-greeth_flood": 64,
+     "Mirai-udpplain": 58,
+     "Mirai-greip_flood": 45,
+     "DDoS-ICMP_Fragmentation": 26,
+     "DDoS-ACK_Fragmentation": 23,
+     "DDoS-UDP_Fragmentation": 20,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 911,
+     "DoS-TCP_Flood": 695,
+     "DoS-SYN_Flood": 572,
+     "DoS-HTTP_Flood": 22
+    },
+    "2": {
+     "BenignTraffic": 1644,
+     "Recon-HostDiscovery": 202,
+     "Recon-OSScan": 157,
+     "Recon-PortScan": 117,
+     "VulnerabilityScan": 74,
+     "Recon-PingSweep": 6
+    }
+   }
+  },
+  {
+   "file": "part-00120-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 447,
+     "DDoS-UDP_Flood": 330,
+     "DDoS-TCP_Flood": 258,
+     "DDoS-SYN_Flood": 252,
+     "DDoS-RSTFINFlood": 248,
+     "DDoS-PSHACK_Flood": 236,
+     "DDoS-SynonymousIP_Flood": 229,
+     "Mirai-greeth_flood": 59,
+     "Mirai-udpplain": 51,
+     "Mirai-greip_flood": 35,
+     "DDoS-ICMP_Fragmentation": 24,
+     "DDoS-UDP_Fragmentation": 17,
+     "DDoS-ACK_Fragmentation": 13,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 905,
+     "DoS-TCP_Flood": 716,
+     "DoS-SYN_Flood": 563,
+     "DoS-HTTP_Flood": 16
+    },
+    "2": {
+     "BenignTraffic": 1669,
+     "Recon-HostDiscovery": 217,
+     "Recon-OSScan": 143,
+     "Recon-PortScan": 114,
+     "VulnerabilityScan": 54,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00105-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 435,
+     "DDoS-UDP_Flood": 296,
+     "DDoS-TCP_Flood": 286,
+     "DDoS-PSHACK_Flood": 265,
+     "DDoS-RSTFINFlood": 262,
+     "DDoS-SYN_Flood": 228,
+     "DDoS-SynonymousIP_Flood": 204,
+     "Mirai-greeth_flood": 55,
+     "Mirai-udpplain": 54,
+     "Mirai-greip_flood": 48,
+     "DDoS-ICMP_Fragmentation": 23,
+     "DDoS-ACK_Fragmentation": 23,
+     "DDoS-UDP_Fragmentation": 19,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 887,
+     "DoS-TCP_Flood": 732,
+     "DoS-SYN_Flood": 553,
+     "DoS-HTTP_Flood": 28
+    },
+    "2": {
+     "BenignTraffic": 1655,
+     "Recon-HostDiscovery": 198,
+     "Recon-OSScan": 147,
+     "Recon-PortScan": 135,
+     "VulnerabilityScan": 62,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00155-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 433,
+     "DDoS-UDP_Flood": 315,
+     "DDoS-TCP_Flood": 281,
+     "DDoS-PSHACK_Flood": 256,
+     "DDoS-SYN_Flood": 254,
+     "DDoS-RSTFINFlood": 245,
+     "DDoS-SynonymousIP_Flood": 211,
+     "Mirai-greeth_flood": 62,
+     "Mirai-greip_flood": 46,
+     "Mirai-udpplain": 44,
+     "DDoS-ICMP_Fragmentation": 25,
+     "DDoS-ACK_Fragmentation": 14,
+     "DDoS-UDP_Fragmentation": 10,
+     "DDoS-SlowLoris": 4
+    },
+    "1": {
+     "DoS-UDP_Flood": 887,
+     "DoS-TCP_Flood": 717,
+     "DoS-SYN_Flood": 577,
+     "DoS-HTTP_Flood": 19
+    },
+    "2": {
+     "BenignTraffic": 1634,
+     "Recon-HostDiscovery": 214,
+     "Recon-OSScan": 172,
+     "Recon-PortScan": 121,
+     "VulnerabilityScan": 53,
+     "Recon-PingSweep": 6
+    }
+   }
+  },
+  {
+   "file": "part-00029-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 414,
+     "DDoS-UDP_Flood": 334,
+     "DDoS-TCP_Flood": 274,
+     "DDoS-PSHACK_Flood": 263,
+     "DDoS-RSTFINFlood": 243,
+     "DDoS-SYN_Flood": 235,
+     "DDoS-SynonymousIP_Flood": 227,
+     "Mirai-greeth_flood": 57,
+     "Mirai-udpplain": 51,
+     "Mirai-greip_flood": 41,
+     "DDoS-ICMP_Fragmentation": 33,
+     "DDoS-ACK_Fragmentation": 15,
+     "DDoS-UDP_Fragmentation": 11,
+     "DDoS-HTTP_Flood": 1,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 853,
+     "DoS-TCP_Flood": 752,
+     "DoS-SYN_Flood": 582,
+     "DoS-HTTP_Flood": 13
+    },
+    "2": {
+     "BenignTraffic": 1677,
+     "Recon-HostDiscovery": 180,
+     "Recon-OSScan": 158,
+     "Recon-PortScan": 116,
+     "VulnerabilityScan": 66,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00083-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 415,
+     "DDoS-UDP_Flood": 340,
+     "DDoS-RSTFINFlood": 270,
+     "DDoS-TCP_Flood": 262,
+     "DDoS-SYN_Flood": 246,
+     "DDoS-PSHACK_Flood": 235,
+     "DDoS-SynonymousIP_Flood": 211,
+     "Mirai-greeth_flood": 56,
+     "Mirai-udpplain": 54,
+     "Mirai-greip_flood": 49,
+     "DDoS-ICMP_Fragmentation": 29,
+     "DDoS-ACK_Fragmentation": 15,
+     "DDoS-UDP_Fragmentation": 13,
+     "DDoS-SlowLoris": 4,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 898,
+     "DoS-TCP_Flood": 726,
+     "DoS-SYN_Flood": 551,
+     "DoS-HTTP_Flood": 25
+    },
+    "2": {
+     "BenignTraffic": 1678,
+     "Recon-HostDiscovery": 206,
+     "Recon-OSScan": 142,
+     "Recon-PortScan": 102,
+     "VulnerabilityScan": 68,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00002-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 447,
+     "DDoS-UDP_Flood": 311,
+     "DDoS-RSTFINFlood": 263,
+     "DDoS-PSHACK_Flood": 246,
+     "DDoS-TCP_Flood": 244,
+     "DDoS-SYN_Flood": 238,
+     "DDoS-SynonymousIP_Flood": 234,
+     "Mirai-udpplain": 56,
+     "Mirai-greeth_flood": 49,
+     "DDoS-ICMP_Fragmentation": 41,
+     "Mirai-greip_flood": 34,
+     "DDoS-UDP_Fragmentation": 20,
+     "DDoS-ACK_Fragmentation": 11,
+     "DDoS-HTTP_Flood": 4,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 887,
+     "DoS-TCP_Flood": 722,
+     "DoS-SYN_Flood": 568,
+     "DoS-HTTP_Flood": 23
+    },
+    "2": {
+     "BenignTraffic": 1635,
+     "Recon-HostDiscovery": 243,
+     "Recon-OSScan": 151,
+     "Recon-PortScan": 116,
+     "VulnerabilityScan": 54,
+     "Recon-PingSweep": 1
+    }
+   }
+  },
+  {
+   "file": "part-00124-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 440,
+     "DDoS-UDP_Flood": 321,
+     "DDoS-TCP_Flood": 261,
+     "DDoS-SYN_Flood": 259,
+     "DDoS-PSHACK_Flood": 240,
+     "DDoS-RSTFINFlood": 220,
+     "DDoS-SynonymousIP_Flood": 214,
+     "Mirai-greeth_flood": 74,
+     "Mirai-udpplain": 57,
+     "Mirai-greip_flood": 49,
+     "DDoS-ICMP_Fragmentation": 26,
+     "DDoS-ACK_Fragmentation": 23,
+     "DDoS-UDP_Fragmentation": 12,
+     "DDoS-SlowLoris": 2,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 904,
+     "DoS-TCP_Flood": 693,
+     "DoS-SYN_Flood": 581,
+     "DoS-HTTP_Flood": 22
+    },
+    "2": {
+     "BenignTraffic": 1693,
+     "Recon-HostDiscovery": 206,
+     "Recon-OSScan": 130,
+     "Recon-PortScan": 112,
+     "VulnerabilityScan": 58,
+     "Recon-PingSweep": 1
+    }
+   }
+  },
+  {
+   "file": "part-00049-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 459,
+     "DDoS-UDP_Flood": 332,
+     "DDoS-PSHACK_Flood": 262,
+     "DDoS-TCP_Flood": 261,
+     "DDoS-SYN_Flood": 252,
+     "DDoS-RSTFINFlood": 239,
+     "DDoS-SynonymousIP_Flood": 184,
+     "Mirai-greeth_flood": 66,
+     "Mirai-udpplain": 50,
+     "Mirai-greip_flood": 34,
+     "DDoS-ICMP_Fragmentation": 32,
+     "DDoS-UDP_Fragmentation": 17,
+     "DDoS-ACK_Fragmentation": 10,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 903,
+     "DoS-TCP_Flood": 735,
+     "DoS-SYN_Flood": 545,
+     "DoS-HTTP_Flood": 17
+    },
+    "2": {
+     "BenignTraffic": 1640,
+     "Recon-HostDiscovery": 223,
+     "Recon-OSScan": 141,
+     "Recon-PortScan": 130,
+     "VulnerabilityScan": 63,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00097-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 428,
+     "DDoS-UDP_Flood": 324,
+     "DDoS-SYN_Flood": 268,
+     "DDoS-TCP_Flood": 262,
+     "DDoS-RSTFINFlood": 259,
+     "DDoS-PSHACK_Flood": 235,
+     "DDoS-SynonymousIP_Flood": 225,
+     "Mirai-greeth_flood": 67,
+     "Mirai-greip_flood": 42,
+     "Mirai-udpplain": 41,
+     "DDoS-ICMP_Fragmentation": 20,
+     "DDoS-ACK_Fragmentation": 16,
+     "DDoS-UDP_Fragmentation": 13
+    },
+    "1": {
+     "DoS-UDP_Flood": 866,
+     "DoS-TCP_Flood": 749,
+     "DoS-SYN_Flood": 566,
+     "DoS-HTTP_Flood": 19
+    },
+    "2": {
+     "BenignTraffic": 1675,
+     "Recon-HostDiscovery": 204,
+     "Recon-OSScan": 156,
+     "Recon-PortScan": 108,
+     "VulnerabilityScan": 55,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00098-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 430,
+     "DDoS-UDP_Flood": 319,
+     "DDoS-TCP_Flood": 269,
+     "DDoS-SYN_Flood": 258,
+     "DDoS-PSHACK_Flood": 247,
+     "DDoS-RSTFINFlood": 235,
+     "DDoS-SynonymousIP_Flood": 212,
+     "Mirai-greeth_flood": 60,
+     "Mirai-udpplain": 56,
+     "Mirai-greip_flood": 51,
+     "DDoS-ICMP_Fragmentation": 28,
+     "DDoS-ACK_Fragmentation": 17,
+     "DDoS-UDP_Fragmentation": 15,
+     "DDoS-HTTP_Flood": 3
+    },
+    "1": {
+     "DoS-UDP_Flood": 876,
+     "DoS-TCP_Flood": 742,
+     "DoS-SYN_Flood": 556,
+     "DoS-HTTP_Flood": 26
+    },
+    "2": {
+     "BenignTraffic": 1713,
+     "Recon-HostDiscovery": 182,
+     "Recon-OSScan": 134,
+     "Recon-PortScan": 116,
+     "VulnerabilityScan": 54,
+     "Recon-PingSweep": 1
+    }
+   }
+  },
+  {
+   "file": "part-00039-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 427,
+     "DDoS-UDP_Flood": 325,
+     "DDoS-TCP_Flood": 260,
+     "DDoS-SYN_Flood": 252,
+     "DDoS-PSHACK_Flood": 249,
+     "DDoS-RSTFINFlood": 247,
+     "DDoS-SynonymousIP_Flood": 220,
+     "Mirai-udpplain": 57,
+     "Mirai-greeth_flood": 56,
+     "Mirai-greip_flood": 36,
+     "DDoS-ICMP_Fragmentation": 26,
+     "DDoS-ACK_Fragmentation": 23,
+     "DDoS-UDP_Fragmentation": 20,
+     "DDoS-HTTP_Flood": 1,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 915,
+     "DoS-TCP_Flood": 719,
+     "DoS-SYN_Flood": 543,
+     "DoS-HTTP_Flood": 23
+    },
+    "2": {
+     "BenignTraffic": 1652,
+     "Recon-HostDiscovery": 218,
+     "Recon-OSScan": 148,
+     "Recon-PortScan": 120,
+     "VulnerabilityScan": 60,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00125-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 421,
+     "DDoS-UDP_Flood": 324,
+     "DDoS-TCP_Flood": 282,
+     "DDoS-RSTFINFlood": 267,
+     "DDoS-PSHACK_Flood": 241,
+     "DDoS-SynonymousIP_Flood": 231,
+     "DDoS-SYN_Flood": 213,
+     "Mirai-greeth_flood": 66,
+     "Mirai-udpplain": 54,
+     "Mirai-greip_flood": 33,
+     "DDoS-ICMP_Fragmentation": 31,
+     "DDoS-UDP_Fragmentation": 17,
+     "DDoS-ACK_Fragmentation": 16,
+     "DDoS-SlowLoris": 2,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 890,
+     "DoS-TCP_Flood": 757,
+     "DoS-SYN_Flood": 536,
+     "DoS-HTTP_Flood": 17
+    },
+    "2": {
+     "BenignTraffic": 1651,
+     "Recon-HostDiscovery": 210,
+     "Recon-OSScan": 153,
+     "Recon-PortScan": 124,
+     "VulnerabilityScan": 61,
+     "Recon-PingSweep": 1
+    }
+   }
+  },
+  {
+   "file": "part-00133-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 404,
+     "DDoS-UDP_Flood": 309,
+     "DDoS-TCP_Flood": 280,
+     "DDoS-PSHACK_Flood": 264,
+     "DDoS-RSTFINFlood": 260,
+     "DDoS-SYN_Flood": 258,
+     "DDoS-SynonymousIP_Flood": 213,
+     "Mirai-udpplain": 67,
+     "Mirai-greeth_flood": 44,
+     "Mirai-greip_flood": 41,
+     "DDoS-ICMP_Fragmentation": 26,
+     "DDoS-UDP_Fragmentation": 17,
+     "DDoS-ACK_Fragmentation": 15,
+     "DDoS-HTTP_Flood": 1,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 907,
+     "DoS-TCP_Flood": 733,
+     "DoS-SYN_Flood": 541,
+     "DoS-HTTP_Flood": 19
+    },
+    "2": {
+     "BenignTraffic": 1663,
+     "Recon-HostDiscovery": 202,
+     "Recon-OSScan": 146,
+     "Recon-PortScan": 131,
+     "VulnerabilityScan": 53,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00060-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 412,
+     "DDoS-UDP_Flood": 325,
+     "DDoS-TCP_Flood": 268,
+     "DDoS-SYN_Flood": 255,
+     "DDoS-PSHACK_Flood": 249,
+     "DDoS-RSTFINFlood": 235,
+     "DDoS-SynonymousIP_Flood": 212,
+     "Mirai-greeth_flood": 69,
+     "Mirai-udpplain": 56,
+     "Mirai-greip_flood": 43,
+     "DDoS-ICMP_Fragmentation": 31,
+     "DDoS-UDP_Fragmentation": 25,
+     "DDoS-ACK_Fragmentation": 17,
+     "DDoS-SlowLoris": 2,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 922,
+     "DoS-TCP_Flood": 698,
+     "DoS-SYN_Flood": 567,
+     "DoS-HTTP_Flood": 13
+    },
+    "2": {
+     "BenignTraffic": 1615,
+     "Recon-HostDiscovery": 219,
+     "Recon-OSScan": 175,
+     "Recon-PortScan": 133,
+     "VulnerabilityScan": 55,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00138-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 459,
+     "DDoS-UDP_Flood": 337,
+     "DDoS-RSTFINFlood": 254,
+     "DDoS-PSHACK_Flood": 249,
+     "DDoS-TCP_Flood": 242,
+     "DDoS-SYN_Flood": 223,
+     "DDoS-SynonymousIP_Flood": 214,
+     "Mirai-greeth_flood": 57,
+     "Mirai-udpplain": 52,
+     "Mirai-greip_flood": 52,
+     "DDoS-ICMP_Fragmentation": 31,
+     "DDoS-ACK_Fragmentation": 15,
+     "DDoS-UDP_Fragmentation": 14,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 926,
+     "DoS-TCP_Flood": 725,
+     "DoS-SYN_Flood": 531,
+     "DoS-HTTP_Flood": 18
+    },
+    "2": {
+     "BenignTraffic": 1678,
+     "Recon-HostDiscovery": 207,
+     "Recon-OSScan": 148,
+     "Recon-PortScan": 104,
+     "VulnerabilityScan": 60,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00139-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 438,
+     "DDoS-UDP_Flood": 309,
+     "DDoS-TCP_Flood": 274,
+     "DDoS-SYN_Flood": 267,
+     "DDoS-PSHACK_Flood": 248,
+     "DDoS-RSTFINFlood": 239,
+     "DDoS-SynonymousIP_Flood": 201,
+     "Mirai-greeth_flood": 65,
+     "Mirai-udpplain": 54,
+     "Mirai-greip_flood": 33,
+     "DDoS-ICMP_Fragmentation": 31,
+     "DDoS-UDP_Fragmentation": 18,
+     "DDoS-ACK_Fragmentation": 17,
+     "DDoS-HTTP_Flood": 4,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 892,
+     "DoS-TCP_Flood": 750,
+     "DoS-SYN_Flood": 543,
+     "DoS-HTTP_Flood": 15
+    },
+    "2": {
+     "BenignTraffic": 1640,
+     "Recon-HostDiscovery": 218,
+     "Recon-OSScan": 171,
+     "Recon-PortScan": 123,
+     "VulnerabilityScan": 46,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00008-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 422,
+     "DDoS-UDP_Flood": 322,
+     "DDoS-TCP_Flood": 286,
+     "DDoS-SYN_Flood": 261,
+     "DDoS-PSHACK_Flood": 233,
+     "DDoS-SynonymousIP_Flood": 229,
+     "DDoS-RSTFINFlood": 217,
+     "Mirai-udpplain": 64,
+     "Mirai-greip_flood": 59,
+     "Mirai-greeth_flood": 54,
+     "DDoS-ICMP_Fragmentation": 22,
+     "DDoS-ACK_Fragmentation": 16,
+     "DDoS-UDP_Fragmentation": 15
+    },
+    "1": {
+     "DoS-UDP_Flood": 930,
+     "DoS-TCP_Flood": 702,
+     "DoS-SYN_Flood": 546,
+     "DoS-HTTP_Flood": 22
+    },
+    "2": {
+     "BenignTraffic": 1693,
+     "Recon-HostDiscovery": 184,
+     "Recon-OSScan": 146,
+     "Recon-PortScan": 119,
+     "VulnerabilityScan": 55,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00114-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 414,
+     "DDoS-UDP_Flood": 326,
+     "DDoS-TCP_Flood": 298,
+     "DDoS-PSHACK_Flood": 258,
+     "DDoS-RSTFINFlood": 252,
+     "DDoS-SynonymousIP_Flood": 230,
+     "DDoS-SYN_Flood": 208,
+     "Mirai-greip_flood": 54,
+     "Mirai-udpplain": 49,
+     "Mirai-greeth_flood": 48,
+     "DDoS-ICMP_Fragmentation": 38,
+     "DDoS-ACK_Fragmentation": 12,
+     "DDoS-UDP_Fragmentation": 11,
+     "DDoS-HTTP_Flood": 1,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 913,
+     "DoS-TCP_Flood": 698,
+     "DoS-SYN_Flood": 577,
+     "DoS-HTTP_Flood": 12
+    },
+    "2": {
+     "BenignTraffic": 1643,
+     "Recon-HostDiscovery": 205,
+     "Recon-OSScan": 157,
+     "Recon-PortScan": 140,
+     "VulnerabilityScan": 53,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00115-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 386,
+     "DDoS-UDP_Flood": 311,
+     "DDoS-TCP_Flood": 304,
+     "DDoS-SYN_Flood": 255,
+     "DDoS-RSTFINFlood": 251,
+     "DDoS-PSHACK_Flood": 239,
+     "DDoS-SynonymousIP_Flood": 223,
+     "Mirai-greeth_flood": 60,
+     "Mirai-greip_flood": 53,
+     "Mirai-udpplain": 50,
+     "DDoS-ICMP_Fragmentation": 28,
+     "DDoS-UDP_Fragmentation": 25,
+     "DDoS-ACK_Fragmentation": 12,
+     "DDoS-SlowLoris": 2,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 896,
+     "DoS-TCP_Flood": 759,
+     "DoS-SYN_Flood": 529,
+     "DoS-HTTP_Flood": 16
+    },
+    "2": {
+     "BenignTraffic": 1660,
+     "Recon-HostDiscovery": 205,
+     "Recon-OSScan": 143,
+     "Recon-PortScan": 122,
+     "VulnerabilityScan": 66,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00110-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 419,
+     "DDoS-UDP_Flood": 320,
+     "DDoS-SYN_Flood": 277,
+     "DDoS-TCP_Flood": 253,
+     "DDoS-RSTFINFlood": 247,
+     "DDoS-PSHACK_Flood": 234,
+     "DDoS-SynonymousIP_Flood": 226,
+     "Mirai-greeth_flood": 58,
+     "Mirai-greip_flood": 50,
+     "Mirai-udpplain": 42,
+     "DDoS-ICMP_Fragmentation": 31,
+     "DDoS-ACK_Fragmentation": 21,
+     "DDoS-UDP_Fragmentation": 21,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 938,
+     "DoS-TCP_Flood": 717,
+     "DoS-SYN_Flood": 529,
+     "DoS-HTTP_Flood": 16
+    },
+    "2": {
+     "BenignTraffic": 1678,
+     "Recon-HostDiscovery": 193,
+     "Recon-OSScan": 150,
+     "Recon-PortScan": 119,
+     "VulnerabilityScan": 57,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00076-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 414,
+     "DDoS-UDP_Flood": 334,
+     "DDoS-SYN_Flood": 269,
+     "DDoS-TCP_Flood": 259,
+     "DDoS-RSTFINFlood": 256,
+     "DDoS-SynonymousIP_Flood": 228,
+     "DDoS-PSHACK_Flood": 227,
+     "Mirai-greeth_flood": 61,
+     "Mirai-udpplain": 45,
+     "Mirai-greip_flood": 36,
+     "DDoS-ICMP_Fragmentation": 26,
+     "DDoS-ACK_Fragmentation": 26,
+     "DDoS-UDP_Fragmentation": 15,
+     "DDoS-HTTP_Flood": 3,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 927,
+     "DoS-TCP_Flood": 688,
+     "DoS-SYN_Flood": 563,
+     "DoS-HTTP_Flood": 22
+    },
+    "2": {
+     "BenignTraffic": 1670,
+     "Recon-HostDiscovery": 188,
+     "Recon-OSScan": 151,
+     "Recon-PortScan": 121,
+     "VulnerabilityScan": 66,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00044-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 446,
+     "DDoS-UDP_Flood": 339,
+     "DDoS-TCP_Flood": 284,
+     "DDoS-RSTFINFlood": 252,
+     "DDoS-SYN_Flood": 234,
+     "DDoS-PSHACK_Flood": 233,
+     "DDoS-SynonymousIP_Flood": 215,
+     "Mirai-greeth_flood": 54,
+     "Mirai-udpplain": 47,
+     "Mirai-greip_flood": 37,
+     "DDoS-ICMP_Fragmentation": 23,
+     "DDoS-ACK_Fragmentation": 20,
+     "DDoS-UDP_Fragmentation": 12,
+     "DDoS-HTTP_Flood": 3,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 905,
+     "DoS-TCP_Flood": 731,
+     "DoS-SYN_Flood": 549,
+     "DoS-HTTP_Flood": 15
+    },
+    "2": {
+     "BenignTraffic": 1685,
+     "Recon-HostDiscovery": 198,
+     "Recon-OSScan": 136,
+     "Recon-PortScan": 119,
+     "VulnerabilityScan": 58,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00090-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 435,
+     "DDoS-UDP_Flood": 356,
+     "DDoS-TCP_Flood": 275,
+     "DDoS-SYN_Flood": 248,
+     "DDoS-PSHACK_Flood": 247,
+     "DDoS-RSTFINFlood": 228,
+     "DDoS-SynonymousIP_Flood": 201,
+     "Mirai-udpplain": 64,
+     "Mirai-greeth_flood": 55,
+     "Mirai-greip_flood": 31,
+     "DDoS-ICMP_Fragmentation": 26,
+     "DDoS-ACK_Fragmentation": 16,
+     "DDoS-UDP_Fragmentation": 12,
+     "DDoS-HTTP_Flood": 4,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 909,
+     "DoS-TCP_Flood": 708,
+     "DoS-SYN_Flood": 562,
+     "DoS-HTTP_Flood": 21
+    },
+    "2": {
+     "BenignTraffic": 1665,
+     "Recon-HostDiscovery": 200,
+     "Recon-PortScan": 138,
+     "Recon-OSScan": 131,
+     "VulnerabilityScan": 62,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00117-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 453,
+     "DDoS-UDP_Flood": 300,
+     "DDoS-TCP_Flood": 285,
+     "DDoS-RSTFINFlood": 262,
+     "DDoS-SYN_Flood": 248,
+     "DDoS-SynonymousIP_Flood": 229,
+     "DDoS-PSHACK_Flood": 225,
+     "Mirai-greeth_flood": 60,
+     "Mirai-udpplain": 44,
+     "Mirai-greip_flood": 32,
+     "DDoS-ICMP_Fragmentation": 22,
+     "DDoS-UDP_Fragmentation": 21,
+     "DDoS-ACK_Fragmentation": 16,
+     "DDoS-SlowLoris": 2,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 818,
+     "DoS-TCP_Flood": 769,
+     "DoS-SYN_Flood": 599,
+     "DoS-HTTP_Flood": 14
+    },
+    "2": {
+     "BenignTraffic": 1651,
+     "Recon-HostDiscovery": 201,
+     "Recon-OSScan": 145,
+     "Recon-PortScan": 144,
+     "VulnerabilityScan": 57,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00104-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 431,
+     "DDoS-UDP_Flood": 326,
+     "DDoS-TCP_Flood": 272,
+     "DDoS-PSHACK_Flood": 251,
+     "DDoS-RSTFINFlood": 228,
+     "DDoS-SynonymousIP_Flood": 227,
+     "DDoS-SYN_Flood": 227,
+     "Mirai-udpplain": 61,
+     "Mirai-greip_flood": 54,
+     "Mirai-greeth_flood": 54,
+     "DDoS-ICMP_Fragmentation": 36,
+     "DDoS-ACK_Fragmentation": 21,
+     "DDoS-UDP_Fragmentation": 10,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 863,
+     "DoS-TCP_Flood": 756,
+     "DoS-SYN_Flood": 559,
+     "DoS-HTTP_Flood": 22
+    },
+    "2": {
+     "BenignTraffic": 1617,
+     "Recon-HostDiscovery": 213,
+     "Recon-OSScan": 164,
+     "Recon-PortScan": 147,
+     "VulnerabilityScan": 56,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00071-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 463,
+     "DDoS-UDP_Flood": 334,
+     "DDoS-PSHACK_Flood": 247,
+     "DDoS-RSTFINFlood": 239,
+     "DDoS-TCP_Flood": 238,
+     "DDoS-SYN_Flood": 231,
+     "DDoS-SynonymousIP_Flood": 206,
+     "Mirai-greeth_flood": 64,
+     "Mirai-greip_flood": 59,
+     "Mirai-udpplain": 51,
+     "DDoS-ICMP_Fragmentation": 24,
+     "DDoS-ACK_Fragmentation": 20,
+     "DDoS-UDP_Fragmentation": 20,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 876,
+     "DoS-TCP_Flood": 740,
+     "DoS-SYN_Flood": 569,
+     "DoS-HTTP_Flood": 15
+    },
+    "2": {
+     "BenignTraffic": 1654,
+     "Recon-HostDiscovery": 223,
+     "Recon-OSScan": 150,
+     "Recon-PortScan": 121,
+     "VulnerabilityScan": 51,
+     "Recon-PingSweep": 1
+    }
+   }
+  },
+  {
+   "file": "part-00158-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 450,
+     "DDoS-UDP_Flood": 300,
+     "DDoS-TCP_Flood": 277,
+     "DDoS-RSTFINFlood": 248,
+     "DDoS-SYN_Flood": 241,
+     "DDoS-SynonymousIP_Flood": 233,
+     "DDoS-PSHACK_Flood": 231,
+     "Mirai-greeth_flood": 63,
+     "Mirai-udpplain": 54,
+     "Mirai-greip_flood": 44,
+     "DDoS-UDP_Fragmentation": 19,
+     "DDoS-ACK_Fragmentation": 19,
+     "DDoS-ICMP_Fragmentation": 18,
+     "DDoS-HTTP_Flood": 3
+    },
+    "1": {
+     "DoS-UDP_Flood": 907,
+     "DoS-TCP_Flood": 679,
+     "DoS-SYN_Flood": 593,
+     "DoS-HTTP_Flood": 21
+    },
+    "2": {
+     "BenignTraffic": 1686,
+     "Recon-HostDiscovery": 212,
+     "Recon-OSScan": 145,
+     "Recon-PortScan": 104,
+     "VulnerabilityScan": 48,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00085-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 410,
+     "DDoS-UDP_Flood": 315,
+     "DDoS-TCP_Flood": 279,
+     "DDoS-SYN_Flood": 256,
+     "DDoS-RSTFINFlood": 250,
+     "DDoS-PSHACK_Flood": 235,
+     "DDoS-SynonymousIP_Flood": 226,
+     "Mirai-udpplain": 77,
+     "Mirai-greeth_flood": 56,
+     "Mirai-greip_flood": 43,
+     "DDoS-ICMP_Fragmentation": 23,
+     "DDoS-UDP_Fragmentation": 15,
+     "DDoS-ACK_Fragmentation": 14,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 889,
+     "DoS-TCP_Flood": 742,
+     "DoS-SYN_Flood": 552,
+     "DoS-HTTP_Flood": 17
+    },
+    "2": {
+     "BenignTraffic": 1650,
+     "Recon-HostDiscovery": 201,
+     "Recon-OSScan": 156,
+     "Recon-PortScan": 135,
+     "VulnerabilityScan": 54,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00005-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 447,
+     "DDoS-UDP_Flood": 319,
+     "DDoS-TCP_Flood": 271,
+     "DDoS-SYN_Flood": 247,
+     "DDoS-RSTFINFlood": 246,
+     "DDoS-PSHACK_Flood": 230,
+     "DDoS-SynonymousIP_Flood": 205,
+     "Mirai-greeth_flood": 64,
+     "Mirai-udpplain": 64,
+     "Mirai-greip_flood": 43,
+     "DDoS-ICMP_Fragmentation": 28,
+     "DDoS-UDP_Fragmentation": 20,
+     "DDoS-ACK_Fragmentation": 15,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 866,
+     "DoS-TCP_Flood": 730,
+     "DoS-SYN_Flood": 586,
+     "DoS-HTTP_Flood": 18
+    },
+    "2": {
+     "BenignTraffic": 1666,
+     "Recon-HostDiscovery": 203,
+     "Recon-OSScan": 143,
+     "Recon-PortScan": 140,
+     "VulnerabilityScan": 47,
+     "Recon-PingSweep": 1
+    }
+   }
+  },
+  {
+   "file": "part-00092-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 444,
+     "DDoS-UDP_Flood": 320,
+     "DDoS-RSTFINFlood": 258,
+     "DDoS-PSHACK_Flood": 251,
+     "DDoS-TCP_Flood": 247,
+     "DDoS-SYN_Flood": 228,
+     "DDoS-SynonymousIP_Flood": 210,
+     "Mirai-greeth_flood": 68,
+     "Mirai-udpplain": 51,
+     "Mirai-greip_flood": 49,
+     "DDoS-ICMP_Fragmentation": 37,
+     "DDoS-ACK_Fragmentation": 19,
+     "DDoS-UDP_Fragmentation": 16,
+     "DDoS-SlowLoris": 1,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 903,
+     "DoS-TCP_Flood": 730,
+     "DoS-SYN_Flood": 553,
+     "DoS-HTTP_Flood": 14
+    },
+    "2": {
+     "BenignTraffic": 1657,
+     "Recon-HostDiscovery": 214,
+     "Recon-PortScan": 128,
+     "Recon-OSScan": 128,
+     "VulnerabilityScan": 68,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00062-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 417,
+     "DDoS-UDP_Flood": 356,
+     "DDoS-TCP_Flood": 280,
+     "DDoS-RSTFINFlood": 259,
+     "DDoS-SYN_Flood": 238,
+     "DDoS-PSHACK_Flood": 221,
+     "DDoS-SynonymousIP_Flood": 213,
+     "Mirai-greeth_flood": 70,
+     "Mirai-udpplain": 52,
+     "Mirai-greip_flood": 37,
+     "DDoS-ICMP_Fragmentation": 28,
+     "DDoS-UDP_Fragmentation": 20,
+     "DDoS-ACK_Fragmentation": 9
+    },
+    "1": {
+     "DoS-UDP_Flood": 915,
+     "DoS-TCP_Flood": 703,
+     "DoS-SYN_Flood": 564,
+     "DoS-HTTP_Flood": 18
+    },
+    "2": {
+     "BenignTraffic": 1630,
+     "Recon-HostDiscovery": 210,
+     "Recon-OSScan": 170,
+     "Recon-PortScan": 124,
+     "VulnerabilityScan": 63,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00019-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 433,
+     "DDoS-UDP_Flood": 331,
+     "DDoS-SYN_Flood": 276,
+     "DDoS-TCP_Flood": 271,
+     "DDoS-PSHACK_Flood": 242,
+     "DDoS-RSTFINFlood": 229,
+     "DDoS-SynonymousIP_Flood": 197,
+     "Mirai-greeth_flood": 55,
+     "Mirai-udpplain": 49,
+     "Mirai-greip_flood": 48,
+     "DDoS-ICMP_Fragmentation": 35,
+     "DDoS-UDP_Fragmentation": 18,
+     "DDoS-ACK_Fragmentation": 15,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 924,
+     "DoS-TCP_Flood": 718,
+     "DoS-SYN_Flood": 538,
+     "DoS-HTTP_Flood": 20
+    },
+    "2": {
+     "BenignTraffic": 1660,
+     "Recon-HostDiscovery": 229,
+     "Recon-OSScan": 133,
+     "Recon-PortScan": 125,
+     "VulnerabilityScan": 50,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00100-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 414,
+     "DDoS-UDP_Flood": 315,
+     "DDoS-TCP_Flood": 273,
+     "DDoS-SynonymousIP_Flood": 263,
+     "DDoS-PSHACK_Flood": 260,
+     "DDoS-SYN_Flood": 241,
+     "DDoS-RSTFINFlood": 224,
+     "Mirai-udpplain": 54,
+     "Mirai-greeth_flood": 48,
+     "Mirai-greip_flood": 41,
+     "DDoS-ICMP_Fragmentation": 28,
+     "DDoS-UDP_Fragmentation": 20,
+     "DDoS-ACK_Fragmentation": 17,
+     "DDoS-SlowLoris": 1,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 899,
+     "DoS-TCP_Flood": 702,
+     "DoS-SYN_Flood": 579,
+     "DoS-HTTP_Flood": 20
+    },
+    "2": {
+     "BenignTraffic": 1657,
+     "Recon-HostDiscovery": 213,
+     "Recon-OSScan": 158,
+     "Recon-PortScan": 115,
+     "VulnerabilityScan": 52,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00021-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 428,
+     "DDoS-UDP_Flood": 354,
+     "DDoS-TCP_Flood": 289,
+     "DDoS-RSTFINFlood": 246,
+     "DDoS-SYN_Flood": 237,
+     "DDoS-PSHACK_Flood": 207,
+     "DDoS-SynonymousIP_Flood": 205,
+     "Mirai-greeth_flood": 69,
+     "Mirai-udpplain": 54,
+     "Mirai-greip_flood": 38,
+     "DDoS-ICMP_Fragmentation": 34,
+     "DDoS-ACK_Fragmentation": 20,
+     "DDoS-UDP_Fragmentation": 18,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 890,
+     "DoS-TCP_Flood": 742,
+     "DoS-SYN_Flood": 553,
+     "DoS-HTTP_Flood": 15
+    },
+    "2": {
+     "BenignTraffic": 1646,
+     "Recon-HostDiscovery": 198,
+     "Recon-PortScan": 153,
+     "Recon-OSScan": 145,
+     "VulnerabilityScan": 56,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00053-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 456,
+     "DDoS-UDP_Flood": 316,
+     "DDoS-PSHACK_Flood": 261,
+     "DDoS-SYN_Flood": 258,
+     "DDoS-TCP_Flood": 240,
+     "DDoS-RSTFINFlood": 234,
+     "DDoS-SynonymousIP_Flood": 224,
+     "Mirai-udpplain": 59,
+     "Mirai-greeth_flood": 50,
+     "Mirai-greip_flood": 43,
+     "DDoS-ICMP_Fragmentation": 28,
+     "DDoS-UDP_Fragmentation": 17,
+     "DDoS-ACK_Fragmentation": 11,
+     "DDoS-HTTP_Flood": 3
+    },
+    "1": {
+     "DoS-UDP_Flood": 892,
+     "DoS-TCP_Flood": 743,
+     "DoS-SYN_Flood": 550,
+     "DoS-HTTP_Flood": 15
+    },
+    "2": {
+     "BenignTraffic": 1653,
+     "Recon-HostDiscovery": 202,
+     "Recon-OSScan": 156,
+     "Recon-PortScan": 139,
+     "VulnerabilityScan": 47,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00065-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 415,
+     "DDoS-UDP_Flood": 325,
+     "DDoS-TCP_Flood": 279,
+     "DDoS-SYN_Flood": 259,
+     "DDoS-RSTFINFlood": 239,
+     "DDoS-PSHACK_Flood": 236,
+     "DDoS-SynonymousIP_Flood": 215,
+     "Mirai-greeth_flood": 66,
+     "Mirai-udpplain": 47,
+     "Mirai-greip_flood": 45,
+     "DDoS-ICMP_Fragmentation": 34,
+     "DDoS-UDP_Fragmentation": 19,
+     "DDoS-ACK_Fragmentation": 19,
+     "DDoS-SlowLoris": 1,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 941,
+     "DoS-TCP_Flood": 730,
+     "DoS-SYN_Flood": 513,
+     "DoS-HTTP_Flood": 16
+    },
+    "2": {
+     "BenignTraffic": 1689,
+     "Recon-HostDiscovery": 207,
+     "Recon-OSScan": 132,
+     "Recon-PortScan": 112,
+     "VulnerabilityScan": 56,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00143-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 430,
+     "DDoS-UDP_Flood": 312,
+     "DDoS-TCP_Flood": 306,
+     "DDoS-PSHACK_Flood": 255,
+     "DDoS-RSTFINFlood": 248,
+     "DDoS-SYN_Flood": 244,
+     "DDoS-SynonymousIP_Flood": 197,
+     "Mirai-udpplain": 57,
+     "Mirai-greeth_flood": 56,
+     "Mirai-greip_flood": 39,
+     "DDoS-ICMP_Fragmentation": 30,
+     "DDoS-ACK_Fragmentation": 13,
+     "DDoS-UDP_Fragmentation": 8,
+     "DDoS-HTTP_Flood": 3,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 914,
+     "DoS-TCP_Flood": 694,
+     "DoS-SYN_Flood": 570,
+     "DoS-HTTP_Flood": 22
+    },
+    "2": {
+     "BenignTraffic": 1621,
+     "Recon-HostDiscovery": 220,
+     "Recon-PortScan": 143,
+     "Recon-OSScan": 139,
+     "VulnerabilityScan": 74,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00156-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 449,
+     "DDoS-UDP_Flood": 320,
+     "DDoS-TCP_Flood": 282,
+     "DDoS-RSTFINFlood": 247,
+     "DDoS-SYN_Flood": 243,
+     "DDoS-PSHACK_Flood": 234,
+     "DDoS-SynonymousIP_Flood": 212,
+     "Mirai-greeth_flood": 66,
+     "Mirai-greip_flood": 44,
+     "Mirai-udpplain": 36,
+     "DDoS-ICMP_Fragmentation": 32,
+     "DDoS-ACK_Fragmentation": 19,
+     "DDoS-UDP_Fragmentation": 10,
+     "DDoS-SlowLoris": 4,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 883,
+     "DoS-TCP_Flood": 742,
+     "DoS-SYN_Flood": 558,
+     "DoS-HTTP_Flood": 17
+    },
+    "2": {
+     "BenignTraffic": 1653,
+     "Recon-HostDiscovery": 212,
+     "Recon-OSScan": 152,
+     "Recon-PortScan": 114,
+     "VulnerabilityScan": 63,
+     "Recon-PingSweep": 6
+    }
+   }
+  },
+  {
+   "file": "part-00077-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 455,
+     "DDoS-UDP_Flood": 335,
+     "DDoS-TCP_Flood": 285,
+     "DDoS-SYN_Flood": 265,
+     "DDoS-RSTFINFlood": 218,
+     "DDoS-PSHACK_Flood": 217,
+     "DDoS-SynonymousIP_Flood": 214,
+     "Mirai-greeth_flood": 61,
+     "Mirai-udpplain": 45,
+     "Mirai-greip_flood": 42,
+     "DDoS-ICMP_Fragmentation": 28,
+     "DDoS-UDP_Fragmentation": 17,
+     "DDoS-ACK_Fragmentation": 12,
+     "DDoS-SlowLoris": 3,
+     "DDoS-HTTP_Flood": 3
+    },
+    "1": {
+     "DoS-UDP_Flood": 902,
+     "DoS-TCP_Flood": 690,
+     "DoS-SYN_Flood": 580,
+     "DoS-HTTP_Flood": 28
+    },
+    "2": {
+     "BenignTraffic": 1657,
+     "Recon-HostDiscovery": 203,
+     "Recon-OSScan": 162,
+     "Recon-PortScan": 116,
+     "VulnerabilityScan": 57,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00135-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 428,
+     "DDoS-UDP_Flood": 341,
+     "DDoS-TCP_Flood": 275,
+     "DDoS-RSTFINFlood": 239,
+     "DDoS-SYN_Flood": 236,
+     "DDoS-SynonymousIP_Flood": 233,
+     "DDoS-PSHACK_Flood": 232,
+     "Mirai-greeth_flood": 68,
+     "Mirai-udpplain": 57,
+     "Mirai-greip_flood": 42,
+     "DDoS-ICMP_Fragmentation": 22,
+     "DDoS-UDP_Fragmentation": 13,
+     "DDoS-ACK_Fragmentation": 10,
+     "DDoS-HTTP_Flood": 3,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 907,
+     "DoS-TCP_Flood": 760,
+     "DoS-SYN_Flood": 519,
+     "DoS-HTTP_Flood": 14
+    },
+    "2": {
+     "BenignTraffic": 1716,
+     "Recon-HostDiscovery": 183,
+     "Recon-OSScan": 129,
+     "Recon-PortScan": 110,
+     "VulnerabilityScan": 62
+    }
+   }
+  },
+  {
+   "file": "part-00146-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 432,
+     "DDoS-UDP_Flood": 315,
+     "DDoS-TCP_Flood": 283,
+     "DDoS-SYN_Flood": 255,
+     "DDoS-PSHACK_Flood": 243,
+     "DDoS-RSTFINFlood": 228,
+     "DDoS-SynonymousIP_Flood": 213,
+     "Mirai-udpplain": 62,
+     "Mirai-greeth_flood": 60,
+     "Mirai-greip_flood": 42,
+     "DDoS-ICMP_Fragmentation": 27,
+     "DDoS-UDP_Fragmentation": 23,
+     "DDoS-ACK_Fragmentation": 15,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 898,
+     "DoS-TCP_Flood": 698,
+     "DoS-SYN_Flood": 573,
+     "DoS-HTTP_Flood": 31
+    },
+    "2": {
+     "BenignTraffic": 1697,
+     "Recon-HostDiscovery": 190,
+     "Recon-OSScan": 129,
+     "Recon-PortScan": 114,
+     "VulnerabilityScan": 64,
+     "Recon-PingSweep": 6
+    }
+   }
+  },
+  {
+   "file": "part-00161-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 420,
+     "DDoS-UDP_Flood": 328,
+     "DDoS-SYN_Flood": 266,
+     "DDoS-TCP_Flood": 259,
+     "DDoS-PSHACK_Flood": 248,
+     "DDoS-RSTFINFlood": 247,
+     "DDoS-SynonymousIP_Flood": 219,
+     "Mirai-greeth_flood": 61,
+     "Mirai-udpplain": 53,
+     "Mirai-greip_flood": 37,
+     "DDoS-ACK_Fragmentation": 23,
+     "DDoS-ICMP_Fragmentation": 20,
+     "DDoS-UDP_Fragmentation": 15,
+     "DDoS-SlowLoris": 2,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 886,
+     "DoS-TCP_Flood": 747,
+     "DoS-SYN_Flood": 541,
+     "DoS-HTTP_Flood": 26
+    },
+    "2": {
+     "BenignTraffic": 1677,
+     "Recon-HostDiscovery": 200,
+     "Recon-OSScan": 138,
+     "Recon-PortScan": 121,
+     "VulnerabilityScan": 62,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00043-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 421,
+     "DDoS-UDP_Flood": 304,
+     "DDoS-TCP_Flood": 277,
+     "DDoS-PSHACK_Flood": 260,
+     "DDoS-SynonymousIP_Flood": 245,
+     "DDoS-RSTFINFlood": 242,
+     "DDoS-SYN_Flood": 238,
+     "Mirai-greeth_flood": 67,
+     "Mirai-udpplain": 50,
+     "Mirai-greip_flood": 42,
+     "DDoS-ICMP_Fragmentation": 20,
+     "DDoS-ACK_Fragmentation": 18,
+     "DDoS-UDP_Fragmentation": 13,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 901,
+     "DoS-TCP_Flood": 685,
+     "DoS-SYN_Flood": 593,
+     "DoS-HTTP_Flood": 21
+    },
+    "2": {
+     "BenignTraffic": 1664,
+     "Recon-HostDiscovery": 196,
+     "Recon-OSScan": 136,
+     "Recon-PortScan": 132,
+     "VulnerabilityScan": 69,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00122-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 459,
+     "DDoS-UDP_Flood": 299,
+     "DDoS-TCP_Flood": 267,
+     "DDoS-RSTFINFlood": 251,
+     "DDoS-SynonymousIP_Flood": 241,
+     "DDoS-PSHACK_Flood": 230,
+     "DDoS-SYN_Flood": 229,
+     "Mirai-greeth_flood": 61,
+     "Mirai-greip_flood": 54,
+     "Mirai-udpplain": 52,
+     "DDoS-ICMP_Fragmentation": 23,
+     "DDoS-UDP_Fragmentation": 22,
+     "DDoS-ACK_Fragmentation": 7,
+     "DDoS-HTTP_Flood": 3,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 923,
+     "DoS-TCP_Flood": 725,
+     "DoS-SYN_Flood": 534,
+     "DoS-HTTP_Flood": 18
+    },
+    "2": {
+     "BenignTraffic": 1645,
+     "Recon-HostDiscovery": 217,
+     "Recon-OSScan": 159,
+     "Recon-PortScan": 117,
+     "VulnerabilityScan": 57,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00067-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 410,
+     "DDoS-UDP_Flood": 304,
+     "DDoS-TCP_Flood": 293,
+     "DDoS-SYN_Flood": 260,
+     "DDoS-SynonymousIP_Flood": 244,
+     "DDoS-PSHACK_Flood": 239,
+     "DDoS-RSTFINFlood": 238,
+     "Mirai-udpplain": 61,
+     "Mirai-greeth_flood": 53,
+     "Mirai-greip_flood": 41,
+     "DDoS-ICMP_Fragmentation": 23,
+     "DDoS-UDP_Fragmentation": 20,
+     "DDoS-ACK_Fragmentation": 11,
+     "DDoS-SlowLoris": 3
+    },
+    "1": {
+     "DoS-UDP_Flood": 891,
+     "DoS-TCP_Flood": 701,
+     "DoS-SYN_Flood": 584,
+     "DoS-HTTP_Flood": 24
+    },
+    "2": {
+     "BenignTraffic": 1644,
+     "Recon-HostDiscovery": 205,
+     "Recon-OSScan": 155,
+     "Recon-PortScan": 126,
+     "VulnerabilityScan": 67,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00112-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 420,
+     "DDoS-UDP_Flood": 323,
+     "DDoS-TCP_Flood": 267,
+     "DDoS-RSTFINFlood": 262,
+     "DDoS-SYN_Flood": 258,
+     "DDoS-PSHACK_Flood": 227,
+     "DDoS-SynonymousIP_Flood": 208,
+     "Mirai-greeth_flood": 69,
+     "Mirai-udpplain": 56,
+     "Mirai-greip_flood": 40,
+     "DDoS-ICMP_Fragmentation": 37,
+     "DDoS-ACK_Fragmentation": 18,
+     "DDoS-UDP_Fragmentation": 13,
+     "DDoS-SlowLoris": 1,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 893,
+     "DoS-TCP_Flood": 701,
+     "DoS-SYN_Flood": 584,
+     "DoS-HTTP_Flood": 22
+    },
+    "2": {
+     "BenignTraffic": 1647,
+     "Recon-HostDiscovery": 213,
+     "Recon-OSScan": 139,
+     "Recon-PortScan": 139,
+     "VulnerabilityScan": 54,
+     "Recon-PingSweep": 8
+    }
+   }
+  },
+  {
+   "file": "part-00073-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 463,
+     "DDoS-UDP_Flood": 311,
+     "DDoS-TCP_Flood": 260,
+     "DDoS-SYN_Flood": 244,
+     "DDoS-RSTFINFlood": 242,
+     "DDoS-PSHACK_Flood": 241,
+     "DDoS-SynonymousIP_Flood": 196,
+     "Mirai-greeth_flood": 66,
+     "Mirai-greip_flood": 60,
+     "Mirai-udpplain": 54,
+     "DDoS-ICMP_Fragmentation": 29,
+     "DDoS-ACK_Fragmentation": 21,
+     "DDoS-UDP_Fragmentation": 10,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 894,
+     "DoS-TCP_Flood": 749,
+     "DoS-SYN_Flood": 543,
+     "DoS-HTTP_Flood": 14
+    },
+    "2": {
+     "BenignTraffic": 1686,
+     "Recon-HostDiscovery": 187,
+     "Recon-OSScan": 136,
+     "Recon-PortScan": 135,
+     "VulnerabilityScan": 52,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00010-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 444,
+     "DDoS-UDP_Flood": 330,
+     "DDoS-TCP_Flood": 270,
+     "DDoS-SYN_Flood": 262,
+     "DDoS-RSTFINFlood": 241,
+     "DDoS-PSHACK_Flood": 239,
+     "DDoS-SynonymousIP_Flood": 205,
+     "Mirai-greeth_flood": 67,
+     "Mirai-udpplain": 49,
+     "Mirai-greip_flood": 39,
+     "DDoS-UDP_Fragmentation": 24,
+     "DDoS-ICMP_Fragmentation": 15,
+     "DDoS-ACK_Fragmentation": 13,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 895,
+     "DoS-TCP_Flood": 723,
+     "DoS-SYN_Flood": 565,
+     "DoS-HTTP_Flood": 17
+    },
+    "2": {
+     "BenignTraffic": 1669,
+     "Recon-HostDiscovery": 200,
+     "Recon-OSScan": 171,
+     "Recon-PortScan": 103,
+     "VulnerabilityScan": 56,
+     "Recon-PingSweep": 1
+    }
+   }
+  },
+  {
+   "file": "part-00154-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 448,
+     "DDoS-UDP_Flood": 360,
+     "DDoS-PSHACK_Flood": 263,
+     "DDoS-TCP_Flood": 248,
+     "DDoS-RSTFINFlood": 229,
+     "DDoS-SynonymousIP_Flood": 221,
+     "DDoS-SYN_Flood": 220,
+     "Mirai-udpplain": 55,
+     "Mirai-greeth_flood": 49,
+     "Mirai-greip_flood": 48,
+     "DDoS-ICMP_Fragmentation": 27,
+     "DDoS-UDP_Fragmentation": 16,
+     "DDoS-ACK_Fragmentation": 15,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 890,
+     "DoS-TCP_Flood": 758,
+     "DoS-SYN_Flood": 538,
+     "DoS-HTTP_Flood": 14
+    },
+    "2": {
+     "BenignTraffic": 1643,
+     "Recon-HostDiscovery": 212,
+     "Recon-OSScan": 151,
+     "Recon-PortScan": 141,
+     "VulnerabilityScan": 50,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00118-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 407,
+     "DDoS-UDP_Flood": 310,
+     "DDoS-RSTFINFlood": 272,
+     "DDoS-TCP_Flood": 266,
+     "DDoS-PSHACK_Flood": 264,
+     "DDoS-SYN_Flood": 233,
+     "DDoS-SynonymousIP_Flood": 226,
+     "Mirai-greeth_flood": 58,
+     "Mirai-greip_flood": 54,
+     "Mirai-udpplain": 46,
+     "DDoS-ICMP_Fragmentation": 25,
+     "DDoS-ACK_Fragmentation": 19,
+     "DDoS-UDP_Fragmentation": 17,
+     "DDoS-SlowLoris": 2,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 929,
+     "DoS-TCP_Flood": 696,
+     "DoS-SYN_Flood": 557,
+     "DoS-HTTP_Flood": 18
+    },
+    "2": {
+     "BenignTraffic": 1643,
+     "Recon-HostDiscovery": 222,
+     "Recon-OSScan": 147,
+     "Recon-PortScan": 116,
+     "VulnerabilityScan": 69,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00089-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 446,
+     "DDoS-UDP_Flood": 295,
+     "DDoS-TCP_Flood": 278,
+     "DDoS-PSHACK_Flood": 259,
+     "DDoS-SYN_Flood": 251,
+     "DDoS-RSTFINFlood": 235,
+     "DDoS-SynonymousIP_Flood": 198,
+     "Mirai-udpplain": 60,
+     "Mirai-greeth_flood": 51,
+     "Mirai-greip_flood": 47,
+     "DDoS-ICMP_Fragmentation": 29,
+     "DDoS-UDP_Fragmentation": 27,
+     "DDoS-ACK_Fragmentation": 21,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 920,
+     "DoS-TCP_Flood": 726,
+     "DoS-SYN_Flood": 533,
+     "DoS-HTTP_Flood": 21
+    },
+    "2": {
+     "BenignTraffic": 1628,
+     "Recon-HostDiscovery": 235,
+     "Recon-OSScan": 148,
+     "Recon-PortScan": 127,
+     "VulnerabilityScan": 58,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00150-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 426,
+     "DDoS-UDP_Flood": 311,
+     "DDoS-TCP_Flood": 282,
+     "DDoS-PSHACK_Flood": 264,
+     "DDoS-RSTFINFlood": 251,
+     "DDoS-SYN_Flood": 244,
+     "DDoS-SynonymousIP_Flood": 223,
+     "Mirai-greeth_flood": 49,
+     "Mirai-greip_flood": 46,
+     "Mirai-udpplain": 42,
+     "DDoS-ICMP_Fragmentation": 29,
+     "DDoS-UDP_Fragmentation": 18,
+     "DDoS-ACK_Fragmentation": 14,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 900,
+     "DoS-TCP_Flood": 755,
+     "DoS-SYN_Flood": 532,
+     "DoS-HTTP_Flood": 13
+    },
+    "2": {
+     "BenignTraffic": 1640,
+     "Recon-HostDiscovery": 220,
+     "Recon-PortScan": 141,
+     "Recon-OSScan": 134,
+     "VulnerabilityScan": 61,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00142-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 453,
+     "DDoS-TCP_Flood": 287,
+     "DDoS-UDP_Flood": 275,
+     "DDoS-RSTFINFlood": 262,
+     "DDoS-PSHACK_Flood": 246,
+     "DDoS-SYN_Flood": 223,
+     "DDoS-SynonymousIP_Flood": 222,
+     "Mirai-greeth_flood": 62,
+     "Mirai-udpplain": 61,
+     "Mirai-greip_flood": 44,
+     "DDoS-ICMP_Fragmentation": 26,
+     "DDoS-ACK_Fragmentation": 19,
+     "DDoS-UDP_Fragmentation": 17,
+     "DDoS-HTTP_Flood": 3
+    },
+    "1": {
+     "DoS-UDP_Flood": 933,
+     "DoS-TCP_Flood": 729,
+     "DoS-SYN_Flood": 521,
+     "DoS-HTTP_Flood": 17
+    },
+    "2": {
+     "BenignTraffic": 1692,
+     "Recon-HostDiscovery": 205,
+     "Recon-OSScan": 125,
+     "Recon-PortScan": 109,
+     "VulnerabilityScan": 64,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00145-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 438,
+     "DDoS-UDP_Flood": 323,
+     "DDoS-TCP_Flood": 288,
+     "DDoS-PSHACK_Flood": 259,
+     "DDoS-RSTFINFlood": 244,
+     "DDoS-SYN_Flood": 222,
+     "DDoS-SynonymousIP_Flood": 206,
+     "Mirai-udpplain": 67,
+     "Mirai-greeth_flood": 57,
+     "Mirai-greip_flood": 41,
+     "DDoS-ICMP_Fragmentation": 22,
+     "DDoS-ACK_Fragmentation": 19,
+     "DDoS-UDP_Fragmentation": 10,
+     "DDoS-SlowLoris": 3,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 861,
+     "DoS-TCP_Flood": 768,
+     "DoS-SYN_Flood": 550,
+     "DoS-HTTP_Flood": 21
+    },
+    "2": {
+     "BenignTraffic": 1628,
+     "Recon-HostDiscovery": 209,
+     "Recon-OSScan": 171,
+     "Recon-PortScan": 133,
+     "VulnerabilityScan": 57,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00167-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 415,
+     "DDoS-UDP_Flood": 351,
+     "DDoS-TCP_Flood": 271,
+     "DDoS-SYN_Flood": 255,
+     "DDoS-PSHACK_Flood": 246,
+     "DDoS-RSTFINFlood": 245,
+     "DDoS-SynonymousIP_Flood": 201,
+     "Mirai-greeth_flood": 55,
+     "Mirai-udpplain": 54,
+     "Mirai-greip_flood": 40,
+     "DDoS-ICMP_Fragmentation": 27,
+     "DDoS-ACK_Fragmentation": 19,
+     "DDoS-UDP_Fragmentation": 16,
+     "DDoS-SlowLoris": 3,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 921,
+     "DoS-TCP_Flood": 711,
+     "DoS-SYN_Flood": 561,
+     "DoS-HTTP_Flood": 7
+    },
+    "2": {
+     "BenignTraffic": 1677,
+     "Recon-HostDiscovery": 197,
+     "Recon-PortScan": 142,
+     "Recon-OSScan": 126,
+     "VulnerabilityScan": 53,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00132-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 427,
+     "DDoS-UDP_Flood": 305,
+     "DDoS-PSHACK_Flood": 260,
+     "DDoS-TCP_Flood": 256,
+     "DDoS-RSTFINFlood": 247,
+     "DDoS-SYN_Flood": 231,
+     "DDoS-SynonymousIP_Flood": 224,
+     "Mirai-greeth_flood": 68,
+     "Mirai-udpplain": 54,
+     "DDoS-ICMP_Fragmentation": 45,
+     "Mirai-greip_flood": 38,
+     "DDoS-ACK_Fragmentation": 22,
+     "DDoS-UDP_Fragmentation": 17,
+     "DDoS-HTTP_Flood": 5,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 891,
+     "DoS-TCP_Flood": 718,
+     "DoS-SYN_Flood": 579,
+     "DoS-HTTP_Flood": 12
+    },
+    "2": {
+     "BenignTraffic": 1661,
+     "Recon-HostDiscovery": 199,
+     "Recon-OSScan": 158,
+     "Recon-PortScan": 116,
+     "VulnerabilityScan": 63,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00058-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 438,
+     "DDoS-UDP_Flood": 343,
+     "DDoS-TCP_Flood": 276,
+     "DDoS-SYN_Flood": 258,
+     "DDoS-RSTFINFlood": 237,
+     "DDoS-SynonymousIP_Flood": 222,
+     "DDoS-PSHACK_Flood": 204,
+     "Mirai-greeth_flood": 76,
+     "Mirai-udpplain": 54,
+     "Mirai-greip_flood": 37,
+     "DDoS-ICMP_Fragmentation": 22,
+     "DDoS-ACK_Fragmentation": 19,
+     "DDoS-UDP_Fragmentation": 12,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 875,
+     "DoS-TCP_Flood": 759,
+     "DoS-SYN_Flood": 553,
+     "DoS-HTTP_Flood": 13
+    },
+    "2": {
+     "BenignTraffic": 1672,
+     "Recon-HostDiscovery": 201,
+     "Recon-PortScan": 136,
+     "Recon-OSScan": 129,
+     "VulnerabilityScan": 56,
+     "Recon-PingSweep": 6
+    }
+   }
+  },
+  {
+   "file": "part-00163-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 451,
+     "DDoS-UDP_Flood": 308,
+     "DDoS-SYN_Flood": 254,
+     "DDoS-PSHACK_Flood": 254,
+     "DDoS-TCP_Flood": 251,
+     "DDoS-RSTFINFlood": 227,
+     "DDoS-SynonymousIP_Flood": 220,
+     "Mirai-udpplain": 73,
+     "Mirai-greeth_flood": 62,
+     "Mirai-greip_flood": 43,
+     "DDoS-ICMP_Fragmentation": 20,
+     "DDoS-UDP_Fragmentation": 19,
+     "DDoS-ACK_Fragmentation": 15,
+     "DDoS-SlowLoris": 2,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 890,
+     "DoS-TCP_Flood": 722,
+     "DoS-SYN_Flood": 567,
+     "DoS-HTTP_Flood": 21
+    },
+    "2": {
+     "BenignTraffic": 1690,
+     "Recon-HostDiscovery": 200,
+     "Recon-OSScan": 132,
+     "Recon-PortScan": 116,
+     "VulnerabilityScan": 60,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00059-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 402,
+     "DDoS-UDP_Flood": 315,
+     "DDoS-RSTFINFlood": 270,
+     "DDoS-SYN_Flood": 255,
+     "DDoS-PSHACK_Flood": 251,
+     "DDoS-TCP_Flood": 233,
+     "DDoS-SynonymousIP_Flood": 227,
+     "Mirai-greeth_flood": 66,
+     "Mirai-greip_flood": 58,
+     "Mirai-udpplain": 56,
+     "DDoS-UDP_Fragmentation": 24,
+     "DDoS-ICMP_Fragmentation": 24,
+     "DDoS-ACK_Fragmentation": 16,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 960,
+     "DoS-TCP_Flood": 676,
+     "DoS-SYN_Flood": 546,
+     "DoS-HTTP_Flood": 18
+    },
+    "2": {
+     "BenignTraffic": 1674,
+     "Recon-HostDiscovery": 210,
+     "Recon-OSScan": 142,
+     "Recon-PortScan": 121,
+     "VulnerabilityScan": 51,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00040-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "train",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 446,
+     "DDoS-UDP_Flood": 335,
+     "DDoS-TCP_Flood": 272,
+     "DDoS-RSTFINFlood": 249,
+     "DDoS-PSHACK_Flood": 247,
+     "DDoS-SYN_Flood": 242,
+     "DDoS-SynonymousIP_Flood": 195,
+     "Mirai-udpplain": 60,
+     "Mirai-greeth_flood": 60,
+     "Mirai-greip_flood": 39,
+     "DDoS-ICMP_Fragmentation": 25,
+     "DDoS-UDP_Fragmentation": 19,
+     "DDoS-ACK_Fragmentation": 11
+    },
+    "1": {
+     "DoS-UDP_Flood": 924,
+     "DoS-TCP_Flood": 740,
+     "DoS-SYN_Flood": 518,
+     "DoS-HTTP_Flood": 18
+    },
+    "2": {
+     "BenignTraffic": 1697,
+     "Recon-HostDiscovery": 185,
+     "Recon-PortScan": 141,
+     "Recon-OSScan": 124,
+     "VulnerabilityScan": 49,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00099-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 422,
+     "DDoS-UDP_Flood": 326,
+     "DDoS-TCP_Flood": 281,
+     "DDoS-PSHACK_Flood": 253,
+     "DDoS-SynonymousIP_Flood": 231,
+     "DDoS-SYN_Flood": 229,
+     "DDoS-RSTFINFlood": 227,
+     "Mirai-greeth_flood": 70,
+     "Mirai-udpplain": 46,
+     "Mirai-greip_flood": 44,
+     "DDoS-ACK_Fragmentation": 22,
+     "DDoS-UDP_Fragmentation": 21,
+     "DDoS-ICMP_Fragmentation": 21,
+     "DDoS-HTTP_Flood": 5,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 914,
+     "DoS-TCP_Flood": 691,
+     "DoS-SYN_Flood": 567,
+     "DoS-HTTP_Flood": 28
+    },
+    "2": {
+     "BenignTraffic": 1672,
+     "Recon-HostDiscovery": 182,
+     "Recon-OSScan": 154,
+     "Recon-PortScan": 125,
+     "VulnerabilityScan": 65,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00157-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 443,
+     "DDoS-UDP_Flood": 314,
+     "DDoS-TCP_Flood": 280,
+     "DDoS-RSTFINFlood": 271,
+     "DDoS-SYN_Flood": 256,
+     "DDoS-PSHACK_Flood": 245,
+     "DDoS-SynonymousIP_Flood": 199,
+     "Mirai-udpplain": 58,
+     "Mirai-greeth_flood": 51,
+     "Mirai-greip_flood": 31,
+     "DDoS-ICMP_Fragmentation": 25,
+     "DDoS-UDP_Fragmentation": 14,
+     "DDoS-ACK_Fragmentation": 12,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 911,
+     "DoS-TCP_Flood": 704,
+     "DoS-SYN_Flood": 566,
+     "DoS-HTTP_Flood": 19
+    },
+    "2": {
+     "BenignTraffic": 1633,
+     "Recon-HostDiscovery": 198,
+     "Recon-OSScan": 159,
+     "Recon-PortScan": 140,
+     "VulnerabilityScan": 65,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00068-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 401,
+     "DDoS-UDP_Flood": 306,
+     "DDoS-TCP_Flood": 285,
+     "DDoS-RSTFINFlood": 261,
+     "DDoS-PSHACK_Flood": 252,
+     "DDoS-SYN_Flood": 250,
+     "DDoS-SynonymousIP_Flood": 219,
+     "Mirai-greeth_flood": 71,
+     "Mirai-greip_flood": 48,
+     "Mirai-udpplain": 43,
+     "DDoS-ICMP_Fragmentation": 26,
+     "DDoS-UDP_Fragmentation": 19,
+     "DDoS-ACK_Fragmentation": 13,
+     "DDoS-SlowLoris": 3,
+     "DDoS-HTTP_Flood": 3
+    },
+    "1": {
+     "DoS-UDP_Flood": 878,
+     "DoS-TCP_Flood": 743,
+     "DoS-SYN_Flood": 560,
+     "DoS-HTTP_Flood": 19
+    },
+    "2": {
+     "BenignTraffic": 1670,
+     "Recon-HostDiscovery": 205,
+     "Recon-OSScan": 148,
+     "Recon-PortScan": 119,
+     "VulnerabilityScan": 57,
+     "Recon-PingSweep": 1
+    }
+   }
+  },
+  {
+   "file": "part-00087-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 452,
+     "DDoS-UDP_Flood": 336,
+     "DDoS-TCP_Flood": 270,
+     "DDoS-SYN_Flood": 256,
+     "DDoS-SynonymousIP_Flood": 243,
+     "DDoS-PSHACK_Flood": 224,
+     "DDoS-RSTFINFlood": 218,
+     "Mirai-greeth_flood": 54,
+     "Mirai-greip_flood": 52,
+     "Mirai-udpplain": 47,
+     "DDoS-ICMP_Fragmentation": 26,
+     "DDoS-UDP_Fragmentation": 11,
+     "DDoS-ACK_Fragmentation": 10,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 901,
+     "DoS-TCP_Flood": 707,
+     "DoS-SYN_Flood": 573,
+     "DoS-HTTP_Flood": 19
+    },
+    "2": {
+     "BenignTraffic": 1665,
+     "Recon-HostDiscovery": 214,
+     "Recon-PortScan": 144,
+     "Recon-OSScan": 120,
+     "VulnerabilityScan": 57
+    }
+   }
+  },
+  {
+   "file": "part-00063-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 458,
+     "DDoS-UDP_Flood": 345,
+     "DDoS-TCP_Flood": 261,
+     "DDoS-SYN_Flood": 257,
+     "DDoS-PSHACK_Flood": 242,
+     "DDoS-RSTFINFlood": 214,
+     "DDoS-SynonymousIP_Flood": 206,
+     "Mirai-greeth_flood": 54,
+     "Mirai-udpplain": 53,
+     "Mirai-greip_flood": 49,
+     "DDoS-ICMP_Fragmentation": 21,
+     "DDoS-ACK_Fragmentation": 19,
+     "DDoS-UDP_Fragmentation": 18,
+     "DDoS-SlowLoris": 2,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 911,
+     "DoS-TCP_Flood": 713,
+     "DoS-SYN_Flood": 543,
+     "DoS-HTTP_Flood": 33
+    },
+    "2": {
+     "BenignTraffic": 1676,
+     "Recon-HostDiscovery": 191,
+     "Recon-OSScan": 144,
+     "Recon-PortScan": 130,
+     "VulnerabilityScan": 55,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00131-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 420,
+     "DDoS-UDP_Flood": 349,
+     "DDoS-TCP_Flood": 269,
+     "DDoS-SYN_Flood": 250,
+     "DDoS-PSHACK_Flood": 235,
+     "DDoS-SynonymousIP_Flood": 233,
+     "DDoS-RSTFINFlood": 222,
+     "Mirai-greeth_flood": 56,
+     "Mirai-udpplain": 45,
+     "Mirai-greip_flood": 38,
+     "DDoS-ICMP_Fragmentation": 29,
+     "DDoS-ACK_Fragmentation": 26,
+     "DDoS-UDP_Fragmentation": 23,
+     "DDoS-HTTP_Flood": 3,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 912,
+     "DoS-TCP_Flood": 689,
+     "DoS-SYN_Flood": 578,
+     "DoS-HTTP_Flood": 21
+    },
+    "2": {
+     "BenignTraffic": 1613,
+     "Recon-HostDiscovery": 224,
+     "Recon-OSScan": 171,
+     "Recon-PortScan": 116,
+     "VulnerabilityScan": 70,
+     "Recon-PingSweep": 6
+    }
+   }
+  },
+  {
+   "file": "part-00079-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 392,
+     "DDoS-UDP_Flood": 339,
+     "DDoS-PSHACK_Flood": 271,
+     "DDoS-TCP_Flood": 259,
+     "DDoS-RSTFINFlood": 250,
+     "DDoS-SYN_Flood": 246,
+     "DDoS-SynonymousIP_Flood": 216,
+     "Mirai-greip_flood": 55,
+     "Mirai-udpplain": 49,
+     "Mirai-greeth_flood": 49,
+     "DDoS-ICMP_Fragmentation": 31,
+     "DDoS-UDP_Fragmentation": 24,
+     "DDoS-ACK_Fragmentation": 14,
+     "DDoS-HTTP_Flood": 4,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 914,
+     "DoS-TCP_Flood": 715,
+     "DoS-SYN_Flood": 550,
+     "DoS-HTTP_Flood": 21
+    },
+    "2": {
+     "BenignTraffic": 1658,
+     "Recon-HostDiscovery": 226,
+     "Recon-OSScan": 150,
+     "Recon-PortScan": 105,
+     "VulnerabilityScan": 56,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00007-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 451,
+     "DDoS-UDP_Flood": 326,
+     "DDoS-SYN_Flood": 268,
+     "DDoS-PSHACK_Flood": 257,
+     "DDoS-TCP_Flood": 254,
+     "DDoS-RSTFINFlood": 231,
+     "DDoS-SynonymousIP_Flood": 204,
+     "Mirai-udpplain": 60,
+     "Mirai-greip_flood": 46,
+     "Mirai-greeth_flood": 46,
+     "DDoS-ICMP_Fragmentation": 24,
+     "DDoS-ACK_Fragmentation": 15,
+     "DDoS-UDP_Fragmentation": 13,
+     "DDoS-SlowLoris": 3,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 903,
+     "DoS-TCP_Flood": 727,
+     "DoS-SYN_Flood": 548,
+     "DoS-HTTP_Flood": 22
+    },
+    "2": {
+     "BenignTraffic": 1654,
+     "Recon-HostDiscovery": 216,
+     "Recon-OSScan": 153,
+     "Recon-PortScan": 134,
+     "VulnerabilityScan": 39,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00072-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 432,
+     "DDoS-UDP_Flood": 334,
+     "DDoS-TCP_Flood": 268,
+     "DDoS-PSHACK_Flood": 263,
+     "DDoS-SYN_Flood": 257,
+     "DDoS-RSTFINFlood": 245,
+     "DDoS-SynonymousIP_Flood": 202,
+     "Mirai-greeth_flood": 57,
+     "Mirai-udpplain": 49,
+     "Mirai-greip_flood": 41,
+     "DDoS-ICMP_Fragmentation": 24,
+     "DDoS-UDP_Fragmentation": 13,
+     "DDoS-ACK_Fragmentation": 12,
+     "DDoS-HTTP_Flood": 3
+    },
+    "1": {
+     "DoS-UDP_Flood": 904,
+     "DoS-TCP_Flood": 714,
+     "DoS-SYN_Flood": 560,
+     "DoS-HTTP_Flood": 22
+    },
+    "2": {
+     "BenignTraffic": 1645,
+     "Recon-HostDiscovery": 224,
+     "Recon-OSScan": 135,
+     "Recon-PortScan": 133,
+     "VulnerabilityScan": 60,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00016-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 449,
+     "DDoS-UDP_Flood": 325,
+     "DDoS-TCP_Flood": 273,
+     "DDoS-PSHACK_Flood": 236,
+     "DDoS-SYN_Flood": 226,
+     "DDoS-SynonymousIP_Flood": 225,
+     "DDoS-RSTFINFlood": 220,
+     "Mirai-greeth_flood": 67,
+     "Mirai-udpplain": 56,
+     "Mirai-greip_flood": 51,
+     "DDoS-ICMP_Fragmentation": 26,
+     "DDoS-UDP_Fragmentation": 25,
+     "DDoS-ACK_Fragmentation": 16,
+     "DDoS-SlowLoris": 3,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 894,
+     "DoS-TCP_Flood": 712,
+     "DoS-SYN_Flood": 575,
+     "DoS-HTTP_Flood": 19
+    },
+    "2": {
+     "BenignTraffic": 1661,
+     "Recon-HostDiscovery": 211,
+     "Recon-OSScan": 142,
+     "Recon-PortScan": 119,
+     "VulnerabilityScan": 62,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00162-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 434,
+     "DDoS-UDP_Flood": 320,
+     "DDoS-TCP_Flood": 272,
+     "DDoS-SYN_Flood": 264,
+     "DDoS-RSTFINFlood": 258,
+     "DDoS-SynonymousIP_Flood": 227,
+     "DDoS-PSHACK_Flood": 208,
+     "Mirai-greeth_flood": 55,
+     "Mirai-udpplain": 46,
+     "Mirai-greip_flood": 39,
+     "DDoS-ICMP_Fragmentation": 35,
+     "DDoS-ACK_Fragmentation": 20,
+     "DDoS-UDP_Fragmentation": 17,
+     "DDoS-HTTP_Flood": 4,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 909,
+     "DoS-TCP_Flood": 708,
+     "DoS-SYN_Flood": 565,
+     "DoS-HTTP_Flood": 18
+    },
+    "2": {
+     "BenignTraffic": 1677,
+     "Recon-HostDiscovery": 207,
+     "Recon-OSScan": 143,
+     "Recon-PortScan": 118,
+     "VulnerabilityScan": 49,
+     "Recon-PingSweep": 6
+    }
+   }
+  },
+  {
+   "file": "part-00095-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 471,
+     "DDoS-UDP_Flood": 315,
+     "DDoS-TCP_Flood": 283,
+     "DDoS-SYN_Flood": 259,
+     "DDoS-RSTFINFlood": 243,
+     "DDoS-SynonymousIP_Flood": 217,
+     "DDoS-PSHACK_Flood": 211,
+     "Mirai-greeth_flood": 51,
+     "Mirai-greip_flood": 47,
+     "Mirai-udpplain": 43,
+     "DDoS-ICMP_Fragmentation": 30,
+     "DDoS-ACK_Fragmentation": 15,
+     "DDoS-UDP_Fragmentation": 13,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 898,
+     "DoS-TCP_Flood": 720,
+     "DoS-SYN_Flood": 562,
+     "DoS-HTTP_Flood": 20
+    },
+    "2": {
+     "BenignTraffic": 1678,
+     "Recon-HostDiscovery": 201,
+     "Recon-OSScan": 134,
+     "Recon-PortScan": 120,
+     "VulnerabilityScan": 65,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00048-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 422,
+     "DDoS-UDP_Flood": 343,
+     "DDoS-TCP_Flood": 263,
+     "DDoS-RSTFINFlood": 246,
+     "DDoS-PSHACK_Flood": 239,
+     "DDoS-SYN_Flood": 236,
+     "DDoS-SynonymousIP_Flood": 225,
+     "Mirai-udpplain": 59,
+     "Mirai-greeth_flood": 56,
+     "Mirai-greip_flood": 51,
+     "DDoS-ICMP_Fragmentation": 24,
+     "DDoS-UDP_Fragmentation": 18,
+     "DDoS-ACK_Fragmentation": 16,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 885,
+     "DoS-TCP_Flood": 723,
+     "DoS-SYN_Flood": 569,
+     "DoS-HTTP_Flood": 23
+    },
+    "2": {
+     "BenignTraffic": 1661,
+     "Recon-HostDiscovery": 192,
+     "Recon-OSScan": 150,
+     "Recon-PortScan": 134,
+     "VulnerabilityScan": 62,
+     "Recon-PingSweep": 1
+    }
+   }
+  },
+  {
+   "file": "part-00026-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 434,
+     "DDoS-UDP_Flood": 319,
+     "DDoS-SYN_Flood": 270,
+     "DDoS-TCP_Flood": 268,
+     "DDoS-PSHACK_Flood": 255,
+     "DDoS-RSTFINFlood": 237,
+     "DDoS-SynonymousIP_Flood": 220,
+     "Mirai-udpplain": 49,
+     "Mirai-greeth_flood": 41,
+     "Mirai-greip_flood": 33,
+     "DDoS-ICMP_Fragmentation": 30,
+     "DDoS-UDP_Fragmentation": 22,
+     "DDoS-ACK_Fragmentation": 20,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 884,
+     "DoS-TCP_Flood": 732,
+     "DoS-SYN_Flood": 559,
+     "DoS-HTTP_Flood": 25
+    },
+    "2": {
+     "BenignTraffic": 1682,
+     "Recon-HostDiscovery": 203,
+     "Recon-OSScan": 144,
+     "Recon-PortScan": 121,
+     "VulnerabilityScan": 47,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00046-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 428,
+     "DDoS-UDP_Flood": 343,
+     "DDoS-RSTFINFlood": 268,
+     "DDoS-SYN_Flood": 263,
+     "DDoS-TCP_Flood": 241,
+     "DDoS-PSHACK_Flood": 240,
+     "DDoS-SynonymousIP_Flood": 189,
+     "Mirai-greeth_flood": 62,
+     "Mirai-udpplain": 52,
+     "Mirai-greip_flood": 47,
+     "DDoS-ICMP_Fragmentation": 29,
+     "DDoS-UDP_Fragmentation": 26,
+     "DDoS-ACK_Fragmentation": 8,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 925,
+     "DoS-TCP_Flood": 704,
+     "DoS-SYN_Flood": 560,
+     "DoS-HTTP_Flood": 11
+    },
+    "2": {
+     "BenignTraffic": 1657,
+     "Recon-HostDiscovery": 200,
+     "Recon-OSScan": 153,
+     "Recon-PortScan": 137,
+     "VulnerabilityScan": 50,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00078-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 437,
+     "DDoS-UDP_Flood": 299,
+     "DDoS-TCP_Flood": 295,
+     "DDoS-PSHACK_Flood": 257,
+     "DDoS-RSTFINFlood": 248,
+     "DDoS-SYN_Flood": 234,
+     "DDoS-SynonymousIP_Flood": 223,
+     "Mirai-greeth_flood": 50,
+     "Mirai-greip_flood": 46,
+     "Mirai-udpplain": 44,
+     "DDoS-ICMP_Fragmentation": 26,
+     "DDoS-UDP_Fragmentation": 23,
+     "DDoS-ACK_Fragmentation": 16,
+     "DDoS-HTTP_Flood": 1,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 913,
+     "DoS-TCP_Flood": 711,
+     "DoS-SYN_Flood": 545,
+     "DoS-HTTP_Flood": 31
+    },
+    "2": {
+     "BenignTraffic": 1677,
+     "Recon-HostDiscovery": 202,
+     "Recon-OSScan": 147,
+     "Recon-PortScan": 118,
+     "VulnerabilityScan": 51,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00030-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 433,
+     "DDoS-UDP_Flood": 367,
+     "DDoS-TCP_Flood": 257,
+     "DDoS-SYN_Flood": 252,
+     "DDoS-RSTFINFlood": 249,
+     "DDoS-PSHACK_Flood": 234,
+     "DDoS-SynonymousIP_Flood": 177,
+     "Mirai-greeth_flood": 55,
+     "Mirai-greip_flood": 52,
+     "Mirai-udpplain": 50,
+     "DDoS-ICMP_Fragmentation": 35,
+     "DDoS-UDP_Fragmentation": 19,
+     "DDoS-ACK_Fragmentation": 17,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 908,
+     "DoS-TCP_Flood": 722,
+     "DoS-SYN_Flood": 553,
+     "DoS-HTTP_Flood": 17
+    },
+    "2": {
+     "BenignTraffic": 1664,
+     "Recon-HostDiscovery": 226,
+     "Recon-OSScan": 154,
+     "Recon-PortScan": 108,
+     "VulnerabilityScan": 42,
+     "Recon-PingSweep": 6
+    }
+   }
+  },
+  {
+   "file": "part-00036-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 411,
+     "DDoS-UDP_Flood": 321,
+     "DDoS-TCP_Flood": 277,
+     "DDoS-SYN_Flood": 256,
+     "DDoS-PSHACK_Flood": 248,
+     "DDoS-RSTFINFlood": 226,
+     "DDoS-SynonymousIP_Flood": 217,
+     "Mirai-udpplain": 62,
+     "Mirai-greeth_flood": 60,
+     "Mirai-greip_flood": 41,
+     "DDoS-UDP_Fragmentation": 26,
+     "DDoS-ACK_Fragmentation": 26,
+     "DDoS-ICMP_Fragmentation": 26,
+     "DDoS-SlowLoris": 2,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 897,
+     "DoS-TCP_Flood": 747,
+     "DoS-SYN_Flood": 542,
+     "DoS-HTTP_Flood": 14
+    },
+    "2": {
+     "BenignTraffic": 1666,
+     "Recon-HostDiscovery": 193,
+     "Recon-OSScan": 155,
+     "Recon-PortScan": 118,
+     "VulnerabilityScan": 61,
+     "Recon-PingSweep": 7
+    }
+   }
+  },
+  {
+   "file": "part-00153-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 432,
+     "DDoS-UDP_Flood": 361,
+     "DDoS-TCP_Flood": 270,
+     "DDoS-SYN_Flood": 246,
+     "DDoS-PSHACK_Flood": 239,
+     "DDoS-RSTFINFlood": 218,
+     "DDoS-SynonymousIP_Flood": 214,
+     "Mirai-udpplain": 62,
+     "Mirai-greeth_flood": 58,
+     "Mirai-greip_flood": 47,
+     "DDoS-ICMP_Fragmentation": 24,
+     "DDoS-ACK_Fragmentation": 14,
+     "DDoS-UDP_Fragmentation": 13,
+     "DDoS-HTTP_Flood": 1,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 890,
+     "DoS-TCP_Flood": 726,
+     "DoS-SYN_Flood": 565,
+     "DoS-HTTP_Flood": 19
+    },
+    "2": {
+     "BenignTraffic": 1674,
+     "Recon-HostDiscovery": 191,
+     "Recon-OSScan": 162,
+     "Recon-PortScan": 112,
+     "VulnerabilityScan": 56,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00074-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 417,
+     "DDoS-UDP_Flood": 338,
+     "DDoS-TCP_Flood": 273,
+     "DDoS-SYN_Flood": 261,
+     "DDoS-PSHACK_Flood": 237,
+     "DDoS-RSTFINFlood": 236,
+     "DDoS-SynonymousIP_Flood": 221,
+     "Mirai-udpplain": 53,
+     "Mirai-greip_flood": 51,
+     "Mirai-greeth_flood": 50,
+     "DDoS-UDP_Fragmentation": 24,
+     "DDoS-ACK_Fragmentation": 18,
+     "DDoS-ICMP_Fragmentation": 16,
+     "DDoS-HTTP_Flood": 3,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 891,
+     "DoS-TCP_Flood": 756,
+     "DoS-SYN_Flood": 537,
+     "DoS-HTTP_Flood": 16
+    },
+    "2": {
+     "BenignTraffic": 1679,
+     "Recon-HostDiscovery": 208,
+     "Recon-OSScan": 142,
+     "Recon-PortScan": 115,
+     "VulnerabilityScan": 52,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00034-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 454,
+     "DDoS-UDP_Flood": 346,
+     "DDoS-RSTFINFlood": 270,
+     "DDoS-TCP_Flood": 253,
+     "DDoS-PSHACK_Flood": 233,
+     "DDoS-SYN_Flood": 226,
+     "DDoS-SynonymousIP_Flood": 206,
+     "Mirai-udpplain": 54,
+     "Mirai-greeth_flood": 46,
+     "Mirai-greip_flood": 42,
+     "DDoS-ICMP_Fragmentation": 25,
+     "DDoS-UDP_Fragmentation": 19,
+     "DDoS-ACK_Fragmentation": 18,
+     "DDoS-SlowLoris": 4,
+     "DDoS-HTTP_Flood": 4
+    },
+    "1": {
+     "DoS-UDP_Flood": 908,
+     "DoS-TCP_Flood": 735,
+     "DoS-SYN_Flood": 542,
+     "DoS-HTTP_Flood": 15
+    },
+    "2": {
+     "BenignTraffic": 1661,
+     "Recon-HostDiscovery": 192,
+     "Recon-OSScan": 163,
+     "Recon-PortScan": 113,
+     "VulnerabilityScan": 70,
+     "Recon-PingSweep": 1
+    }
+   }
+  },
+  {
+   "file": "part-00011-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 446,
+     "DDoS-UDP_Flood": 316,
+     "DDoS-TCP_Flood": 275,
+     "DDoS-PSHACK_Flood": 248,
+     "DDoS-SYN_Flood": 236,
+     "DDoS-RSTFINFlood": 220,
+     "DDoS-SynonymousIP_Flood": 212,
+     "Mirai-greeth_flood": 69,
+     "Mirai-udpplain": 58,
+     "Mirai-greip_flood": 45,
+     "DDoS-ICMP_Fragmentation": 29,
+     "DDoS-UDP_Fragmentation": 24,
+     "DDoS-ACK_Fragmentation": 19,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 862,
+     "DoS-TCP_Flood": 740,
+     "DoS-SYN_Flood": 575,
+     "DoS-HTTP_Flood": 23
+    },
+    "2": {
+     "BenignTraffic": 1685,
+     "Recon-HostDiscovery": 194,
+     "Recon-OSScan": 146,
+     "Recon-PortScan": 115,
+     "VulnerabilityScan": 55,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00056-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 424,
+     "DDoS-UDP_Flood": 317,
+     "DDoS-TCP_Flood": 281,
+     "DDoS-SYN_Flood": 256,
+     "DDoS-RSTFINFlood": 246,
+     "DDoS-PSHACK_Flood": 243,
+     "DDoS-SynonymousIP_Flood": 221,
+     "Mirai-udpplain": 53,
+     "Mirai-greeth_flood": 51,
+     "Mirai-greip_flood": 45,
+     "DDoS-ICMP_Fragmentation": 37,
+     "DDoS-ACK_Fragmentation": 13,
+     "DDoS-UDP_Fragmentation": 11,
+     "DDoS-SlowLoris": 1,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 914,
+     "DoS-TCP_Flood": 737,
+     "DoS-SYN_Flood": 536,
+     "DoS-HTTP_Flood": 13
+    },
+    "2": {
+     "BenignTraffic": 1675,
+     "Recon-HostDiscovery": 216,
+     "Recon-OSScan": 148,
+     "Recon-PortScan": 97,
+     "VulnerabilityScan": 60,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00165-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 427,
+     "DDoS-UDP_Flood": 334,
+     "DDoS-TCP_Flood": 267,
+     "DDoS-RSTFINFlood": 262,
+     "DDoS-PSHACK_Flood": 243,
+     "DDoS-SYN_Flood": 230,
+     "DDoS-SynonymousIP_Flood": 205,
+     "Mirai-greeth_flood": 66,
+     "Mirai-udpplain": 56,
+     "Mirai-greip_flood": 34,
+     "DDoS-ICMP_Fragmentation": 26,
+     "DDoS-ACK_Fragmentation": 25,
+     "DDoS-UDP_Fragmentation": 22,
+     "DDoS-SlowLoris": 2,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 928,
+     "DoS-TCP_Flood": 695,
+     "DoS-SYN_Flood": 564,
+     "DoS-HTTP_Flood": 13
+    },
+    "2": {
+     "BenignTraffic": 1667,
+     "Recon-HostDiscovery": 207,
+     "Recon-OSScan": 156,
+     "Recon-PortScan": 115,
+     "VulnerabilityScan": 51,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00166-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "val",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 407,
+     "DDoS-UDP_Flood": 321,
+     "DDoS-TCP_Flood": 277,
+     "DDoS-PSHACK_Flood": 274,
+     "DDoS-RSTFINFlood": 266,
+     "DDoS-SYN_Flood": 246,
+     "DDoS-SynonymousIP_Flood": 203,
+     "Mirai-greeth_flood": 60,
+     "Mirai-udpplain": 53,
+     "Mirai-greip_flood": 44,
+     "DDoS-ICMP_Fragmentation": 23,
+     "DDoS-ACK_Fragmentation": 13,
+     "DDoS-UDP_Fragmentation": 10,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 928,
+     "DoS-TCP_Flood": 746,
+     "DoS-SYN_Flood": 512,
+     "DoS-HTTP_Flood": 14
+    },
+    "2": {
+     "BenignTraffic": 1679,
+     "Recon-HostDiscovery": 180,
+     "Recon-OSScan": 150,
+     "Recon-PortScan": 130,
+     "VulnerabilityScan": 59,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00147-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 457,
+     "DDoS-UDP_Flood": 313,
+     "DDoS-TCP_Flood": 286,
+     "DDoS-SYN_Flood": 242,
+     "DDoS-RSTFINFlood": 238,
+     "DDoS-PSHACK_Flood": 237,
+     "DDoS-SynonymousIP_Flood": 200,
+     "Mirai-greeth_flood": 58,
+     "Mirai-udpplain": 55,
+     "Mirai-greip_flood": 51,
+     "DDoS-ICMP_Fragmentation": 24,
+     "DDoS-ACK_Fragmentation": 19,
+     "DDoS-UDP_Fragmentation": 18,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 903,
+     "DoS-TCP_Flood": 721,
+     "DoS-SYN_Flood": 559,
+     "DoS-HTTP_Flood": 17
+    },
+    "2": {
+     "BenignTraffic": 1657,
+     "Recon-HostDiscovery": 207,
+     "Recon-OSScan": 174,
+     "Recon-PortScan": 118,
+     "VulnerabilityScan": 42,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00057-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 455,
+     "DDoS-UDP_Flood": 303,
+     "DDoS-TCP_Flood": 299,
+     "DDoS-SYN_Flood": 249,
+     "DDoS-PSHACK_Flood": 242,
+     "DDoS-RSTFINFlood": 234,
+     "DDoS-SynonymousIP_Flood": 217,
+     "Mirai-greeth_flood": 47,
+     "Mirai-greip_flood": 42,
+     "Mirai-udpplain": 39,
+     "DDoS-ICMP_Fragmentation": 33,
+     "DDoS-ACK_Fragmentation": 21,
+     "DDoS-UDP_Fragmentation": 18,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 867,
+     "DoS-TCP_Flood": 723,
+     "DoS-SYN_Flood": 590,
+     "DoS-HTTP_Flood": 20
+    },
+    "2": {
+     "BenignTraffic": 1651,
+     "Recon-HostDiscovery": 214,
+     "Recon-OSScan": 147,
+     "Recon-PortScan": 131,
+     "VulnerabilityScan": 49,
+     "Recon-PingSweep": 8
+    }
+   }
+  },
+  {
+   "file": "part-00031-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 419,
+     "DDoS-UDP_Flood": 314,
+     "DDoS-RSTFINFlood": 266,
+     "DDoS-TCP_Flood": 260,
+     "DDoS-SYN_Flood": 257,
+     "DDoS-PSHACK_Flood": 256,
+     "DDoS-SynonymousIP_Flood": 204,
+     "Mirai-greeth_flood": 60,
+     "Mirai-udpplain": 58,
+     "Mirai-greip_flood": 52,
+     "DDoS-ICMP_Fragmentation": 27,
+     "DDoS-ACK_Fragmentation": 16,
+     "DDoS-UDP_Fragmentation": 9,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 918,
+     "DoS-TCP_Flood": 730,
+     "DoS-SYN_Flood": 540,
+     "DoS-HTTP_Flood": 12
+    },
+    "2": {
+     "BenignTraffic": 1685,
+     "Recon-HostDiscovery": 183,
+     "Recon-OSScan": 141,
+     "Recon-PortScan": 126,
+     "VulnerabilityScan": 59,
+     "Recon-PingSweep": 6
+    }
+   }
+  },
+  {
+   "file": "part-00144-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 452,
+     "DDoS-UDP_Flood": 326,
+     "DDoS-TCP_Flood": 272,
+     "DDoS-SYN_Flood": 250,
+     "DDoS-PSHACK_Flood": 242,
+     "DDoS-RSTFINFlood": 230,
+     "DDoS-SynonymousIP_Flood": 224,
+     "Mirai-udpplain": 61,
+     "Mirai-greeth_flood": 53,
+     "Mirai-greip_flood": 38,
+     "DDoS-ICMP_Fragmentation": 21,
+     "DDoS-ACK_Fragmentation": 15,
+     "DDoS-UDP_Fragmentation": 14,
+     "DDoS-SlowLoris": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 910,
+     "DoS-TCP_Flood": 712,
+     "DoS-SYN_Flood": 555,
+     "DoS-HTTP_Flood": 23
+    },
+    "2": {
+     "BenignTraffic": 1624,
+     "Recon-HostDiscovery": 235,
+     "Recon-OSScan": 150,
+     "Recon-PortScan": 125,
+     "VulnerabilityScan": 59,
+     "Recon-PingSweep": 7
+    }
+   }
+  },
+  {
+   "file": "part-00015-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 413,
+     "DDoS-UDP_Flood": 311,
+     "DDoS-TCP_Flood": 274,
+     "DDoS-PSHACK_Flood": 271,
+     "DDoS-SYN_Flood": 242,
+     "DDoS-SynonymousIP_Flood": 237,
+     "DDoS-RSTFINFlood": 236,
+     "Mirai-greeth_flood": 73,
+     "Mirai-udpplain": 46,
+     "Mirai-greip_flood": 44,
+     "DDoS-ACK_Fragmentation": 17,
+     "DDoS-UDP_Fragmentation": 16,
+     "DDoS-ICMP_Fragmentation": 16,
+     "DDoS-SlowLoris": 2,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 899,
+     "DoS-TCP_Flood": 722,
+     "DoS-SYN_Flood": 546,
+     "DoS-HTTP_Flood": 33
+    },
+    "2": {
+     "BenignTraffic": 1663,
+     "Recon-HostDiscovery": 189,
+     "Recon-OSScan": 157,
+     "Recon-PortScan": 126,
+     "VulnerabilityScan": 62,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00108-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 435,
+     "DDoS-UDP_Flood": 308,
+     "DDoS-RSTFINFlood": 265,
+     "DDoS-TCP_Flood": 262,
+     "DDoS-SYN_Flood": 252,
+     "DDoS-PSHACK_Flood": 240,
+     "DDoS-SynonymousIP_Flood": 206,
+     "Mirai-greeth_flood": 65,
+     "Mirai-greip_flood": 53,
+     "Mirai-udpplain": 50,
+     "DDoS-ICMP_Fragmentation": 25,
+     "DDoS-UDP_Fragmentation": 18,
+     "DDoS-ACK_Fragmentation": 18,
+     "DDoS-HTTP_Flood": 3
+    },
+    "1": {
+     "DoS-UDP_Flood": 931,
+     "DoS-TCP_Flood": 697,
+     "DoS-SYN_Flood": 547,
+     "DoS-HTTP_Flood": 25
+    },
+    "2": {
+     "BenignTraffic": 1671,
+     "Recon-HostDiscovery": 217,
+     "Recon-OSScan": 149,
+     "Recon-PortScan": 114,
+     "VulnerabilityScan": 45,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00141-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 444,
+     "DDoS-UDP_Flood": 333,
+     "DDoS-TCP_Flood": 278,
+     "DDoS-RSTFINFlood": 263,
+     "DDoS-PSHACK_Flood": 246,
+     "DDoS-SYN_Flood": 212,
+     "DDoS-SynonymousIP_Flood": 212,
+     "Mirai-greeth_flood": 70,
+     "Mirai-udpplain": 46,
+     "Mirai-greip_flood": 40,
+     "DDoS-ICMP_Fragmentation": 30,
+     "DDoS-ACK_Fragmentation": 15,
+     "DDoS-UDP_Fragmentation": 11
+    },
+    "1": {
+     "DoS-UDP_Flood": 887,
+     "DoS-TCP_Flood": 752,
+     "DoS-SYN_Flood": 545,
+     "DoS-HTTP_Flood": 16
+    },
+    "2": {
+     "BenignTraffic": 1703,
+     "Recon-HostDiscovery": 171,
+     "Recon-OSScan": 149,
+     "Recon-PortScan": 113,
+     "VulnerabilityScan": 61,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00023-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 406,
+     "DDoS-UDP_Flood": 328,
+     "DDoS-RSTFINFlood": 277,
+     "DDoS-SynonymousIP_Flood": 249,
+     "DDoS-TCP_Flood": 248,
+     "DDoS-PSHACK_Flood": 231,
+     "DDoS-SYN_Flood": 230,
+     "Mirai-greeth_flood": 68,
+     "Mirai-udpplain": 60,
+     "Mirai-greip_flood": 35,
+     "DDoS-ICMP_Fragmentation": 33,
+     "DDoS-ACK_Fragmentation": 20,
+     "DDoS-UDP_Fragmentation": 14,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 900,
+     "DoS-TCP_Flood": 751,
+     "DoS-SYN_Flood": 537,
+     "DoS-HTTP_Flood": 12
+    },
+    "2": {
+     "BenignTraffic": 1667,
+     "Recon-HostDiscovery": 210,
+     "Recon-OSScan": 137,
+     "Recon-PortScan": 133,
+     "VulnerabilityScan": 48,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00061-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 462,
+     "DDoS-UDP_Flood": 315,
+     "DDoS-TCP_Flood": 264,
+     "DDoS-RSTFINFlood": 247,
+     "DDoS-SYN_Flood": 241,
+     "DDoS-PSHACK_Flood": 235,
+     "DDoS-SynonymousIP_Flood": 206,
+     "Mirai-greeth_flood": 64,
+     "Mirai-greip_flood": 51,
+     "Mirai-udpplain": 42,
+     "DDoS-ICMP_Fragmentation": 29,
+     "DDoS-ACK_Fragmentation": 28,
+     "DDoS-UDP_Fragmentation": 12,
+     "DDoS-HTTP_Flood": 4
+    },
+    "1": {
+     "DoS-UDP_Flood": 880,
+     "DoS-TCP_Flood": 797,
+     "DoS-SYN_Flood": 512,
+     "DoS-HTTP_Flood": 11
+    },
+    "2": {
+     "BenignTraffic": 1664,
+     "Recon-HostDiscovery": 192,
+     "Recon-OSScan": 141,
+     "Recon-PortScan": 141,
+     "VulnerabilityScan": 58,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00017-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 476,
+     "DDoS-UDP_Flood": 295,
+     "DDoS-TCP_Flood": 286,
+     "DDoS-SYN_Flood": 257,
+     "DDoS-PSHACK_Flood": 238,
+     "DDoS-RSTFINFlood": 236,
+     "DDoS-SynonymousIP_Flood": 180,
+     "Mirai-udpplain": 70,
+     "Mirai-greeth_flood": 59,
+     "Mirai-greip_flood": 43,
+     "DDoS-ICMP_Fragmentation": 31,
+     "DDoS-UDP_Fragmentation": 17,
+     "DDoS-ACK_Fragmentation": 10,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 889,
+     "DoS-TCP_Flood": 737,
+     "DoS-SYN_Flood": 556,
+     "DoS-HTTP_Flood": 18
+    },
+    "2": {
+     "BenignTraffic": 1683,
+     "Recon-HostDiscovery": 204,
+     "Recon-OSScan": 126,
+     "Recon-PortScan": 125,
+     "VulnerabilityScan": 56,
+     "Recon-PingSweep": 6
+    }
+   }
+  },
+  {
+   "file": "part-00107-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 438,
+     "DDoS-UDP_Flood": 336,
+     "DDoS-TCP_Flood": 276,
+     "DDoS-SYN_Flood": 241,
+     "DDoS-RSTFINFlood": 241,
+     "DDoS-SynonymousIP_Flood": 210,
+     "DDoS-PSHACK_Flood": 206,
+     "Mirai-udpplain": 68,
+     "Mirai-greeth_flood": 67,
+     "Mirai-greip_flood": 50,
+     "DDoS-UDP_Fragmentation": 24,
+     "DDoS-ICMP_Fragmentation": 23,
+     "DDoS-ACK_Fragmentation": 17,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 872,
+     "DoS-TCP_Flood": 741,
+     "DoS-SYN_Flood": 576,
+     "DoS-HTTP_Flood": 11
+    },
+    "2": {
+     "BenignTraffic": 1642,
+     "Recon-HostDiscovery": 221,
+     "Recon-OSScan": 160,
+     "Recon-PortScan": 114,
+     "VulnerabilityScan": 61,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00111-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 477,
+     "DDoS-UDP_Flood": 313,
+     "DDoS-TCP_Flood": 273,
+     "DDoS-PSHACK_Flood": 241,
+     "DDoS-SYN_Flood": 240,
+     "DDoS-SynonymousIP_Flood": 231,
+     "DDoS-RSTFINFlood": 197,
+     "Mirai-greeth_flood": 62,
+     "Mirai-greip_flood": 49,
+     "Mirai-udpplain": 47,
+     "DDoS-ICMP_Fragmentation": 35,
+     "DDoS-ACK_Fragmentation": 17,
+     "DDoS-UDP_Fragmentation": 16,
+     "DDoS-HTTP_Flood": 1,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 896,
+     "DoS-TCP_Flood": 696,
+     "DoS-SYN_Flood": 589,
+     "DoS-HTTP_Flood": 19
+    },
+    "2": {
+     "BenignTraffic": 1682,
+     "Recon-HostDiscovery": 191,
+     "Recon-OSScan": 134,
+     "Recon-PortScan": 125,
+     "VulnerabilityScan": 62,
+     "Recon-PingSweep": 6
+    }
+   }
+  },
+  {
+   "file": "part-00022-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 421,
+     "DDoS-UDP_Flood": 317,
+     "DDoS-PSHACK_Flood": 268,
+     "DDoS-TCP_Flood": 260,
+     "DDoS-RSTFINFlood": 254,
+     "DDoS-SYN_Flood": 249,
+     "DDoS-SynonymousIP_Flood": 196,
+     "Mirai-greeth_flood": 74,
+     "Mirai-greip_flood": 40,
+     "Mirai-udpplain": 38,
+     "DDoS-ICMP_Fragmentation": 31,
+     "DDoS-ACK_Fragmentation": 25,
+     "DDoS-UDP_Fragmentation": 24,
+     "DDoS-SlowLoris": 2,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 870,
+     "DoS-TCP_Flood": 744,
+     "DoS-SYN_Flood": 564,
+     "DoS-HTTP_Flood": 22
+    },
+    "2": {
+     "BenignTraffic": 1654,
+     "Recon-HostDiscovery": 213,
+     "Recon-OSScan": 149,
+     "Recon-PortScan": 123,
+     "VulnerabilityScan": 57,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00009-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 406,
+     "DDoS-UDP_Flood": 298,
+     "DDoS-TCP_Flood": 295,
+     "DDoS-PSHACK_Flood": 249,
+     "DDoS-SYN_Flood": 242,
+     "DDoS-SynonymousIP_Flood": 240,
+     "DDoS-RSTFINFlood": 237,
+     "Mirai-greeth_flood": 71,
+     "Mirai-udpplain": 60,
+     "Mirai-greip_flood": 46,
+     "DDoS-ICMP_Fragmentation": 19,
+     "DDoS-UDP_Fragmentation": 19,
+     "DDoS-ACK_Fragmentation": 15,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 934,
+     "DoS-TCP_Flood": 703,
+     "DoS-SYN_Flood": 543,
+     "DoS-HTTP_Flood": 20
+    },
+    "2": {
+     "BenignTraffic": 1673,
+     "Recon-HostDiscovery": 181,
+     "Recon-OSScan": 160,
+     "Recon-PortScan": 118,
+     "VulnerabilityScan": 67,
+     "Recon-PingSweep": 1
+    }
+   }
+  },
+  {
+   "file": "part-00054-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 439,
+     "DDoS-UDP_Flood": 322,
+     "DDoS-TCP_Flood": 284,
+     "DDoS-PSHACK_Flood": 253,
+     "DDoS-RSTFINFlood": 249,
+     "DDoS-SYN_Flood": 222,
+     "DDoS-SynonymousIP_Flood": 192,
+     "Mirai-greeth_flood": 59,
+     "Mirai-udpplain": 49,
+     "Mirai-greip_flood": 45,
+     "DDoS-ICMP_Fragmentation": 30,
+     "DDoS-UDP_Fragmentation": 30,
+     "DDoS-ACK_Fragmentation": 24,
+     "DDoS-SlowLoris": 1,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 918,
+     "DoS-TCP_Flood": 740,
+     "DoS-SYN_Flood": 524,
+     "DoS-HTTP_Flood": 18
+    },
+    "2": {
+     "BenignTraffic": 1649,
+     "Recon-HostDiscovery": 211,
+     "Recon-OSScan": 160,
+     "Recon-PortScan": 124,
+     "VulnerabilityScan": 52,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00129-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 400,
+     "DDoS-UDP_Flood": 341,
+     "DDoS-RSTFINFlood": 262,
+     "DDoS-SYN_Flood": 261,
+     "DDoS-TCP_Flood": 253,
+     "DDoS-PSHACK_Flood": 218,
+     "DDoS-SynonymousIP_Flood": 215,
+     "Mirai-udpplain": 67,
+     "Mirai-greeth_flood": 64,
+     "Mirai-greip_flood": 51,
+     "DDoS-ICMP_Fragmentation": 31,
+     "DDoS-UDP_Fragmentation": 17,
+     "DDoS-ACK_Fragmentation": 17,
+     "DDoS-SlowLoris": 3
+    },
+    "1": {
+     "DoS-UDP_Flood": 930,
+     "DoS-TCP_Flood": 730,
+     "DoS-SYN_Flood": 516,
+     "DoS-HTTP_Flood": 24
+    },
+    "2": {
+     "BenignTraffic": 1661,
+     "Recon-HostDiscovery": 203,
+     "Recon-OSScan": 154,
+     "Recon-PortScan": 125,
+     "VulnerabilityScan": 55,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00014-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 442,
+     "DDoS-UDP_Flood": 324,
+     "DDoS-TCP_Flood": 256,
+     "DDoS-SYN_Flood": 255,
+     "DDoS-RSTFINFlood": 244,
+     "DDoS-PSHACK_Flood": 235,
+     "DDoS-SynonymousIP_Flood": 226,
+     "Mirai-greeth_flood": 60,
+     "Mirai-udpplain": 52,
+     "Mirai-greip_flood": 37,
+     "DDoS-ICMP_Fragmentation": 31,
+     "DDoS-ACK_Fragmentation": 26,
+     "DDoS-UDP_Fragmentation": 9,
+     "DDoS-HTTP_Flood": 2,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 911,
+     "DoS-TCP_Flood": 731,
+     "DoS-SYN_Flood": 543,
+     "DoS-HTTP_Flood": 15
+    },
+    "2": {
+     "BenignTraffic": 1659,
+     "Recon-HostDiscovery": 205,
+     "Recon-OSScan": 164,
+     "Recon-PortScan": 116,
+     "VulnerabilityScan": 52,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00149-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 459,
+     "DDoS-SYN_Flood": 287,
+     "DDoS-UDP_Flood": 279,
+     "DDoS-TCP_Flood": 249,
+     "DDoS-RSTFINFlood": 245,
+     "DDoS-PSHACK_Flood": 236,
+     "DDoS-SynonymousIP_Flood": 223,
+     "Mirai-udpplain": 59,
+     "Mirai-greeth_flood": 54,
+     "Mirai-greip_flood": 49,
+     "DDoS-ICMP_Fragmentation": 24,
+     "DDoS-UDP_Fragmentation": 18,
+     "DDoS-ACK_Fragmentation": 15,
+     "DDoS-SlowLoris": 2,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 884,
+     "DoS-TCP_Flood": 752,
+     "DoS-SYN_Flood": 546,
+     "DoS-HTTP_Flood": 18
+    },
+    "2": {
+     "BenignTraffic": 1632,
+     "Recon-HostDiscovery": 231,
+     "Recon-OSScan": 155,
+     "Recon-PortScan": 133,
+     "VulnerabilityScan": 45,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00093-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 439,
+     "DDoS-UDP_Flood": 313,
+     "DDoS-TCP_Flood": 276,
+     "DDoS-SYN_Flood": 263,
+     "DDoS-PSHACK_Flood": 235,
+     "DDoS-SynonymousIP_Flood": 230,
+     "DDoS-RSTFINFlood": 218,
+     "Mirai-greeth_flood": 67,
+     "Mirai-udpplain": 63,
+     "Mirai-greip_flood": 40,
+     "DDoS-ICMP_Fragmentation": 29,
+     "DDoS-ACK_Fragmentation": 15,
+     "DDoS-UDP_Fragmentation": 9,
+     "DDoS-HTTP_Flood": 3
+    },
+    "1": {
+     "DoS-UDP_Flood": 920,
+     "DoS-TCP_Flood": 700,
+     "DoS-SYN_Flood": 566,
+     "DoS-HTTP_Flood": 14
+    },
+    "2": {
+     "BenignTraffic": 1643,
+     "Recon-HostDiscovery": 207,
+     "Recon-OSScan": 145,
+     "Recon-PortScan": 136,
+     "VulnerabilityScan": 68,
+     "Recon-PingSweep": 1
+    }
+   }
+  },
+  {
+   "file": "part-00024-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 434,
+     "DDoS-UDP_Flood": 355,
+     "DDoS-TCP_Flood": 262,
+     "DDoS-SYN_Flood": 252,
+     "DDoS-PSHACK_Flood": 247,
+     "DDoS-RSTFINFlood": 235,
+     "DDoS-SynonymousIP_Flood": 212,
+     "Mirai-greip_flood": 57,
+     "Mirai-greeth_flood": 46,
+     "Mirai-udpplain": 44,
+     "DDoS-ICMP_Fragmentation": 28,
+     "DDoS-UDP_Fragmentation": 14,
+     "DDoS-ACK_Fragmentation": 12,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 884,
+     "DoS-TCP_Flood": 735,
+     "DoS-SYN_Flood": 571,
+     "DoS-HTTP_Flood": 10
+    },
+    "2": {
+     "BenignTraffic": 1612,
+     "Recon-HostDiscovery": 235,
+     "Recon-OSScan": 156,
+     "Recon-PortScan": 133,
+     "VulnerabilityScan": 61,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00137-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 427,
+     "DDoS-UDP_Flood": 307,
+     "DDoS-SYN_Flood": 288,
+     "DDoS-TCP_Flood": 269,
+     "DDoS-RSTFINFlood": 258,
+     "DDoS-PSHACK_Flood": 253,
+     "DDoS-SynonymousIP_Flood": 214,
+     "Mirai-greeth_flood": 47,
+     "Mirai-udpplain": 46,
+     "Mirai-greip_flood": 40,
+     "DDoS-ICMP_Fragmentation": 26,
+     "DDoS-UDP_Fragmentation": 14,
+     "DDoS-ACK_Fragmentation": 9,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 901,
+     "DoS-TCP_Flood": 728,
+     "DoS-SYN_Flood": 547,
+     "DoS-HTTP_Flood": 24
+    },
+    "2": {
+     "BenignTraffic": 1670,
+     "Recon-HostDiscovery": 195,
+     "Recon-OSScan": 144,
+     "Recon-PortScan": 111,
+     "VulnerabilityScan": 75,
+     "Recon-PingSweep": 5
+    }
+   }
+  },
+  {
+   "file": "part-00018-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 436,
+     "DDoS-UDP_Flood": 314,
+     "DDoS-TCP_Flood": 292,
+     "DDoS-PSHACK_Flood": 248,
+     "DDoS-SYN_Flood": 234,
+     "DDoS-RSTFINFlood": 232,
+     "DDoS-SynonymousIP_Flood": 212,
+     "Mirai-greeth_flood": 62,
+     "Mirai-udpplain": 56,
+     "Mirai-greip_flood": 49,
+     "DDoS-UDP_Fragmentation": 23,
+     "DDoS-ICMP_Fragmentation": 23,
+     "DDoS-ACK_Fragmentation": 17,
+     "DDoS-SlowLoris": 1,
+     "DDoS-HTTP_Flood": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 916,
+     "DoS-TCP_Flood": 719,
+     "DoS-SYN_Flood": 538,
+     "DoS-HTTP_Flood": 27
+    },
+    "2": {
+     "BenignTraffic": 1651,
+     "Recon-HostDiscovery": 219,
+     "Recon-OSScan": 141,
+     "Recon-PortScan": 123,
+     "VulnerabilityScan": 62,
+     "Recon-PingSweep": 4
+    }
+   }
+  },
+  {
+   "file": "part-00012-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 409,
+     "DDoS-UDP_Flood": 346,
+     "DDoS-PSHACK_Flood": 269,
+     "DDoS-TCP_Flood": 263,
+     "DDoS-RSTFINFlood": 248,
+     "DDoS-SYN_Flood": 238,
+     "DDoS-SynonymousIP_Flood": 215,
+     "Mirai-greeth_flood": 50,
+     "Mirai-udpplain": 49,
+     "Mirai-greip_flood": 45,
+     "DDoS-ICMP_Fragmentation": 32,
+     "DDoS-ACK_Fragmentation": 24,
+     "DDoS-UDP_Fragmentation": 10,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 909,
+     "DoS-TCP_Flood": 724,
+     "DoS-SYN_Flood": 546,
+     "DoS-HTTP_Flood": 21
+    },
+    "2": {
+     "BenignTraffic": 1659,
+     "Recon-HostDiscovery": 216,
+     "Recon-OSScan": 142,
+     "Recon-PortScan": 123,
+     "VulnerabilityScan": 57,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00101-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 421,
+     "DDoS-UDP_Flood": 324,
+     "DDoS-TCP_Flood": 288,
+     "DDoS-PSHACK_Flood": 260,
+     "DDoS-SYN_Flood": 248,
+     "DDoS-SynonymousIP_Flood": 234,
+     "DDoS-RSTFINFlood": 220,
+     "Mirai-greeth_flood": 58,
+     "Mirai-greip_flood": 45,
+     "Mirai-udpplain": 45,
+     "DDoS-ICMP_Fragmentation": 25,
+     "DDoS-ACK_Fragmentation": 14,
+     "DDoS-UDP_Fragmentation": 12,
+     "DDoS-SlowLoris": 4,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 914,
+     "DoS-TCP_Flood": 707,
+     "DoS-SYN_Flood": 556,
+     "DoS-HTTP_Flood": 23
+    },
+    "2": {
+     "BenignTraffic": 1650,
+     "Recon-HostDiscovery": 192,
+     "Recon-OSScan": 172,
+     "Recon-PortScan": 121,
+     "VulnerabilityScan": 62,
+     "Recon-PingSweep": 3
+    }
+   }
+  },
+  {
+   "file": "part-00038-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 429,
+     "DDoS-UDP_Flood": 334,
+     "DDoS-TCP_Flood": 270,
+     "DDoS-SYN_Flood": 261,
+     "DDoS-PSHACK_Flood": 240,
+     "DDoS-RSTFINFlood": 227,
+     "DDoS-SynonymousIP_Flood": 217,
+     "Mirai-greeth_flood": 61,
+     "Mirai-udpplain": 50,
+     "Mirai-greip_flood": 38,
+     "DDoS-ICMP_Fragmentation": 32,
+     "DDoS-ACK_Fragmentation": 25,
+     "DDoS-UDP_Fragmentation": 14,
+     "DDoS-HTTP_Flood": 2
+    },
+    "1": {
+     "DoS-UDP_Flood": 887,
+     "DoS-TCP_Flood": 713,
+     "DoS-SYN_Flood": 578,
+     "DoS-HTTP_Flood": 22
+    },
+    "2": {
+     "BenignTraffic": 1668,
+     "Recon-HostDiscovery": 221,
+     "Recon-OSScan": 140,
+     "Recon-PortScan": 124,
+     "VulnerabilityScan": 45,
+     "Recon-PingSweep": 2
+    }
+   }
+  },
+  {
+   "file": "part-00082-363d1ba3-8ab5-4f96-bc25-4d5862db7cb9-c000.csv",
+   "split": "test",
+   "rows": {
+    "0": 2200,
+    "1": 2200,
+    "2": 2200
+   },
+   "windows": {
+    "0": 110,
+    "1": 110,
+    "2": 110
+   },
+   "labels": {
+    "0": {
+     "DDoS-ICMP_Flood": 411,
+     "DDoS-UDP_Flood": 330,
+     "DDoS-TCP_Flood": 278,
+     "DDoS-SYN_Flood": 259,
+     "DDoS-PSHACK_Flood": 255,
+     "DDoS-SynonymousIP_Flood": 227,
+     "DDoS-RSTFINFlood": 215,
+     "Mirai-greeth_flood": 67,
+     "Mirai-udpplain": 52,
+     "Mirai-greip_flood": 36,
+     "DDoS-ICMP_Fragmentation": 31,
+     "DDoS-ACK_Fragmentation": 21,
+     "DDoS-UDP_Fragmentation": 13,
+     "DDoS-HTTP_Flood": 4,
+     "DDoS-SlowLoris": 1
+    },
+    "1": {
+     "DoS-UDP_Flood": 875,
+     "DoS-TCP_Flood": 790,
+     "DoS-SYN_Flood": 519,
+     "DoS-HTTP_Flood": 16
+    },
+    "2": {
+     "BenignTraffic": 1632,
+     "Recon-HostDiscovery": 202,
+     "Recon-OSScan": 174,
+     "Recon-PortScan": 136,
+     "VulnerabilityScan": 52,
+     "Recon-PingSweep": 4
+    }
+   }
+  }
+ ],
+ "rows_per_part_per_class": 2200,
+ "window": 20,
+ "split_seed": 7,
+ "split_unit": "part file (record-level; CICIoT2023 has no capture IDs)",
+ "scaler": {
+  "mean": [
+   15.393331623793474,
+   0.11402662728787687,
+   4.6284970130721605,
+   4.956857648178521,
+   7.387137648898585,
+   1.2427195891457499,
+   0.20931033408857877,
+   3.780666273866515,
+   0.034037015441902914,
+   0.23859464960193558,
+   3.780666273866515,
+   2.12807683424237,
+   4.232090574876299,
+   0.029563777473882513
+  ],
+  "std": [
+   6.7723900737427805,
+   0.25697308929567875,
+   1.0747475112456903,
+   1.4325843431953764,
+   4.278509236081925,
+   1.6729035646959687,
+   0.3182327109898356,
+   2.985342202648998,
+   0.14978032535565006,
+   0.29212710804194075,
+   2.985342202648998,
+   0.5735399916944125,
+   0.6626077959285464,
+   0.14006439542398294
+  ],
+  "transform": "sign*log1p then z-score (train only)"
+ },
+ "class_counts_per_link_[High,Medium,Low]": {
+  "link_0": {
+   "train": [
+    5192,
+    2512,
+    1180
+   ],
+   "val": [
+    1100,
+    532,
+    250
+   ],
+   "test": [
+    1144,
+    553,
+    260
+   ]
+  },
+  "link_1": {
+   "train": [
+    4153,
+    1675,
+    2359
+   ],
+   "val": [
+    880,
+    355,
+    500
+   ],
+   "test": [
+    915,
+    369,
+    519
+   ]
+  },
+  "link_2": {
+   "train": [
+    1039,
+    5024,
+    1771
+   ],
+   "val": [
+    220,
+    1064,
+    375
+   ],
+   "test": [
+    229,
+    1107,
+    391
+   ]
+  },
+  "link_3": {
+   "train": [
+    519,
+    1256,
+    4720
+   ],
+   "val": [
+    110,
+    266,
+    1000
+   ],
+   "test": [
+    114,
+    277,
+    1040
+   ]
+  },
+  "link_4": {
+   "train": [
+    2077,
+    2513,
+    2950
+   ],
+   "val": [
+    440,
+    533,
+    625
+   ],
+   "test": [
+    458,
+    554,
+    650
+   ]
+  }
+ },
+ "feature_order": [
+  "flow_iat_mean",
+  "syn_flag_count",
+  "avg_pkt_size",
+  "pkt_len_max",
+  "fwd_header_length",
+  "flow_duration",
+  "ack_flag_count",
+  "flow_packets_per_s",
+  "rst_flag_count",
+  "pkt_len_variance",
+  "fwd_packets_per_s",
+  "protocol_type",
+  "pkt_len_min",
+  "psh_flag_count"
+ ]
+}

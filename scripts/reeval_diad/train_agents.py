@@ -103,13 +103,33 @@ def main():
 
     agents = [B.DQNAgent() for _ in range(5)]
     t0 = time.time()
-    B.train_independent_mosar(agents, envs, ind_eps, out / "mosar_independent")
+
+    def done(phase_dir, n_decays, name):
+        """A phase whose results.json exists is complete: load its per-link
+        best_dqn.pt and replay the epsilon decays (same rule as the
+        'COMPLETED (loading)' path of train_rl_multiagent_StrategyB.py)
+        instead of retraining it and overwriting its models."""
+        if not (phase_dir / "results.json").exists():
+            return False
+        for i, ag in enumerate(agents):
+            ck = phase_dir / B.LINK_NAMES[i] / "best_dqn.pt"
+            ag.q_net.load_state_dict(torch.load(ck, weights_only=True, map_location=B.DEVICE))
+            ag.target_net.load_state_dict(ag.q_net.state_dict())
+        B._replay_epsilon_decay(agents, n_decays)
+        log(f"  {name}: already complete -> loaded {phase_dir.name} (not retrained)")
+        return True
+
+    if not done(out / "mosar_independent", ind_eps, "B1"):
+        B.train_independent_mosar(agents, envs, ind_eps, out / "mosar_independent")
     log(f"  B1 done ({time.time()-t0:.0f}s)")
-    B.train_fl_mosar(agents, envs, rounds, local_eps, algo="fedavg", phase_dir=out / "mosar_fedavg")
+    if not done(out / "mosar_fedavg", rounds, "B2"):
+        B.train_fl_mosar(agents, envs, rounds, local_eps, algo="fedavg", phase_dir=out / "mosar_fedavg")
     log(f"  B2 done ({time.time()-t0:.0f}s)")
-    B.train_fl_mosar(agents, envs, rounds, local_eps, algo="fedprox", mu=B.FEDPROX_MU, phase_dir=out / "mosar_fedprox")
+    if not done(out / "mosar_fedprox", rounds, "B3"):
+        B.train_fl_mosar(agents, envs, rounds, local_eps, algo="fedprox", mu=B.FEDPROX_MU, phase_dir=out / "mosar_fedprox")
     log(f"  B3 done ({time.time()-t0:.0f}s)")
-    B.train_fuzzy_augmented(agents, envs, rounds, local_eps, phase_dir=out / "fuzzy_retrain")
+    if not done(out / "fuzzy_retrain", rounds, "B4"):
+        B.train_fuzzy_augmented(agents, envs, rounds, local_eps, phase_dir=out / "fuzzy_retrain")
     log(f"  B4 done ({time.time()-t0:.0f}s)")
 
 

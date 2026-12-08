@@ -1,0 +1,490 @@
+{
+ "hardware": {
+  "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "cpu_threads": 24,
+  "ram_gb": 31.4,
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "torch": "2.7.0+cu128",
+  "torch_threads": 24
+ },
+ "seed": 42,
+ "phase": "B4 (fuzzy_retrain/best_dqn.pt)",
+ "datasets": {
+  "reeval_diad": {
+   "links": {
+    "Link_1_Core": {
+     "test_windows": 1907,
+     "window_shape": [
+      20,
+      14
+     ],
+     "state_construction": {
+      "median_ms": 0.0022999993234407157,
+      "p95_ms": 0.0026999987312592566,
+      "n": 1707
+     },
+     "fuzzy_inference": {
+      "median_ms": 0.010699997801566496,
+      "p95_ms": 0.011100000847363845,
+      "n": 2000
+     },
+     "rule_mining_s": 0.2843828000004578,
+     "n_rules": 9,
+     "detector_cpu": {
+      "median_ms": 1.5508000014960999,
+      "p95_ms": 1.7719149989716243,
+      "n": 2000
+     },
+     "dqn_cpu": {
+      "median_ms": 0.027500002033775672,
+      "p95_ms": 0.029099999665049836,
+      "n": 2000
+     },
+     "throughput_cpu_windows_per_s": 4155.615714307524,
+     "detector_cuda": {
+      "median_ms": 1.3388000006671064,
+      "p95_ms": 1.494424999509647,
+      "n": 2000
+     },
+     "dqn_cuda": {
+      "median_ms": 0.10405000102764461,
+      "p95_ms": 0.1360099986413843,
+      "n": 2000
+     },
+     "throughput_cuda_windows_per_s": 27965.89539273145
+    },
+    "Link_2_Aggregation_L": {
+     "test_windows": 1945,
+     "window_shape": [
+      20,
+      14
+     ],
+     "state_construction": {
+      "median_ms": 0.0029000002541579306,
+      "p95_ms": 0.004800000169780105,
+      "n": 1745
+     },
+     "fuzzy_inference": {
+      "median_ms": 0.009499999578110874,
+      "p95_ms": 0.009999999747378752,
+      "n": 2000
+     },
+     "rule_mining_s": 0.4144754000008106,
+     "n_rules": 8,
+     "detector_cpu": {
+      "median_ms": 1.9002499993803212,
+      "p95_ms": 2.2080200016716844,
+      "n": 2000
+     },
+     "dqn_cpu": {
+      "median_ms": 0.04779999653692357,
+      "p95_ms": 0.04950500206177821,
+      "n": 2000
+     },
+     "throughput_cpu_windows_per_s": 6468.43867523535,
+     "detector_cuda": {
+      "median_ms": 2.057249999779742,
+      "p95_ms": 2.4984899975606822,
+      "n": 2000
+     },
+     "dqn_cuda": {
+      "median_ms": 0.16895000044314656,
+      "p95_ms": 0.18210000052931719,
+      "n": 2000
+     },
+     "throughput_cuda_windows_per_s": 48772.90382929956
+    },
+    "Link_3_Aggregation_R": {
+     "test_windows": 1889,
+     "window_shape": [
+      20,
+      14
+     ],
+     "state_construction": {
+      "median_ms": 0.004400000761961564,
+      "p95_ms": 0.004800000169780105,
+      "n": 1689
+     },
+     "fuzzy_inference": {
+      "median_ms": 0.02010000025620684,
+      "p95_ms": 0.021900003048358485,
+      "n": 2000
+     },
+     "rule_mining_s": 0.6182951999981015,
+     "n_rules": 12,
+     "detector_cpu": {
+      "median_ms": 2.2151499997562496,
+      "p95_ms": 2.7347449982698886,
+      "n": 2000
+     },
+     "dqn_cpu": {
+      "median_ms": 0.047500001528533176,
+      "p95_ms": 0.05289999899105169,
+      "n": 2000
+     },
+     "throughput_cpu_windows_per_s": 3060.1272066824313,
+     "detector_cuda": {
+      "median_ms": 2.177949998440454,
+      "p95_ms": 2.5407949979125983,
+      "n": 2000
+     },
+     "dqn_cuda": {
+      "median_ms": 0.1815999985410599,
+      "p95_ms": 0.20050499879289418,
+      "n": 2000
+     },
+     "throughput_cuda_windows_per_s": 50449.61314878761
+    },
+    "Link_4_Edge_L": {
+     "test_windows": 2004,
+     "window_shape": [
+      20,
+      14
+     ],
+     "state_construction": {
+      "median_ms": 0.004800000169780105,
+      "p95_ms": 0.006100002792663872,
+      "n": 1804
+     },
+     "fuzzy_inference": {
+      "median_ms": 0.011899999663000926,
+      "p95_ms": 0.013799999578623101,
+      "n": 2000
+     },
+     "rule_mining_s": 0.4584320000030857,
+     "n_rules": 7,
+     "detector_cpu": {
+      "median_ms": 1.99849999989965,
+      "p95_ms": 2.3021199980576057,
+      "n": 2000
+     },
+     "dqn_cpu": {
+      "median_ms": 0.04989999797544442,
+      "p95_ms": 0.055500000598840415,
+      "n": 2000
+     },
+     "throughput_cpu_windows_per_s": 5233.4089966477595,
+     "detector_cuda": {
+      "median_ms": 2.204899999924237,
+      "p95_ms": 2.519090001442237,
+      "n": 2000
+     },
+     "dqn_cuda": {
+      "median_ms": 0.18310000086785294,
+      "p95_ms": 0.1983050002309028,
+      "n": 2000
+     },
+     "throughput_cuda_windows_per_s": 50614.24068712102
+    },
+    "Link_5_Edge_R": {
+     "test_windows": 1948,
+     "window_shape": [
+      20,
+      14
+     ],
+     "state_construction": {
+      "median_ms": 0.004300000000512227,
+      "p95_ms": 0.005600002623395994,
+      "n": 1748
+     },
+     "fuzzy_inference": {
+      "median_ms": 0.012500000593718141,
+      "p95_ms": 0.014500001270789653,
+      "n": 2000
+     },
+     "rule_mining_s": 0.2543316000010236,
+     "n_rules": 8,
+     "detector_cpu": {
+      "median_ms": 1.9455000019661384,
+      "p95_ms": 2.369199999520788,
+      "n": 2000
+     },
+     "dqn_cpu": {
+      "median_ms": 0.04669999907491729,
+      "p95_ms": 0.048405000961793114,
+      "n": 2000
+     },
+     "throughput_cpu_windows_per_s": 6953.077789849563,
+     "detector_cuda": {
+      "median_ms": 2.2141999997984385,
+      "p95_ms": 2.4372199999561417,
+      "n": 2000
+     },
+     "dqn_cuda": {
+      "median_ms": 0.18840000120690092,
+      "p95_ms": 0.20510500089585548,
+      "n": 2000
+     },
+     "throughput_cuda_windows_per_s": 50096.69588086721
+    }
+   },
+   "detector_params": 127107,
+   "detector_bytes": 508428,
+   "dqn_params": 14147,
+   "dqn_bytes": 56588,
+   "comm_per_round_bytes": 565880,
+   "summary": {
+    "cpu": {
+     "detector_ms": 1.9220400004996918,
+     "state_ms": 0.0037400001019705087,
+     "dqn_ms": 0.043879999429918826,
+     "decision_total_ms": 1.9696600000315811,
+     "fuzzy_infer_ms_training_only": 0.012939999578520656,
+     "throughput_windows_per_s": 5174.133676544525
+    },
+    "cuda": {
+     "detector_ms": 1.9986199997219956,
+     "state_ms": 0.0037400001019705087,
+     "dqn_ms": 0.165220000417321,
+     "decision_total_ms": 2.167580000241287,
+     "fuzzy_infer_ms_training_only": 0.012939999578520656,
+     "throughput_windows_per_s": 45579.869787761374
+    }
+   },
+   "rule_mining_s_per_link": {
+    "mean": 0.4059834000006958,
+    "max": 0.6182951999981015,
+    "total_5_links": 2.029917000003479
+   }
+  },
+  "reeval_cic": {
+   "links": {
+    "Link_1_Core": {
+     "test_windows": 1957,
+     "window_shape": [
+      20,
+      14
+     ],
+     "state_construction": {
+      "median_ms": 0.004699999408330768,
+      "p95_ms": 0.00549999822396785,
+      "n": 1757
+     },
+     "fuzzy_inference": {
+      "median_ms": 0.005099998816149309,
+      "p95_ms": 0.00549999822396785,
+      "n": 2000
+     },
+     "rule_mining_s": 0.266168000001926,
+     "n_rules": 3,
+     "detector_cpu": {
+      "median_ms": 1.90294999993057,
+      "p95_ms": 2.298745001098723,
+      "n": 2000
+     },
+     "dqn_cpu": {
+      "median_ms": 0.04659999831346795,
+      "p95_ms": 0.049799997213995084,
+      "n": 2000
+     },
+     "throughput_cpu_windows_per_s": 6836.301494557868,
+     "detector_cuda": {
+      "median_ms": 2.18345000212139,
+      "p95_ms": 2.43265499775589,
+      "n": 2000
+     },
+     "dqn_cuda": {
+      "median_ms": 0.18310000086785294,
+      "p95_ms": 0.1970999983313959,
+      "n": 2000
+     },
+     "throughput_cuda_windows_per_s": 51102.47652551754
+    },
+    "Link_2_Aggregation_L": {
+     "test_windows": 1803,
+     "window_shape": [
+      20,
+      14
+     ],
+     "state_construction": {
+      "median_ms": 0.004400000761961564,
+      "p95_ms": 0.005100002454128116,
+      "n": 1603
+     },
+     "fuzzy_inference": {
+      "median_ms": 0.004600002284860238,
+      "p95_ms": 0.004999998054699972,
+      "n": 2000
+     },
+     "rule_mining_s": 0.17572179999842774,
+     "n_rules": 3,
+     "detector_cpu": {
+      "median_ms": 1.8478000019968022,
+      "p95_ms": 2.074000002721732,
+      "n": 2000
+     },
+     "dqn_cpu": {
+      "median_ms": 0.04520000220509246,
+      "p95_ms": 0.047500001528533176,
+      "n": 2000
+     },
+     "throughput_cpu_windows_per_s": 6108.056706312161,
+     "detector_cuda": {
+      "median_ms": 2.1695000014005927,
+      "p95_ms": 2.445214999897871,
+      "n": 2000
+     },
+     "dqn_cuda": {
+      "median_ms": 0.18790000103763305,
+      "p95_ms": 0.20371500122564612,
+      "n": 2000
+     },
+     "throughput_cuda_windows_per_s": 51757.84333581167
+    },
+    "Link_3_Aggregation_R": {
+     "test_windows": 1727,
+     "window_shape": [
+      20,
+      14
+     ],
+     "state_construction": {
+      "median_ms": 0.004400000761961564,
+      "p95_ms": 0.004800000169780105,
+      "n": 1527
+     },
+     "fuzzy_inference": {
+      "median_ms": 0.004699999408330768,
+      "p95_ms": 0.004900000931229442,
+      "n": 2000
+     },
+     "rule_mining_s": 0.259857799999736,
+     "n_rules": 3,
+     "detector_cpu": {
+      "median_ms": 1.8411500022921246,
+      "p95_ms": 2.1437049996166024,
+      "n": 2000
+     },
+     "dqn_cpu": {
+      "median_ms": 0.04749999789055437,
+      "p95_ms": 0.05190500214666826,
+      "n": 2000
+     },
+     "throughput_cpu_windows_per_s": 5732.835270443946,
+     "detector_cuda": {
+      "median_ms": 2.2301499993773177,
+      "p95_ms": 2.496644998427655,
+      "n": 2000
+     },
+     "dqn_cuda": {
+      "median_ms": 0.18350000027567148,
+      "p95_ms": 0.2059049998933915,
+      "n": 2000
+     },
+     "throughput_cuda_windows_per_s": 51821.400707113455
+    },
+    "Link_4_Edge_L": {
+     "test_windows": 1431,
+     "window_shape": [
+      20,
+      14
+     ],
+     "state_construction": {
+      "median_ms": 0.004400000761961564,
+      "p95_ms": 0.004699999408330768,
+      "n": 1231
+     },
+     "fuzzy_inference": {
+      "median_ms": 0.004699999408330768,
+      "p95_ms": 0.004999998054699972,
+      "n": 2000
+     },
+     "rule_mining_s": 0.2488311999986763,
+     "n_rules": 3,
+     "detector_cpu": {
+      "median_ms": 1.9288999992568279,
+      "p95_ms": 2.3127299988118466,
+      "n": 2000
+     },
+     "dqn_cpu": {
+      "median_ms": 0.047599998652003706,
+      "p95_ms": 0.05080000119050965,
+      "n": 2000
+     },
+     "throughput_cpu_windows_per_s": 7055.88944882851,
+     "detector_cuda": {
+      "median_ms": 2.217900000687223,
+      "p95_ms": 2.4734149999858346,
+      "n": 2000
+     },
+     "dqn_cuda": {
+      "median_ms": 0.19269999756943434,
+      "p95_ms": 0.2100100018651574,
+      "n": 2000
+     },
+     "throughput_cuda_windows_per_s": 51023.500757021066
+    },
+    "Link_5_Edge_R": {
+     "test_windows": 1662,
+     "window_shape": [
+      20,
+      14
+     ],
+     "state_construction": {
+      "median_ms": 0.004399998942972161,
+      "p95_ms": 0.004699999408330768,
+      "n": 1462
+     },
+     "fuzzy_inference": {
+      "median_ms": 0.005000001692678779,
+      "p95_ms": 0.005300000339047983,
+      "n": 2000
+     },
+     "rule_mining_s": 0.10380639999857522,
+     "n_rules": 3,
+     "detector_cpu": {
+      "median_ms": 2.09145000189892,
+      "p95_ms": 2.4122949995216914,
+      "n": 2000
+     },
+     "dqn_cpu": {
+      "median_ms": 0.04900000203633681,
+      "p95_ms": 0.05329999858076917,
+      "n": 2000
+     },
+     "throughput_cpu_windows_per_s": 3506.1175633597404,
+     "detector_cuda": {
+      "median_ms": 2.4100500013446435,
+      "p95_ms": 2.761440001813753,
+      "n": 2000
+     },
+     "dqn_cuda": {
+      "median_ms": 0.18529999942984432,
+      "p95_ms": 0.19780000002356246,
+      "n": 2000
+     },
+     "throughput_cuda_windows_per_s": 50778.94659694066
+    }
+   },
+   "detector_params": 127107,
+   "detector_bytes": 508428,
+   "dqn_params": 14147,
+   "dqn_bytes": 56588,
+   "comm_per_round_bytes": 565880,
+   "summary": {
+    "cpu": {
+     "detector_ms": 1.922450001075049,
+     "state_ms": 0.0044600001274375245,
+     "dqn_ms": 0.04717999981949106,
+     "decision_total_ms": 1.9740900010219775,
+     "fuzzy_infer_ms_training_only": 0.004820000322069973,
+     "throughput_windows_per_s": 5847.840096700445
+    },
+    "cuda": {
+     "detector_ms": 2.2422100009862334,
+     "state_ms": 0.0044600001274375245,
+     "dqn_ms": 0.18649999983608723,
+     "decision_total_ms": 2.433170000949758,
+     "fuzzy_infer_ms_training_only": 0.004820000322069973,
+     "throughput_windows_per_s": 51296.833584480875
+    }
+   },
+   "rule_mining_s_per_link": {
+    "mean": 0.21087703999946825,
+    "max": 0.266168000001926,
+    "total_5_links": 1.0543851999973413
+   }
+  }
+ },
+ "peak_rss_mb": 2498.5703125,
+ "peak_cuda_mb": 1078.853515625
+}

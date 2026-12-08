@@ -1,0 +1,76 @@
+{
+  "dataset": "CIC IoT-DIAD 2024",
+  "total_lfa_rows": 19346977,
+  "severity_counts": {
+    "High": 3653402,
+    "Medium": 14853087,
+    "Low": 840488
+  },
+  "links": {
+    "Link_1_Core": {
+      "total": 2699192,
+      "counts": {
+        "High": 1461659,
+        "Medium": 1160818,
+        "Low": 76715
+      },
+      "percentages": {
+        "High": 54.15,
+        "Medium": 43.01,
+        "Low": 2.84
+      }
+    },
+    "Link_2_Aggregation_L": {
+      "total": 2096114,
+      "counts": {
+        "High": 1169358,
+        "Medium": 773879,
+        "Low": 152877
+      },
+      "percentages": {
+        "High": 55.79,
+        "Medium": 36.92,
+        "Low": 7.29
+      }
+    },
+    "Link_3_Aggregation_R": {
+      "total": 2728855,
+      "counts": {
+        "High": 292437,
+        "Medium": 2321637,
+        "Low": 114781
+      },
+      "percentages": {
+        "High": 10.72,
+        "Medium": 85.08,
+        "Low": 4.21
+      }
+    },
+    "Link_4_Edge_L": {
+      "total": 1032464,
+      "counts": {
+        "High": 146149,
+        "Medium": 580409,
+        "Low": 305906
+      },
+      "percentages": {
+        "High": 14.16,
+        "Medium": 56.22,
+        "Low": 29.63
+      }
+    },
+    "Link_5_Edge_R": {
+      "total": 1934826,
+      "counts": {
+        "High": 583799,
+        "Medium": 1160818,
+        "Low": 190209
+      },
+      "percentages": {
+        "High": 30.17,
+        "Medium": 60.0,
+        "Low": 9.83
+      }
+    }
+  }
+}

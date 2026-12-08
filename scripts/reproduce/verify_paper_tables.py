@@ -300,12 +300,18 @@ def t_multiseed():
     want = {("ciciot2023", "b2"): (0.9389, 0.0477, 0.8798, 0.9981), ("ciciot2023", "b3"): (0.9835, 0.0206, 0.9579, 1.0090),
             ("ciciot2023", "b4"): (0.9847, 0.0234, 0.9557, 1.0138), ("diad2024", "b2"): (0.8904, 0.1216, 0.7395, 1.0414),
             ("diad2024", "b3"): (0.9591, 0.0408, 0.9085, 1.0098), ("diad2024", "b4"): (0.9604, 0.0645, 0.8803, 1.0404)}
+    boot = {("ciciot2023", "b2"): (0.9029, 0.9748), ("ciciot2023", "b3"): (0.9650, 0.9971), ("ciciot2023", "b4"): (0.9637, 0.9968),
+            ("diad2024", "b2"): (0.7787, 0.9618), ("diad2024", "b3"): (0.9249, 0.9892), ("diad2024", "b4"): (0.9011, 0.9963)}
     tq = stats.t.ppf(0.975, 4)
     for (ds, ph), w in want.items():
         x = np.array([phase(r, ds, ph)["mean_msr"] for r in runs[ds]])
         m, s = x.mean(), x.std(ddof=1)
         h = tq * s / math.sqrt(len(x))
         for lab, g, v in zip(["mean", "std", "CI low", "CI high"], [m, s, m - h, m + h], w):
+            T.check(f"{DS[ds]} {ph.upper()} {lab}", g, v, 4)
+        # bounded percentile bootstrap of the mean (10,000 resamples, generator seed 0)
+        bm = np.random.default_rng(0).choice(x, (10000, len(x)), replace=True).mean(1)
+        for lab, g, v in zip(["bootstrap low", "bootstrap high"], np.percentile(bm, [2.5, 97.5]), boot[(ds, ph)]):
             T.check(f"{DS[ds]} {ph.upper()} {lab}", g, v, 4)
     return T
 
@@ -391,8 +397,6 @@ def t_text():
     c = {k: phase(S, "ciciot2023", k) for k in ("b1", "b2", "b3", "b4")}
     d = {k: phase(S, "diad2024", k) for k in ("b1", "b2", "b3", "b4")}
     A = {ds: load("results_StrategyA", ds, "results.json") for ds in DS}
-    T.check("CIC B3->B4 MSR gain (pp)", 100 * (c["b4"]["mean_msr"] - c["b3"]["mean_msr"]), 0.13, 2)
-    T.check("DIAD B3->B4 MSR drop (pp)", 100 * (d["b3"]["mean_msr"] - d["b4"]["mean_msr"]), 5.5, 1)
     T.check("DIAD PBRS minus canonical B4 MSR (pp)", 100 * (phase("results_StrategyB_pbrs", "diad2024", "b4")["mean_msr"] - d["b4"]["mean_msr"]), 14.8, 1)
     T.check("CIC B1 FPR (x1e-4)", 1e4 * c["b1"]["mean_fpr"], 4.5, 1)
     T.check("CIC B4 FPR (x1e-3)", 1e3 * c["b4"]["mean_fpr"], 2.6, 1)
@@ -404,9 +408,6 @@ def t_text():
     T.check("CIC FedProx FPR ratio A/B", A["ciciot2023"]["phase_c"]["mean_fpr"] / c["b3"]["mean_fpr"], 20.6, 1)
     T.check("DIAD FedProx FPR ratio A/B", A["diad2024"]["phase_c"]["mean_fpr"] / d["b3"]["mean_fpr"], 150.2, 1)
     T.check("DIAD Strategy A FedAvg FPR", A["diad2024"]["phase_b"]["mean_fpr"], 0.1175, 4)
-    for k, v in (("b2", 5.0), ("b3", 9.5), ("b4", 15.2)):
-        T.check(f"CIC->DIAD {k.upper()} MSR drop (pp)", 100 * (c[k]["mean_msr"] - d[k]["mean_msr"]), v, 1)
-    T.check("DIAD JFI B2-B4 (pp)", 100 * (d["b2"]["jain_fairness"] - d["b4"]["jain_fairness"]), 2.7, 1)
     wins = 0
     for ds in DS:
         for pa, pb in (("a", "b1"), ("b", "b2"), ("c", "b3")):
@@ -436,13 +437,340 @@ def t_text():
     allm = [q["msr_mean_of_links"] for q in list(dd.values()) + list(cic.values())] + [o["msr_mean_of_links"]]
     T.check("min record-level MSR, federated phases", math.floor(100 * min(allm)) / 100, 0.57, 2)
     T.check("DIAD B3 test-over-train MSR gap (pp)", 100 * (dd["B3_FedProx"]["msr_mean_of_links"] - d["b3"]["mean_msr"]), 0.75, 2)
+    # cell (d) = active rule bonus vs cell (b) = MOSAR only, and PBRS vs canonical
+    for ds, want in (("ciciot2023", 6.0), ("diad2024", 0.2)):
+        cb = phase("results_StrategyB_cell_b_mosar_only", ds, "b4")["mean_msr"]
+        cd = phase("results_StrategyB_cell_d_mosar_afras", ds, "b4")["mean_msr"]
+        T.check(f"{DS[ds]} B4 MSR cell (b) - cell (d) (pp)", 100 * (cb - cd), want, 1)
+    T.check("CIC canonical B4 minus PBRS B4 MSR (pp)",
+            100 * (c["b4"]["mean_msr"] - phase("results_StrategyB_pbrs", "ciciot2023", "b4")["mean_msr"]), 0.6, 1)
+    return T
+
+
+def fuzzy_active(run, ds):
+    """'active' if the logged mean R_fuzzy differs from the no-rule value -0.05 in every FL round."""
+    def find(o, acc):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                if k == "fuzzy_reward_avg":
+                    acc.append(v)
+                else:
+                    find(v, acc)
+        elif isinstance(o, list):
+            for v in o:
+                find(v, acc)
+    acc = []
+    find(load(run, ds, "fuzzy_retrain", "results.json"), acc)
+    vals = [x for a in acc for x in (a if isinstance(a, list) else [a]) if isinstance(x, (int, float))]
+    act = [abs(x + 0.05) > 1e-6 for x in vals]
+    return "active" if act and all(act) else ("inactive" if not any(act) else "mixed")
+
+
+def t_fuzzy_activity():
+    T = Table("fuzzy_activity", "Rule bonus active / inactive per run (tab:fuzzy_activity)")
+    B = "results_StrategyB"
+    want = {(B, "ciciot2023"): "inactive", (B, "diad2024"): "inactive",
+            (B + "_s123", "ciciot2023"): "inactive", (B + "_s123", "diad2024"): "inactive",
+            (B + "_s2026", "ciciot2023"): "inactive", (B + "_seed_2026", "diad2024"): "active",
+            (B + "_seed_7", "ciciot2023"): "active", (B + "_seed_7", "diad2024"): "active",
+            (B + "_seed_314", "ciciot2023"): "active", (B + "_seed_314", "diad2024"): "active",
+            (B + "_lam0.00", "ciciot2023"): "inactive", (B + "_lam0.10", "ciciot2023"): "inactive",
+            (B + "_lam0.50", "ciciot2023"): "inactive",
+            (B + "_lam0.10_mu0.10_diad", "diad2024"): "active", (B + "_lam0.50_mu0.10_diad", "diad2024"): "active",
+            (B + "_lam0.25_mu0.05", "ciciot2023"): "active", (B + "_lam0.25_mu0.20", "ciciot2023"): "active",
+            (B + "_lam0.10_mu0.20", "ciciot2023"): "active",
+            (B + "_lam0.25_mu0.05_diad", "diad2024"): "active", (B + "_lam0.25_mu0.20_diad", "diad2024"): "active",
+            (B + "_lam0.10_mu0.20_diad", "diad2024"): "active",
+            (B + "_cell_d_mosar_afras", "ciciot2023"): "active", (B + "_cell_d_mosar_afras", "diad2024"): "active",
+            (B + "_pbrs", "ciciot2023"): "active", (B + "_pbrs", "diad2024"): "active",
+            (B + "_rls", "ciciot2023"): "active", (B + "_rls", "diad2024"): "active",
+            (B + "_rls_noL9_eps", "ciciot2023"): "active"}
+    for (run, ds), w in want.items():
+        got = fuzzy_active(run, ds)
+        T.check(f"{run}/{ds} {w} (got {got})", float(got == w), 1.0, 0)
+    return T
+
+
+def t_partition():
+    T = Table("role_partition", "Realised five-link partition (tab:role_partition)")
+    paper = {"ciciot2023": [(6314492, 73.1, 24.8, 2.1), (5001761, 73.8, 20.9, 5.3), (4252343, 21.7, 73.6, 4.7),
+                            (1773077, 26.0, 44.2, 29.8), (3742368, 49.3, 41.8, 8.8)],
+             "diad2024": [(2699192, 54.2, 43.0, 2.8), (2096114, 55.8, 36.9, 7.3), (2728855, 10.7, 85.1, 4.2),
+                          (1032464, 14.2, 56.2, 29.6), (1934826, 30.2, 60.0, 9.8)]}
+    total = {"ciciot2023": 21084041, "diad2024": 10491451}
+    for ds, rows in paper.items():
+        rep_ = load("partition", f"{ds}_distribution_report.json")["links"]
+        for link, (n, h, m, lo) in zip(LINKS, rows):
+            r = rep_[link]
+            T.check(f"{DS[ds]} {SHORT[link]} records", r["total"], n, 0)
+            for cls, w in (("High", h), ("Medium", m), ("Low", lo)):
+                T.check(f"{DS[ds]} {SHORT[link]} {cls} %", 100 * r["counts"][cls] / r["total"], w, 1)
+        T.check(f"{DS[ds]} total records", sum(rep_[l]["total"] for l in LINKS), total[ds], 0)
+    return T
+
+
+def t_gt_diad():
+    T = Table("gt_diad", "Ground-truth capture-disjoint DIAD2024 re-evaluation (tab:gt_diad, tab:gt_diad_links, text)")
+    g = load("reeval_diad", "paper_tables_gt.json")
+    paper = {"B1_Independent": (0.677, 0.031, 0.696, 0.037, 0.670, 0.037, 0.800, 0.006, 0.362, 0.006, 0.039, 0.007, 0.886, 0.034),
+             "B2_FedAvg":      (0.573, 0.043, 0.607, 0.036, 0.571, 0.042, 0.713, 0.059, 0.549, 0.116, 0.024, 0.005, 0.744, 0.070),
+             "B3_FedProx":     (0.646, 0.029, 0.670, 0.032, 0.641, 0.032, 0.778, 0.003, 0.412, 0.008, 0.031, 0.005, 0.857, 0.024),
+             "B4_Fuzzy":       (0.690, 0.020, 0.712, 0.022, 0.688, 0.024, 0.795, 0.004, 0.368, 0.018, 0.042, 0.009, 0.904, 0.019)}
+    cols = ["msr_gt", "macro_recall", "macro_f1", "balanced_acc_binary", "fpr_binary", "fnr_binary", "agreement_with_detector"]
+    for p_, vals in paper.items():
+        for j, m in enumerate(cols):
+            T.check(f"{p_} {m} mean", g["pooled"][p_][m][0], vals[2 * j], 3)
+            T.check(f"{p_} {m} sd", g["pooled"][p_][m][1], vals[2 * j + 1], 3)
+    for m, w in zip(cols[:-1], (0.701, 0.729, 0.708, 0.780, 0.388, 0.053)):
+        T.check(f"Detector_only {m}", g["pooled"]["Detector_only"][m][0], w, 3)
+    links = [((957, 541, 409), 0.973, 0.036, 0.074, 0.926, 0.035, 0.861, 0.087),
+             ((765, 362, 818), 0.994, 0.557, 0.041, 0.959, 0.022, 0.939, 0.035),
+             ((192, 1084, 613), 0.622, 0.959, 0.406, 0.594, 0.027, 0.525, 0.012),
+             ((96, 271, 1637), 0.729, 0.018, 0.943, 0.057, 0.088, 0.170, 0.041),
+             ((383, 542, 1023), 0.786, 0.731, 0.964, 0.036, 0.078, 0.023, 0.082)]
+    for k, (cc, rh, rm, rl, fp, fn, dfp, dfn) in enumerate(links):
+        e, dd = g["per_link_B4"][k], g["per_link_detector"][k]
+        for c, w in zip(("High", "Medium", "Low"), cc):
+            T.check(f"L{k+1} TEST windows {c}", e["class_counts"][c], w, 0)
+        for m, w in (("recall_High", rh), ("recall_Medium", rm), ("recall_Low", rl), ("fpr_binary", fp), ("fnr_binary", fn)):
+            T.check(f"L{k+1} B4 {m}", e[m][0], w, 3)
+        T.check(f"L{k+1} detector fpr", dd["fpr_binary"][0], dfp, 3)
+        T.check(f"L{k+1} detector fnr", dd["fnr_binary"][0], dfn, 3)
+    T.check("TEST windows total", sum(sum(e["class_counts"].values()) for e in g["per_link_B4"]), 9693, 0)
+    T.check("B4 JFI over link macro-recall", g["pooled"]["B4_Fuzzy"]["jfi_over_link_macro_recall"][0], 0.932, 3)
+    T.check("B4 worst-link macro-recall", min(e["macro_recall"][0] for e in g["per_link_B4"]), 0.361, 3)
+    w = g["welch"]
+    T.check("Welch t B4 vs B3 BA", w["B4_Fuzzy_vs_B3_FedProx_balanced_acc_binary"][0], 5.66, 2)
+    for key, pv in (("B4_Fuzzy_vs_B3_FedProx_balanced_acc_binary", 0.009), ("B4_Fuzzy_vs_B3_FedProx_macro_f1", 0.117),
+                    ("B4_Fuzzy_vs_B3_FedProx_msr_gt", 0.110), ("B4_Fuzzy_vs_B1_Independent_balanced_acc_binary", 0.370)):
+        T.check(f"Welch p {key}", w[key][1], pv, 3)
+    cal = g["detector_calibration"]["pooled"]
+    T.check("detector ECE", cal["ece"], 0.223, 3)
+    T.check("detector mean confidence", cal["mean_conf"], 0.918, 3)
+    T.check("detector accuracy", cal["accuracy"], 0.701, 3)
+    T.check("DIAD capture files", len(load("reeval_diad", "data", "manifest.json")["files"]), 122, 0)
+    return T
+
+
+def t_gt_cic():
+    T = Table("gt_cic", "Ground-truth record-level CICIoT2023 re-evaluation by part file (tab:gt_cic, tab:gt_cic_links, text)")
+    g = load("reeval_cic", "paper_tables_gt.json")
+    paper = {"B1_Independent": (0.999, 0.000, 0.999, 0.000, 0.999, 0.000, 0.999, 0.000, 0.001, 0.000, 0.000, 0.000, 1.000, 0.000),
+             "B2_FedAvg":      (0.935, 0.063, 0.935, 0.063, 0.934, 0.064, 0.931, 0.058, 0.101, 0.089, 0.037, 0.063, 0.935, 0.063),
+             "B3_FedProx":     (0.978, 0.016, 0.978, 0.016, 0.978, 0.016, 0.985, 0.013, 0.005, 0.002, 0.024, 0.025, 0.979, 0.016),
+             "B4_Fuzzy":       (0.984, 0.013, 0.984, 0.013, 0.984, 0.013, 0.989, 0.013, 0.008, 0.006, 0.013, 0.022, 0.985, 0.013)}
+    cols = ["msr_gt", "macro_recall", "macro_f1", "balanced_acc_binary", "fpr_binary", "fnr_binary", "agreement_with_detector"]
+    for p_, vals in paper.items():
+        for j, m in enumerate(cols):
+            T.check(f"{p_} {m} mean", g["pooled"][p_][m][0], vals[2 * j], 3)
+            T.check(f"{p_} {m} sd", g["pooled"][p_][m][1], vals[2 * j + 1], 3)
+    for m, w in zip(cols[:-1], (0.999, 0.999, 0.999, 0.999, 0.001, 0.000)):
+        T.check(f"Detector_only {m}", g["pooled"]["Detector_only"][m][0], w, 3)
+    T.check("B1 agreement with detector (text, %)", 100 * g["pooled"]["B1_Independent"]["agreement_with_detector"][0], 99.96, 2)
+    T.check("TEST windows total", sum(sum(e["class_counts"].values()) for e in g["per_link_B4"]), 8580, 0)
+    T.check("B4 worst-link macro-recall (Edge-L)", g["per_link_B4"][3]["macro_recall"][0], 0.951, 3)
+    links = [((1144, 553, 260), 0.999, 0.921, 1.000, 0.000, 0.026, 0.000, 0.000),
+             ((915, 369, 519), 0.998, 0.993, 1.000, 0.000, 0.002, 0.000, 0.000),
+             ((229, 1107, 391), 1.000, 0.974, 0.997, 0.003, 0.021, 0.000, 0.000),
+             ((114, 277, 1040), 1.000, 0.872, 0.980, 0.020, 0.000, 0.003, 0.000),
+             ((458, 554, 650), 1.000, 0.999, 0.996, 0.004, 0.000, 0.000, 0.000)]
+    for k, (cc, rh, rm, rl, fp, fn, dfp, dfn) in enumerate(links):     # tab:gt_cic_links
+        e, dd = g["per_link_B4"][k], g["per_link_detector"][k]
+        for c, w_ in zip(("High", "Medium", "Low"), cc):
+            T.check(f"L{k+1} TEST windows {c}", e["class_counts"][c], w_, 0)
+        for m, w_ in (("recall_High", rh), ("recall_Medium", rm), ("recall_Low", rl), ("fpr_binary", fp), ("fnr_binary", fn)):
+            T.check(f"L{k+1} B4 {m}", e[m][0], w_, 3)
+        T.check(f"L{k+1} detector fpr", dd["fpr_binary"][0], dfp, 3)
+        T.check(f"L{k+1} detector fnr", dd["fnr_binary"][0], dfn, 3)
+    T.check("B4 Edge-L Medium recall", g["per_link_B4"][3]["recall_Medium"][0], 0.872, 3)
+    w = g["welch"]
+    for key, pv in (("B4_Fuzzy_vs_B3_FedProx_balanced_acc_binary", 0.736), ("B4_Fuzzy_vs_B3_FedProx_macro_f1", 0.673),
+                    ("B4_Fuzzy_vs_B1_Independent_balanced_acc_binary", 0.297), ("B4_Fuzzy_vs_B1_Independent_macro_f1", 0.173)):
+        T.check(f"Welch p {key}", w[key][1], pv, 3)
+    cal = g["detector_calibration"]["pooled"]
+    T.check("detector ECE", cal["ece"], 0.0007, 4)
+    T.check("detector mean confidence", cal["mean_conf"], 0.999, 3)
+    T.check("detector accuracy", cal["accuracy"], 0.999, 3)
+    man = load("reeval_cic", "data", "manifest.json")
+    T.check("CIC part files", len(man["files"]), 169, 0)
+    for sp, n in (("train", 118), ("val", 25), ("test", 26)):
+        T.check(f"CIC part files {sp}", sum(f["split"] == sp for f in man["files"]), n, 0)
+    # seed 42 trained twice (text): first run kept as evaluation_test_original_2026-11-18.json
+    for fname, vals in (("evaluation_test_original_2026-11-18.json", (0.906, 0.931, 0.940)),
+                        ("evaluation_test.json", (0.997, 0.996, 0.995))):
+        r = load("reeval_cic", "seed_42", fname)
+        for p_, v in zip(("B2_FedAvg", "B3_FedProx", "B4_Fuzzy"), vals):
+            T.check(f"seed 42 {fname[:24]} {p_} macro-recall", r["phases"][p_]["pooled"]["dqn"]["macro_recall"], v, 3)
+    return T
+
+
+def t_fidelity():
+    T = Table("fidelity", "Decision-level rule-vs-policy fidelity on the ground-truth splits (tab:fidelity, text)")
+    paper = {"reeval_diad": [(0.849, 0.432, 0.514), (0.896, 0.425, 0.512), (0.161, 0.244, 0.745), (0.160, 0.103, 0.808),
+                             (0.478, 0.458, 0.864), (0.507, 0.331, 0.690)],
+             "reeval_cic": [(0.717, 0.717, 0.977), (0.795, 0.795, 0.998), (0.359, 0.359, 0.982), (0.817, 0.806, 0.961),
+                            (0.665, 0.667, 0.998), (0.668, 0.667, 0.984)]}
+    for root, rows in paper.items():
+        f = load(root, "fidelity.json")
+        seeds = list(f["per_seed"])
+        for k, (fid, racc, pacc) in enumerate(rows[:5]):
+            v = [f["per_seed"][s][k] for s in seeds]
+            for lab, key, w in (("fidelity", "rule_eq_dqn", fid), ("rule acc", "rule_eq_opt", racc), ("policy acc", "dqn_eq_opt", pacc)):
+                T.check(f"{root} L{k+1} {lab}", float(np.mean([x[key] for x in v])), w, 3)
+        pw = f["pooled_window_weighted"]
+        for lab, key, w in zip(("fidelity", "rule acc", "policy acc"), ("rule_eq_dqn", "rule_eq_opt", "dqn_eq_opt"), rows[5]):
+            T.check(f"{root} all windows {lab}", pw[key], w, 3)
+        T.check(f"{root} share of windows with a firing rule", pw["fired"], 1.0, 3)
+        C = sum(np.array(l["confusion_rule_x_dqn"]) for s in seeds for l in f["per_seed"][s]).sum(1)
+        if root == "reeval_cic":
+            T.check("CIC windows with rule action RATE_LIMIT", int(C[1]), 0, 0)
+        else:
+            T.check("DIAD rule action RATE_LIMIT (text, %)", 100 * C[1] / C.sum(), 2.0, 1)
+            T.check("DIAD rule action BLOCK (text, %)", 100 * C[2] / C.sum(), 74.6, 1)
+    return T
+
+
+def t_variants():
+    T = Table("variants", "Matched B4 controls on the ground-truth splits (tab:variants, sec:r12_variants text)")
+    seeds = (42, 123, 2026)
+
+    def x(root, v, m):
+        return np.array([load(root, f"seed_{s}", "variants", v, "evaluation_test.json")["B4"]["pooled"]["dqn"][m]
+                         for s in seeds], dtype=float)
+
+    # (macro-recall mean, sd, paired p vs rules, BA, FPR, FNR) as printed in tab:variants
+    paper = {"reeval_diad": {"rules": (0.728, 0.010, None, 0.793, 0.381, 0.034),
+                             "nofuzzy": (0.710, 0.024, 0.44, 0.796, 0.372, 0.037),
+                             "shuffled": (0.714, 0.026, 0.56, 0.796, 0.370, 0.037),
+                             "random": (0.710, 0.026, 0.47, 0.793, 0.380, 0.035),
+                             "lookup": (0.684, 0.040, 0.22, 0.790, 0.385, 0.035),
+                             "noL9": (0.687, 0.023, 0.10, 0.793, 0.377, 0.037),
+                             "full": (0.706, 0.025, 0.38, 0.791, 0.383, 0.034),
+                             "link_only": (0.693, 0.025, 0.19, 0.780, 0.383, 0.056),
+                             "pbrs": (0.707, 0.021, 0.35, 0.793, 0.380, 0.035),
+                             "scalar": (0.702, 0.042, 0.31, 0.798, 0.365, 0.040)},
+             "reeval_cic": {"rules": (0.971, 0.029, None, 0.980, 0.011, 0.029),
+                            "nofuzzy": (0.982, 0.019, 0.25, 0.985, 0.011, 0.019),
+                            "shuffled": (0.975, 0.038, 0.73, 0.979, 0.010, 0.031),
+                            "random": (0.979, 0.027, 0.25, 0.984, 0.005, 0.027),
+                            "lookup": (0.969, 0.025, 0.74, 0.983, 0.006, 0.027),
+                            "noL9": (0.971, 0.031, 0.96, 0.975, 0.016, 0.034),
+                            "full": (0.961, 0.029, 0.49, 0.961, 0.043, 0.035),
+                            "link_only": (0.977, 0.031, 0.46, 0.982, 0.005, 0.030),
+                            "pbrs": (0.977, 0.021, 0.40, 0.984, 0.009, 0.022),
+                            "scalar": (0.988, 0.006, 0.33, 0.988, 0.013, 0.010)}}
+    for root, rows in paper.items():
+        base = x(root, "rules", "macro_recall")
+        for v, (mr, sd, p, ba, fpr, fnr) in rows.items():
+            a = x(root, v, "macro_recall")
+            lab = f"{root} {v}"
+            T.check(lab + " macro-recall mean", a.mean(), mr, 3)
+            T.check(lab + " macro-recall sd", a.std(ddof=1), sd, 3)
+            if p is not None:
+                T.check(lab + " paired p vs rules", stats.ttest_rel(base, a).pvalue, p, 2)
+            T.check(lab + " BA", x(root, v, "balanced_acc_binary").mean(), ba, 3)
+            T.check(lab + " FPR", x(root, v, "fpr_binary").mean(), fpr, 3)
+            T.check(lab + " FNR", x(root, v, "fnr_binary").mean(), fnr, 3)
+    # numbers quoted in the running text
+    T.check("DIAD noL9 macro-recall p (text)", stats.ttest_rel(x("reeval_diad", "rules", "macro_recall"),
+                                                                x("reeval_diad", "noL9", "macro_recall")).pvalue, 0.105, 3)
+    T.check("DIAD noL9 lower on every seed (text)", float(all(x("reeval_diad", "noL9", "macro_recall")
+                                                              < x("reeval_diad", "rules", "macro_recall"))), 1.0, 0)
+    T.check("DIAD scalar BA paired p (text)", stats.ttest_rel(x("reeval_diad", "rules", "balanced_acc_binary"),
+                                                               x("reeval_diad", "scalar", "balanced_acc_binary")).pvalue, 0.021, 3)
+    # Holm correction over the nine comparisons per dataset and metric (caption + text)
+    others = [v for v in paper["reeval_diad"] if v != "rules"]
+    adj = []
+    for root in paper:
+        for m in ("macro_recall", "balanced_acc_binary"):
+            ps = [stats.ttest_rel(x(root, "rules", m), x(root, v, m)).pvalue for v in others]
+            order, run, q = sorted(range(len(ps)), key=lambda i: ps[i]), 0.0, [0.0] * len(ps)
+            for r, i in enumerate(order):
+                run = max(run, min(1.0, (len(ps) - r) * ps[i])); q[i] = run
+            adj += q
+            if root == "reeval_diad" and m == "balanced_acc_binary":
+                T.check("DIAD scalar BA Holm-adjusted p (text)", q[others.index("scalar")], 0.19, 2)
+    T.check("smallest Holm-adjusted p, macro-recall/BA (caption)", min(adj), 0.19, 2)
+    for root, w in (("reeval_diad", 0.019), ("reeval_cic", 0.011)):
+        base = x(root, "rules", "macro_recall").mean()
+        T.check(f"{root} max |change| nofuzzy/shuffled/random (text)",
+                max(abs(x(root, v, "macro_recall").mean() - base) for v in ("nofuzzy", "shuffled", "random")), w, 3)
+    T.check("DIAD random macro-recall p (text)", stats.ttest_rel(x("reeval_diad", "rules", "macro_recall"),
+                                                                 x("reeval_diad", "random", "macro_recall")).pvalue, 0.47, 2)
+    T.check("DIAD lookup lower on 2 of 3 seeds (text)", float(sum(x("reeval_diad", "lookup", "macro_recall")
+                                                              < x("reeval_diad", "rules", "macro_recall"))), 2.0, 0)
+    return T
+
+
+def t_stability():
+    T = Table("stability", "Explanation stability and counterfactual consistency (tab:stability, sec:r11_stability text)")
+    paper = {"reeval_diad": {"policy": (0.982, 0.962, 0.929), "rule": (0.995, 0.990, 0.981), "fid": (0.508, 0.508, 0.510),
+                             "clean": 0.507, "cf_n": 135678, "chg": 0.426, "fol": 0.374, "ffn": 57685, "ffol": 0.326,
+                             "seed_range": (0.27, 0.37)},
+             "reeval_cic": {"policy": (0.998, 0.997, 0.990), "rule": (1.000, 1.000, 1.000), "fid": (0.668, 0.668, 0.669),
+                            "clean": 0.668, "cf_n": 126231, "chg": 0.339, "fol": 0.263, "ffn": 86703, "ffol": 0.202,
+                            "seed_range": (0.13, 0.32)}}
+    for root, w in paper.items():
+        f = load(root, "stability.json")
+        P = f["pooled"]
+        T.check(f"{root} policy reproduced on every window", P["policy_reproduced_min"], 1.0, 3)
+        T.check(f"{root} fidelity without change = tab:fidelity", P["fidelity_clean"], w["clean"], 3)
+        for i, e in enumerate((0.05, 0.1, 0.2)):
+            T.check(f"{root} eps={e} policy unchanged", P[f"policy_same_{e}"], w["policy"][i], 3)
+            T.check(f"{root} eps={e} rule unchanged", P[f"rule_same_{e}"], w["rule"][i], 3)
+            T.check(f"{root} eps={e} fidelity after noise", P[f"fidelity_{e}"], w["fid"][i], 3)
+        T.check(f"{root} counterfactual cases", P["cf_n"], w["cf_n"], 0)
+        T.check(f"{root} cf policy changed", P["cf_policy_changed"], w["chg"], 3)
+        T.check(f"{root} cf policy kept action (text, %)", 100 * (1 - P["cf_policy_changed"]), 100 * (1 - w["chg"]), 1)
+        T.check(f"{root} cf policy follows rule", P["cf_policy_follows_rule"], w["fol"], 3)
+        T.check(f"{root} cf faithful cases", P["cf_faithful_n"], w["ffn"], 0)
+        T.check(f"{root} cf faithful follows rule", P["cf_faithful_policy_follows_rule"], w["ffol"], 3)
+        per = []
+        for rows in f["per_seed"].values():
+            fn = sum(r["cf_faithful_n"] for r in rows)
+            per.append(sum(r["cf_faithful_policy_follows_rule"] * r["cf_faithful_n"] for r in rows) / fn)
+        T.check(f"{root} per-seed faithful follows min (text)", min(per), w["seed_range"][0], 2)
+        T.check(f"{root} per-seed faithful follows max (text)", max(per), w["seed_range"][1], 2)
+    T.check("largest state reproduction error (text)", max(load(r, "stability.json")["checks"]["max_abs_state_error"]
+                                                        for r in paper), 0.0015, 4)
+    return T
+
+
+def t_compute():
+    T = Table("compute", "Absolute compute costs quoted in limitation L5 (experiments/compute_profile.json)")
+    p = load("compute_profile.json")
+    D = p["datasets"]
+    d0 = D["reeval_diad"]
+    T.check("detector parameters", d0["detector_params"], 127107, 0)
+    T.check("detector KiB", d0["detector_bytes"] / 1024, 497, 0)
+    T.check("DQN parameters", d0["dqn_params"], 14147, 0)
+    T.check("DQN KiB", d0["dqn_bytes"] / 1024, 55, 0)
+    T.check("communication per round KiB", d0["comm_per_round_bytes"] / 1024, 553, 0)
+    mine = [l["rule_mining_s"] for v in D.values() for l in v["links"].values()]
+    T.check("rule mining min s/link", min(mine), 0.1, 1); T.check("rule mining max s/link", max(mine), 0.6, 1)
+    fz = [v["summary"]["cpu"]["fuzzy_infer_ms_training_only"] for v in D.values()]
+    T.check("rule inference min ms/transition", min(fz), 0.005, 3); T.check("rule inference max ms/transition", max(fz), 0.013, 3)
+    for r, v in D.items():
+        s = v["summary"]["cpu"]
+        T.check(f"{r} CPU decision ms", s["decision_total_ms"], 2.0, 1)
+        T.check(f"{r} CPU detector ms", s["detector_ms"], 1.9, 1)
+        T.check(f"{r} CPU DQN ms", s["dqn_ms"], {"reeval_diad": 0.04, "reeval_cic": 0.05}[r], 2)
+        T.fail += not v["summary"]["cuda"]["decision_total_ms"] >= s["decision_total_ms"]
+        T.rows.append(f"  {'ok ' if v['summary']['cuda']['decision_total_ms'] >= s['decision_total_ms'] else 'XX '} "
+                      f"{r + ' GPU batch-1 not faster than CPU':52s}")
+    cpu = [v["summary"]["cpu"]["throughput_windows_per_s"] for v in D.values()]
+    gpu = [v["summary"]["cuda"]["throughput_windows_per_s"] for v in D.values()]
+    T.check("CPU throughput min (x100 windows/s)", min(cpu) / 100, 52, 0); T.check("CPU throughput max (x100)", max(cpu) / 100, 58, 0)
+    T.check("GPU throughput min (x1000 windows/s)", min(gpu) / 1000, 46, 0); T.check("GPU throughput max (x1000)", max(gpu) / 1000, 51, 0)
+    T.check("peak GPU memory GB", p["peak_cuda_mb"] / 1024, 1.1, 1)
     return T
 
 
 TABLES = {"phase_msr": t_phase_msr, "balanced_metrics": t_balanced, "phase_b0": t_phase_b0, "stats": t_stats,
           "lambda_ablation": t_lambda, "lambda_mu_sweep": t_lambda_mu, "topsis_cc": t_topsis, "rules": t_rules,
           "strategy_ab": t_strategy_ab, "rls": t_rls, "multiseed": t_multiseed, "ablation_6cell": t_ablation,
-          "text": t_text}
+          "text": t_text, "fuzzy_activity": t_fuzzy_activity, "role_partition": t_partition, "gt_diad": t_gt_diad, "gt_cic": t_gt_cic, "fidelity": t_fidelity,
+          "stability": t_stability, "variants": t_variants, "compute": t_compute}
 
 
 def main():

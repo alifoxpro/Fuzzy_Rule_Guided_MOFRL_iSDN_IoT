@@ -1,0 +1,218 @@
+[
+  {
+    "rule_id": 0,
+    "antecedents": [
+      [
+        "flow_duration",
+        "Low"
+      ],
+      [
+        "rst_flag_count",
+        "High"
+      ]
+    ],
+    "consequent": "RATE_LIMIT",
+    "consequent_action": 1,
+    "confidence": 1.0,
+    "support": 446,
+    "cell_id": 0
+  },
+  {
+    "rule_id": 1,
+    "antecedents": [
+      [
+        "flow_duration",
+        "Medium"
+      ],
+      [
+        "rst_flag_count",
+        "Low"
+      ]
+    ],
+    "consequent": "RATE_LIMIT",
+    "consequent_action": 1,
+    "confidence": 0.7538461538461538,
+    "support": 1499,
+    "cell_id": 6
+  },
+  {
+    "rule_id": 2,
+    "antecedents": [
+      [
+        "flow_duration",
+        "Medium"
+      ],
+      [
+        "rst_flag_count",
+        "Medium"
+      ]
+    ],
+    "consequent": "ALLOW",
+    "consequent_action": 0,
+    "confidence": 0.8496042216358839,
+    "support": 379,
+    "cell_id": 8
+  },
+  {
+    "rule_id": 3,
+    "antecedents": [
+      [
+        "flow_duration",
+        "Medium"
+      ],
+      [
+        "rst_flag_count",
+        "High"
+      ]
+    ],
+    "consequent": "BLOCK",
+    "consequent_action": 2,
+    "confidence": 0.7251184834123223,
+    "support": 633,
+    "cell_id": 9
+  },
+  {
+    "rule_id": 4,
+    "antecedents": [
+      [
+        "flow_duration",
+        "Medium"
+      ],
+      [
+        "rst_flag_count",
+        "High"
+      ]
+    ],
+    "consequent": "RATE_LIMIT",
+    "consequent_action": 1,
+    "confidence": 0.9789473684210527,
+    "support": 95,
+    "cell_id": 10
+  },
+  {
+    "rule_id": 5,
+    "antecedents": [
+      [
+        "flow_duration",
+        "Medium"
+      ],
+      [
+        "rst_flag_count",
+        "Low"
+      ]
+    ],
+    "consequent": "ALLOW",
+    "consequent_action": 0,
+    "confidence": 0.9020979020979021,
+    "support": 855,
+    "cell_id": 21
+  },
+  {
+    "rule_id": 6,
+    "antecedents": [
+      [
+        "flow_duration",
+        "Medium"
+      ],
+      [
+        "rst_flag_count",
+        "Low"
+      ]
+    ],
+    "consequent": "BLOCK",
+    "consequent_action": 2,
+    "confidence": 0.7887323943661971,
+    "support": 330,
+    "cell_id": 32
+  },
+  {
+    "rule_id": 7,
+    "antecedents": [
+      [
+        "flow_duration",
+        "High"
+      ],
+      [
+        "rst_flag_count",
+        "Low"
+      ]
+    ],
+    "consequent": "ALLOW",
+    "consequent_action": 0,
+    "confidence": 0.9729119638826185,
+    "support": 2538,
+    "cell_id": 44
+  },
+  {
+    "rule_id": 8,
+    "antecedents": [
+      [
+        "flow_duration",
+        "High"
+      ],
+      [
+        "rst_flag_count",
+        "Low"
+      ]
+    ],
+    "consequent": "BLOCK",
+    "consequent_action": 2,
+    "confidence": 1.0,
+    "support": 1524,
+    "cell_id": 49
+  },
+  {
+    "rule_id": 9,
+    "antecedents": [
+      [
+        "flow_duration",
+        "High"
+      ],
+      [
+        "rst_flag_count",
+        "Medium"
+      ]
+    ],
+    "consequent": "BLOCK",
+    "consequent_action": 2,
+    "confidence": 0.8,
+    "support": 210,
+    "cell_id": 94
+  },
+  {
+    "rule_id": 10,
+    "antecedents": [
+      [
+        "flow_duration",
+        "High"
+      ],
+      [
+        "rst_flag_count",
+        "High"
+      ]
+    ],
+    "consequent": "BLOCK",
+    "consequent_action": 2,
+    "confidence": 0.9203431372549019,
+    "support": 1044,
+    "cell_id": 95
+  },
+  {
+    "rule_id": 11,
+    "antecedents": [
+      [
+        "flow_duration",
+        "High"
+      ],
+      [
+        "rst_flag_count",
+        "Low"
+      ]
+    ],
+    "consequent": "RATE_LIMIT",
+    "consequent_action": 1,
+    "confidence": 0.7853949329359166,
+    "support": 2013,
+    "cell_id": 97
+  }
+]

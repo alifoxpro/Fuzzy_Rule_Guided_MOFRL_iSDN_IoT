@@ -1,0 +1,669 @@
+{
+ "seed": 2026,
+ "variant": "shuffled",
+ "split": "test",
+ "B4": {
+  "per_link": [
+   {
+    "link_name": "Link_1_Core",
+    "dqn": {
+     "n": 1957,
+     "class_counts": {
+      "High": 1144,
+      "Medium": 553,
+      "Low": 260
+     },
+     "confusion_true_x_action": [
+      [
+       1,
+       0,
+       1143
+      ],
+      [
+       500,
+       53,
+       0
+      ],
+      [
+       260,
+       0,
+       0
+      ]
+     ],
+     "msr_gt": 0.743995912110373,
+     "recall": {
+      "High": 0.9991258741258742,
+      "Medium": 0.09584086799276673,
+      "Low": 1.0
+     },
+     "precision": {
+      "High": 1.0,
+      "Medium": 1.0,
+      "Low": 0.3416557161629435
+     },
+     "f1": {
+      "High": 0.9995627459554001,
+      "Medium": 0.17491749174917492,
+      "Low": 0.5093046033300686
+     },
+     "macro_recall": 0.6983222473728802,
+     "macro_f1": 0.5612616136782146,
+     "fpr_binary": 0.0,
+     "fnr_binary": 0.29522687094873307,
+     "balanced_acc_binary": 0.8523865645256334,
+     "legacy_fpr": 0.0,
+     "legacy_fnr": 0.0008741258741258741
+    },
+    "mamba_baseline": {
+     "n": 1957,
+     "class_counts": {
+      "High": 1144,
+      "Medium": 553,
+      "Low": 260
+     },
+     "confusion_true_x_action": [
+      [
+       0,
+       1,
+       1143
+      ],
+      [
+       0,
+       553,
+       0
+      ],
+      [
+       260,
+       0,
+       0
+      ]
+     ],
+     "msr_gt": 0.9994890137966275,
+     "recall": {
+      "High": 0.9991258741258742,
+      "Medium": 1.0,
+      "Low": 1.0
+     },
+     "precision": {
+      "High": 1.0,
+      "Medium": 0.9981949458483754,
+      "Low": 1.0
+     },
+     "f1": {
+      "High": 0.9995627459554001,
+      "Medium": 0.999096657633243,
+      "Low": 1.0
+     },
+     "macro_recall": 0.9997086247086248,
+     "macro_f1": 0.9995531345295476,
+     "fpr_binary": 0.0,
+     "fnr_binary": 0.0,
+     "balanced_acc_binary": 1.0,
+     "legacy_fpr": 0.0,
+     "legacy_fnr": 0.0
+    },
+    "agreement_with_mamba": 0.743995912110373
+   },
+   {
+    "link_name": "Link_2_Aggregation_L",
+    "dqn": {
+     "n": 1803,
+     "class_counts": {
+      "High": 915,
+      "Medium": 369,
+      "Low": 519
+     },
+     "confusion_true_x_action": [
+      [
+       0,
+       2,
+       913
+      ],
+      [
+       2,
+       367,
+       0
+      ],
+      [
+       518,
+       1,
+       0
+      ]
+     ],
+     "msr_gt": 0.9972268441486412,
+     "recall": {
+      "High": 0.9978142076502732,
+      "Medium": 0.994579945799458,
+      "Low": 0.9980732177263969
+     },
+     "precision": {
+      "High": 1.0,
+      "Medium": 0.9918918918918919,
+      "Low": 0.9961538461538462
+     },
+     "f1": {
+      "High": 0.9989059080962801,
+      "Medium": 0.993234100135318,
+      "Low": 0.9971126082771896
+     },
+     "macro_recall": 0.9968224570587093,
+     "macro_f1": 0.9964175388362625,
+     "fpr_binary": 0.0019267822736030828,
+     "fnr_binary": 0.001557632398753894,
+     "balanced_acc_binary": 0.9982577926638215,
+     "legacy_fpr": 0.0,
+     "legacy_fnr": 0.0
+    },
+    "mamba_baseline": {
+     "n": 1803,
+     "class_counts": {
+      "High": 915,
+      "Medium": 369,
+      "Low": 519
+     },
+     "confusion_true_x_action": [
+      [
+       0,
+       2,
+       913
+      ],
+      [
+       0,
+       369,
+       0
+      ],
+      [
+       519,
+       0,
+       0
+      ]
+     ],
+     "msr_gt": 0.9988907376594565,
+     "recall": {
+      "High": 0.9978142076502732,
+      "Medium": 1.0,
+      "Low": 1.0
+     },
+     "precision": {
+      "High": 1.0,
+      "Medium": 0.9946091644204852,
+      "Low": 1.0
+     },
+     "f1": {
+      "High": 0.9989059080962801,
+      "Medium": 0.9972972972972972,
+      "Low": 1.0
+     },
+     "macro_recall": 0.999271402550091,
+     "macro_f1": 0.9987344017978591,
+     "fpr_binary": 0.0,
+     "fnr_binary": 0.0,
+     "balanced_acc_binary": 1.0,
+     "legacy_fpr": 0.0,
+     "legacy_fnr": 0.0
+    },
+    "agreement_with_mamba": 0.9983361064891847
+   },
+   {
+    "link_name": "Link_3_Aggregation_R",
+    "dqn": {
+     "n": 1727,
+     "class_counts": {
+      "High": 229,
+      "Medium": 1107,
+      "Low": 391
+     },
+     "confusion_true_x_action": [
+      [
+       0,
+       0,
+       229
+      ],
+      [
+       11,
+       1096,
+       0
+      ],
+      [
+       391,
+       0,
+       0
+      ]
+     ],
+     "msr_gt": 0.9936305732484076,
+     "recall": {
+      "High": 1.0,
+      "Medium": 0.990063233965673,
+      "Low": 1.0
+     },
+     "precision": {
+      "High": 1.0,
+      "Medium": 1.0,
+      "Low": 0.972636815920398
+     },
+     "f1": {
+      "High": 1.0,
+      "Medium": 0.9950068088969587,
+      "Low": 0.9861286254728877
+     },
+     "macro_recall": 0.9966877446552243,
+     "macro_f1": 0.9937118114566155,
+     "fpr_binary": 0.0,
+     "fnr_binary": 0.008233532934131737,
+     "balanced_acc_binary": 0.9958832335329342,
+     "legacy_fpr": 0.0,
+     "legacy_fnr": 0.0
+    },
+    "mamba_baseline": {
+     "n": 1727,
+     "class_counts": {
+      "High": 229,
+      "Medium": 1107,
+      "Low": 391
+     },
+     "confusion_true_x_action": [
+      [
+       0,
+       0,
+       229
+      ],
+      [
+       0,
+       1107,
+       0
+      ],
+      [
+       391,
+       0,
+       0
+      ]
+     ],
+     "msr_gt": 1.0,
+     "recall": {
+      "High": 1.0,
+      "Medium": 1.0,
+      "Low": 1.0
+     },
+     "precision": {
+      "High": 1.0,
+      "Medium": 1.0,
+      "Low": 1.0
+     },
+     "f1": {
+      "High": 1.0,
+      "Medium": 1.0,
+      "Low": 1.0
+     },
+     "macro_recall": 1.0,
+     "macro_f1": 1.0,
+     "fpr_binary": 0.0,
+     "fnr_binary": 0.0,
+     "balanced_acc_binary": 1.0,
+     "legacy_fpr": 0.0,
+     "legacy_fnr": 0.0
+    },
+    "agreement_with_mamba": 0.9936305732484076
+   },
+   {
+    "link_name": "Link_4_Edge_L",
+    "dqn": {
+     "n": 1431,
+     "class_counts": {
+      "High": 114,
+      "Medium": 277,
+      "Low": 1040
+     },
+     "confusion_true_x_action": [
+      [
+       0,
+       3,
+       111
+      ],
+      [
+       0,
+       276,
+       1
+      ],
+      [
+       975,
+       60,
+       5
+      ]
+     ],
+     "msr_gt": 0.9517819706498952,
+     "recall": {
+      "High": 0.9736842105263158,
+      "Medium": 0.9963898916967509,
+      "Low": 0.9375
+     },
+     "precision": {
+      "High": 0.9487179487179487,
+      "Medium": 0.8141592920353983,
+      "Low": 1.0
+     },
+     "f1": {
+      "High": 0.9610389610389611,
+      "Medium": 0.8961038961038962,
+      "Low": 0.967741935483871
+     },
+     "macro_recall": 0.969191367407689,
+     "macro_f1": 0.9416282642089094,
+     "fpr_binary": 0.0625,
+     "fnr_binary": 0.0,
+     "balanced_acc_binary": 0.96875,
+     "legacy_fpr": 0.004807692307692308,
+     "legacy_fnr": 0.0
+    },
+    "mamba_baseline": {
+     "n": 1431,
+     "class_counts": {
+      "High": 114,
+      "Medium": 277,
+      "Low": 1040
+     },
+     "confusion_true_x_action": [
+      [
+       0,
+       0,
+       114
+      ],
+      [
+       0,
+       275,
+       2
+      ],
+      [
+       1037,
+       0,
+       3
+      ]
+     ],
+     "msr_gt": 0.9965059399021663,
+     "recall": {
+      "High": 1.0,
+      "Medium": 0.9927797833935018,
+      "Low": 0.9971153846153846
+     },
+     "precision": {
+      "High": 0.957983193277311,
+      "Medium": 1.0,
+      "Low": 1.0
+     },
+     "f1": {
+      "High": 0.9785407725321889,
+      "Medium": 0.996376811594203,
+      "Low": 0.9985556090515166
+     },
+     "macro_recall": 0.9966317226696289,
+     "macro_f1": 0.9911577310593028,
+     "fpr_binary": 0.0028846153846153848,
+     "fnr_binary": 0.0,
+     "balanced_acc_binary": 0.9985576923076923,
+     "legacy_fpr": 0.0028846153846153848,
+     "legacy_fnr": 0.0
+    },
+    "agreement_with_mamba": 0.9524807826694619
+   },
+   {
+    "link_name": "Link_5_Edge_R",
+    "dqn": {
+     "n": 1662,
+     "class_counts": {
+      "High": 458,
+      "Medium": 554,
+      "Low": 650
+     },
+     "confusion_true_x_action": [
+      [
+       0,
+       0,
+       458
+      ],
+      [
+       3,
+       551,
+       0
+      ],
+      [
+       650,
+       0,
+       0
+      ]
+     ],
+     "msr_gt": 0.9981949458483754,
+     "recall": {
+      "High": 1.0,
+      "Medium": 0.9945848375451264,
+      "Low": 1.0
+     },
+     "precision": {
+      "High": 1.0,
+      "Medium": 1.0,
+      "Low": 0.9954058192955589
+     },
+     "f1": {
+      "High": 1.0,
+      "Medium": 0.9972850678733033,
+      "Low": 0.9976976208749041
+     },
+     "macro_recall": 0.9981949458483754,
+     "macro_f1": 0.9983275629160691,
+     "fpr_binary": 0.0,
+     "fnr_binary": 0.0029644268774703555,
+     "balanced_acc_binary": 0.9985177865612648,
+     "legacy_fpr": 0.0,
+     "legacy_fnr": 0.0
+    },
+    "mamba_baseline": {
+     "n": 1662,
+     "class_counts": {
+      "High": 458,
+      "Medium": 554,
+      "Low": 650
+     },
+     "confusion_true_x_action": [
+      [
+       0,
+       0,
+       458
+      ],
+      [
+       0,
+       554,
+       0
+      ],
+      [
+       650,
+       0,
+       0
+      ]
+     ],
+     "msr_gt": 1.0,
+     "recall": {
+      "High": 1.0,
+      "Medium": 1.0,
+      "Low": 1.0
+     },
+     "precision": {
+      "High": 1.0,
+      "Medium": 1.0,
+      "Low": 1.0
+     },
+     "f1": {
+      "High": 1.0,
+      "Medium": 1.0,
+      "Low": 1.0
+     },
+     "macro_recall": 1.0,
+     "macro_f1": 1.0,
+     "fpr_binary": 0.0,
+     "fnr_binary": 0.0,
+     "balanced_acc_binary": 1.0,
+     "legacy_fpr": 0.0,
+     "legacy_fnr": 0.0
+    },
+    "agreement_with_mamba": 0.9981949458483754
+   }
+  ],
+  "pooled": {
+   "dqn": {
+    "n": 8580,
+    "class_counts": {
+     "High": 2860,
+     "Medium": 2860,
+     "Low": 2860
+    },
+    "confusion_true_x_action": [
+     [
+      1,
+      5,
+      2854
+     ],
+     [
+      516,
+      2343,
+      1
+     ],
+     [
+      2794,
+      61,
+      5
+     ]
+    ],
+    "msr_gt": 0.9313519813519814,
+    "recall": {
+     "High": 0.9979020979020979,
+     "Medium": 0.8192307692307692,
+     "Low": 0.9769230769230769
+    },
+    "precision": {
+     "High": 0.9979020979020979,
+     "Medium": 0.9726027397260274,
+     "Low": 0.8438538205980066
+    },
+    "f1": {
+     "High": 0.9979020979020979,
+     "Medium": 0.8893528183716074,
+     "Low": 0.9055258467023173
+    },
+    "macro_recall": 0.9313519813519814,
+    "macro_f1": 0.9309269209920075,
+    "fpr_binary": 0.023076923076923078,
+    "fnr_binary": 0.09038461538461538,
+    "balanced_acc_binary": 0.9432692307692307,
+    "legacy_fpr": 0.0017482517482517483,
+    "legacy_fnr": 0.00034965034965034965
+   },
+   "dqn_ci95": {
+    "msr_gt": [
+     0.9260460372960373,
+     0.9370629370629371
+    ],
+    "macro_recall": [
+     0.9266051982331525,
+     0.9366148173598413
+    ],
+    "macro_f1": [
+     0.9259063250368932,
+     0.9364851049901397
+    ],
+    "fpr_binary": [
+     0.01771065182829889,
+     0.028817086527929896
+    ],
+    "fnr_binary": [
+     0.0830851094105162,
+     0.09726844574721613
+    ],
+    "balanced_acc_binary": [
+     0.9387262539306523,
+     0.9481143300346165
+    ]
+   },
+   "mamba_baseline": {
+    "n": 8580,
+    "class_counts": {
+     "High": 2860,
+     "Medium": 2860,
+     "Low": 2860
+    },
+    "confusion_true_x_action": [
+     [
+      0,
+      3,
+      2857
+     ],
+     [
+      0,
+      2858,
+      2
+     ],
+     [
+      2857,
+      0,
+      3
+     ]
+    ],
+    "msr_gt": 0.9990675990675991,
+    "recall": {
+     "High": 0.9989510489510489,
+     "Medium": 0.9993006993006993,
+     "Low": 0.9989510489510489
+    },
+    "precision": {
+     "High": 0.9982529699510831,
+     "Medium": 0.998951415588955,
+     "Low": 1.0
+    },
+    "f1": {
+     "High": 0.9986018874519398,
+     "Medium": 0.999126026918371,
+     "Low": 0.9994752492566031
+    },
+    "macro_recall": 0.9990675990675991,
+    "macro_f1": 0.9990677212089714,
+    "fpr_binary": 0.001048951048951049,
+    "fnr_binary": 0.0,
+    "balanced_acc_binary": 0.9994755244755245,
+    "legacy_fpr": 0.001048951048951049,
+    "legacy_fnr": 0.0
+   },
+   "mamba_baseline_ci95": {
+    "msr_gt": [
+     0.9982517482517482,
+     0.9996503496503496
+    ],
+    "macro_recall": [
+     0.9982525619423936,
+     0.9996473240401567
+    ],
+    "macro_f1": [
+     0.9982529690451409,
+     0.9996488001479416
+    ],
+    "fpr_binary": [
+     0.0,
+     0.0024528746639166142
+    ],
+    "fnr_binary": [
+     0.0,
+     0.0
+    ],
+    "balanced_acc_binary": [
+     0.9987735626680417,
+     1.0
+    ]
+   },
+   "agreement_with_mamba": 0.9317016317016317
+  },
+  "jfi_over_link_macro_recall": 0.9844104220694092
+ },
+ "config": {
+  "lambda": 0.25,
+  "mu": 0.1,
+  "neighbour": false,
+  "pbrs": false,
+  "scalar": false,
+  "l9": true
+ }
+}

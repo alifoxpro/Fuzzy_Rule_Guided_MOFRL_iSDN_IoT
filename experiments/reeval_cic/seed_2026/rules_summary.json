@@ -1,0 +1,16 @@
+{
+ "rule_firing_rate": {
+  "Link_1_Core": 1.0,
+  "Link_2_Aggregation_L": 1.0,
+  "Link_3_Aggregation_R": 1.0,
+  "Link_4_Edge_L": 1.0,
+  "Link_5_Edge_R": 1.0
+ },
+ "n_rules": {
+  "Link_1_Core": 3,
+  "Link_2_Aggregation_L": 3,
+  "Link_3_Aggregation_R": 3,
+  "Link_4_Edge_L": 3,
+  "Link_5_Edge_R": 3
+ }
+}

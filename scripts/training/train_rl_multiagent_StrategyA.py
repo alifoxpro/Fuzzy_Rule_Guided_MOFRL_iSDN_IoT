@@ -250,7 +250,10 @@ def load_link_csv(csv_path, feature_order, dataset_key=None, link_name=None):
     X = df[available].values.astype(np.float32)
     X = np.nan_to_num(X, nan=0.0, posinf=0.0, neginf=0.0)
     y_str = df['severity'].values
-    y = np.array([SEV_MAP.get(s, 2) for s in y_str], dtype=np.int64)
+    unknown = sorted(set(y_str) - set(SEV_MAP))
+    if unknown:  # never default an unknown label to Low (assessment C01)
+        raise ValueError(f'unknown severity labels: {unknown}')
+    y = np.array([SEV_MAP[s] for s in y_str], dtype=np.int64)
     del df
     gc.collect()
     log(f'      Class dist: H={np.sum(y==0):,} M={np.sum(y==1):,} L={np.sum(y==2):,}')
@@ -443,6 +446,7 @@ class SDNEnvironment:
         return flags
 
     def _get_neighbor_actions(self):
+        # NOTE: neighbour coordination is NOT implemented; R_neighbor = 0 in every run.
         return None
 
     @staticmethod

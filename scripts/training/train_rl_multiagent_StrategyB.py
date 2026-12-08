@@ -174,6 +174,9 @@ AFRAS_MIN_RULE_SUPPORT = 50
 # L9 mitigation (consequent-class diversity). Set AFRAS_L9_DIVERSITY=0 to mine
 # the rule base without it, as in the original record-level CICIoT2023 B4 run.
 AFRAS_L9_DIVERSITY = int(os.environ.get('AFRAS_L9_DIVERSITY', 1)) == 1
+# Neighbour term R_link: OFF unless a B4-variant control switches it on.
+ACTIVE_NEIGHBOR = False
+NEIGHBORS = {0: (1, 2), 1: (0, 3), 2: (0, 4), 3: (1,), 4: (2,)}   # Core-AggrL/R-EdgeL/R links
 AFRAS_GRID_COARSE = 5           # Coarse grid divisions
 AFRAS_GRID_FINE = 10            # Fine grid divisions
 AFRAS_DENSITY_THRESHOLD = 0.3   # Below = sparse → coarse grid
@@ -328,7 +331,10 @@ def load_link_csv(csv_path, feature_order, dataset_key=None, link_name=None):
     X = df[available].values.astype(np.float32)
     X = np.nan_to_num(X, nan=0.0, posinf=0.0, neginf=0.0)
     y_str = df['severity'].values
-    y = np.array([SEV_MAP.get(s, 2) for s in y_str], dtype=np.int64)
+    unknown = sorted(set(y_str) - set(SEV_MAP))
+    if unknown:  # never default an unknown label to Low (assessment C01)
+        raise ValueError(f'unknown severity labels: {unknown}')
+    y = np.array([SEV_MAP[s] for s in y_str], dtype=np.int64)
     del df; gc.collect()
     log(f'      Class dist: H={np.sum(y==0):,} M={np.sum(y==1):,} L={np.sum(y==2):,}')
     return X, y
@@ -1326,6 +1332,7 @@ class SDNEnvironmentB(object):
             reward = 0.4 * R_correct + 0.3 * R_security + 0.2 * R_service
             components = {'R_total': reward}
 
+        self.last_action = int(action)
         self.step_idx += 1
         done = self.step_idx >= len(self.episode_indices)
         info = {
@@ -1402,7 +1409,17 @@ class SDNEnvironmentB(object):
         return flags
 
     def _get_neighbor_actions(self):
-        return None
+        # By default neighbour coordination is OFF: returning None makes R_link = 0,
+        # so MU_LINK has no effect (true for every run reported before 2026-11-22).
+        # With ACTIVE_NEIGHBOR = True (B4-variant controls only) the term uses the
+        # most recent action of each adjacent link in the Core-Aggregation-Edge
+        # topology (NEIGHBORS); links train one after another inside a round, so
+        # this is the neighbour's latest local action, not a simultaneous one.
+        if not ACTIVE_NEIGHBOR or not getattr(self, 'neighbor_envs', None):
+            return None
+        acts = [self.neighbor_envs[j].last_action for j in NEIGHBORS.get(self.link_idx, ())
+                if j < len(self.neighbor_envs) and getattr(self.neighbor_envs[j], 'last_action', None) is not None]
+        return acts or None
 
 
 # ============================================================================
@@ -1583,6 +1600,9 @@ def evaluate_agent(agent, env, n_episodes=5):
         'fpr': float(fpr),
         'fnr': float(fnr),
         'avg_reward': float(total_reward / max(total_steps, 1)),
+        # 1 - FPR (specificity). It is NOT a measured service availability; the old
+        # key is kept only so that existing result files stay comparable.
+        'specificity': float(1.0 - fpr),
         'service_availability': float(1.0 - fpr),
         'total_steps': int(total_steps),
         'action_distribution': {ACTION_NAMES[k]: int(v) for k, v in action_counts.items()},

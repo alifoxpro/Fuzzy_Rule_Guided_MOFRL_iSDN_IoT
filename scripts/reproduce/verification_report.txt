@@ -430,26 +430,38 @@
   ok  CICIoT2023 B2 std                                    computed 0.0477   paper 0.0477
   ok  CICIoT2023 B2 CI low                                 computed 0.8798   paper 0.8798
   ok  CICIoT2023 B2 CI high                                computed 0.9981   paper 0.9981
+  ok  CICIoT2023 B2 bootstrap low                          computed 0.9029   paper 0.9029
+  ok  CICIoT2023 B2 bootstrap high                         computed 0.9748   paper 0.9748
   ok  CICIoT2023 B3 mean                                   computed 0.9835   paper 0.9835
   ok  CICIoT2023 B3 std                                    computed 0.0206   paper 0.0206
   ok  CICIoT2023 B3 CI low                                 computed 0.9579   paper 0.9579
   ok  CICIoT2023 B3 CI high                                computed 1.0090   paper 1.0090
+  ok  CICIoT2023 B3 bootstrap low                          computed 0.9650   paper 0.9650
+  ok  CICIoT2023 B3 bootstrap high                         computed 0.9971   paper 0.9971
   ok  CICIoT2023 B4 mean                                   computed 0.9847   paper 0.9847
   ok  CICIoT2023 B4 std                                    computed 0.0234   paper 0.0234
   ok  CICIoT2023 B4 CI low                                 computed 0.9557   paper 0.9557
   ok  CICIoT2023 B4 CI high                                computed 1.0138   paper 1.0138
+  ok  CICIoT2023 B4 bootstrap low                          computed 0.9637   paper 0.9637
+  ok  CICIoT2023 B4 bootstrap high                         computed 0.9968   paper 0.9968
   ok  DIAD2024 B2 mean                                     computed 0.8904   paper 0.8904
   ok  DIAD2024 B2 std                                      computed 0.1216   paper 0.1216
   ok  DIAD2024 B2 CI low                                   computed 0.7395   paper 0.7395
   ok  DIAD2024 B2 CI high                                  computed 1.0414   paper 1.0414
+  ok  DIAD2024 B2 bootstrap low                            computed 0.7787   paper 0.7787
+  ok  DIAD2024 B2 bootstrap high                           computed 0.9618   paper 0.9618
   ok  DIAD2024 B3 mean                                     computed 0.9591   paper 0.9591
   ok  DIAD2024 B3 std                                      computed 0.0408   paper 0.0408
   ok  DIAD2024 B3 CI low                                   computed 0.9085   paper 0.9085
   ok  DIAD2024 B3 CI high                                  computed 1.0098   paper 1.0098
+  ok  DIAD2024 B3 bootstrap low                            computed 0.9249   paper 0.9249
+  ok  DIAD2024 B3 bootstrap high                           computed 0.9892   paper 0.9892
   ok  DIAD2024 B4 mean                                     computed 0.9604   paper 0.9604
   ok  DIAD2024 B4 std                                      computed 0.0645   paper 0.0645
   ok  DIAD2024 B4 CI low                                   computed 0.8803   paper 0.8803
   ok  DIAD2024 B4 CI high                                  computed 1.0404   paper 1.0404
+  ok  DIAD2024 B4 bootstrap low                            computed 0.9011   paper 0.9011
+  ok  DIAD2024 B4 bootstrap high                           computed 0.9963   paper 0.9963
 
 == ablation_6cell: Per-component ablation cells -- PASS
   ok  (a) scalar reward CICIoT2023 B3 MSR                  computed 0.9982   paper 0.9982
@@ -484,8 +496,6 @@
   ok  (f) MOSAR + PBRS DIAD2024 B4 FPR                     computed 0.0000   paper 0.0000
 
 == text: Derived numbers quoted in the running text -- PASS
-  ok  CIC B3->B4 MSR gain (pp)                             computed 0.13   paper 0.13
-  ok  DIAD B3->B4 MSR drop (pp)                            computed 5.5   paper 5.5
   ok  DIAD PBRS minus canonical B4 MSR (pp)                computed 14.8   paper 14.8
   ok  CIC B1 FPR (x1e-4)                                   computed 4.5   paper 4.5
   ok  CIC B4 FPR (x1e-3)                                   computed 2.6   paper 2.6
@@ -494,10 +504,6 @@
   ok  CIC FedProx FPR ratio A/B                            computed 20.6   paper 20.6
   ok  DIAD FedProx FPR ratio A/B                           computed 150.2   paper 150.2
   ok  DIAD Strategy A FedAvg FPR                           computed 0.1175   paper 0.1175
-  ok  CIC->DIAD B2 MSR drop (pp)                           computed 5.0   paper 5.0
-  ok  CIC->DIAD B3 MSR drop (pp)                           computed 9.5   paper 9.5
-  ok  CIC->DIAD B4 MSR drop (pp)                           computed 15.2   paper 15.2
-  ok  DIAD JFI B2-B4 (pp)                                  computed 2.7   paper 2.7
   ok  Strategy B wins over A (of 24)                       computed 21   paper 21
   ok  CICIoT2023 run-level Welch t B4 vs B3                computed 0.093   paper 0.093
   ok  CICIoT2023 run-level Welch p B4 vs B3                computed 0.928   paper 0.928
@@ -518,5 +524,580 @@
   ok  DIAD record-level BA max                             computed 0.977   paper 0.977
   ok  min record-level MSR, federated phases               computed 0.57   paper 0.57
   ok  DIAD B3 test-over-train MSR gap (pp)                 computed 0.75   paper 0.75
+  ok  CICIoT2023 B4 MSR cell (b) - cell (d) (pp)           computed 6.0   paper 6.0
+  ok  DIAD2024 B4 MSR cell (b) - cell (d) (pp)             computed 0.2   paper 0.2
+  ok  CIC canonical B4 minus PBRS B4 MSR (pp)              computed 0.6   paper 0.6
 
-ALL TABLES MATCH (13 table group(s) checked)
+== fuzzy_activity: Rule bonus active / inactive per run (tab:fuzzy_activity) -- PASS
+  ok  results_StrategyB/ciciot2023 inactive (got inactive) computed 1   paper 1
+  ok  results_StrategyB/diad2024 inactive (got inactive)   computed 1   paper 1
+  ok  results_StrategyB_s123/ciciot2023 inactive (got inactive) computed 1   paper 1
+  ok  results_StrategyB_s123/diad2024 inactive (got inactive) computed 1   paper 1
+  ok  results_StrategyB_s2026/ciciot2023 inactive (got inactive) computed 1   paper 1
+  ok  results_StrategyB_seed_2026/diad2024 active (got active) computed 1   paper 1
+  ok  results_StrategyB_seed_7/ciciot2023 active (got active) computed 1   paper 1
+  ok  results_StrategyB_seed_7/diad2024 active (got active) computed 1   paper 1
+  ok  results_StrategyB_seed_314/ciciot2023 active (got active) computed 1   paper 1
+  ok  results_StrategyB_seed_314/diad2024 active (got active) computed 1   paper 1
+  ok  results_StrategyB_lam0.00/ciciot2023 inactive (got inactive) computed 1   paper 1
+  ok  results_StrategyB_lam0.10/ciciot2023 inactive (got inactive) computed 1   paper 1
+  ok  results_StrategyB_lam0.50/ciciot2023 inactive (got inactive) computed 1   paper 1
+  ok  results_StrategyB_lam0.10_mu0.10_diad/diad2024 active (got active) computed 1   paper 1
+  ok  results_StrategyB_lam0.50_mu0.10_diad/diad2024 active (got active) computed 1   paper 1
+  ok  results_StrategyB_lam0.25_mu0.05/ciciot2023 active (got active) computed 1   paper 1
+  ok  results_StrategyB_lam0.25_mu0.20/ciciot2023 active (got active) computed 1   paper 1
+  ok  results_StrategyB_lam0.10_mu0.20/ciciot2023 active (got active) computed 1   paper 1
+  ok  results_StrategyB_lam0.25_mu0.05_diad/diad2024 active (got active) computed 1   paper 1
+  ok  results_StrategyB_lam0.25_mu0.20_diad/diad2024 active (got active) computed 1   paper 1
+  ok  results_StrategyB_lam0.10_mu0.20_diad/diad2024 active (got active) computed 1   paper 1
+  ok  results_StrategyB_cell_d_mosar_afras/ciciot2023 active (got active) computed 1   paper 1
+  ok  results_StrategyB_cell_d_mosar_afras/diad2024 active (got active) computed 1   paper 1
+  ok  results_StrategyB_pbrs/ciciot2023 active (got active) computed 1   paper 1
+  ok  results_StrategyB_pbrs/diad2024 active (got active)  computed 1   paper 1
+  ok  results_StrategyB_rls/ciciot2023 active (got active) computed 1   paper 1
+  ok  results_StrategyB_rls/diad2024 active (got active)   computed 1   paper 1
+  ok  results_StrategyB_rls_noL9_eps/ciciot2023 active (got active) computed 1   paper 1
+
+== role_partition: Realised five-link partition (tab:role_partition) -- PASS
+  ok  CICIoT2023 L1-Core records                           computed 6314492   paper 6314492
+  ok  CICIoT2023 L1-Core High %                            computed 73.1   paper 73.1
+  ok  CICIoT2023 L1-Core Medium %                          computed 24.8   paper 24.8
+  ok  CICIoT2023 L1-Core Low %                             computed 2.1   paper 2.1
+  ok  CICIoT2023 L2-AggrL records                          computed 5001761   paper 5001761
+  ok  CICIoT2023 L2-AggrL High %                           computed 73.8   paper 73.8
+  ok  CICIoT2023 L2-AggrL Medium %                         computed 20.9   paper 20.9
+  ok  CICIoT2023 L2-AggrL Low %                            computed 5.3   paper 5.3
+  ok  CICIoT2023 L3-AggrR records                          computed 4252343   paper 4252343
+  ok  CICIoT2023 L3-AggrR High %                           computed 21.7   paper 21.7
+  ok  CICIoT2023 L3-AggrR Medium %                         computed 73.6   paper 73.6
+  ok  CICIoT2023 L3-AggrR Low %                            computed 4.7   paper 4.7
+  ok  CICIoT2023 L4-EdgeL records                          computed 1773077   paper 1773077
+  ok  CICIoT2023 L4-EdgeL High %                           computed 26.0   paper 26.0
+  ok  CICIoT2023 L4-EdgeL Medium %                         computed 44.2   paper 44.2
+  ok  CICIoT2023 L4-EdgeL Low %                            computed 29.8   paper 29.8
+  ok  CICIoT2023 L5-EdgeR records                          computed 3742368   paper 3742368
+  ok  CICIoT2023 L5-EdgeR High %                           computed 49.3   paper 49.3
+  ok  CICIoT2023 L5-EdgeR Medium %                         computed 41.8   paper 41.8
+  ok  CICIoT2023 L5-EdgeR Low %                            computed 8.8   paper 8.8
+  ok  CICIoT2023 total records                             computed 21084041   paper 21084041
+  ok  DIAD2024 L1-Core records                             computed 2699192   paper 2699192
+  ok  DIAD2024 L1-Core High %                              computed 54.2   paper 54.2
+  ok  DIAD2024 L1-Core Medium %                            computed 43.0   paper 43.0
+  ok  DIAD2024 L1-Core Low %                               computed 2.8   paper 2.8
+  ok  DIAD2024 L2-AggrL records                            computed 2096114   paper 2096114
+  ok  DIAD2024 L2-AggrL High %                             computed 55.8   paper 55.8
+  ok  DIAD2024 L2-AggrL Medium %                           computed 36.9   paper 36.9
+  ok  DIAD2024 L2-AggrL Low %                              computed 7.3   paper 7.3
+  ok  DIAD2024 L3-AggrR records                            computed 2728855   paper 2728855
+  ok  DIAD2024 L3-AggrR High %                             computed 10.7   paper 10.7
+  ok  DIAD2024 L3-AggrR Medium %                           computed 85.1   paper 85.1
+  ok  DIAD2024 L3-AggrR Low %                              computed 4.2   paper 4.2
+  ok  DIAD2024 L4-EdgeL records                            computed 1032464   paper 1032464
+  ok  DIAD2024 L4-EdgeL High %                             computed 14.2   paper 14.2
+  ok  DIAD2024 L4-EdgeL Medium %                           computed 56.2   paper 56.2
+  ok  DIAD2024 L4-EdgeL Low %                              computed 29.6   paper 29.6
+  ok  DIAD2024 L5-EdgeR records                            computed 1934826   paper 1934826
+  ok  DIAD2024 L5-EdgeR High %                             computed 30.2   paper 30.2
+  ok  DIAD2024 L5-EdgeR Medium %                           computed 60.0   paper 60.0
+  ok  DIAD2024 L5-EdgeR Low %                              computed 9.8   paper 9.8
+  ok  DIAD2024 total records                               computed 10491451   paper 10491451
+
+== gt_diad: Ground-truth capture-disjoint DIAD2024 re-evaluation (tab:gt_diad, tab:gt_diad_links, text) -- PASS
+  ok  B1_Independent msr_gt mean                           computed 0.677   paper 0.677
+  ok  B1_Independent msr_gt sd                             computed 0.031   paper 0.031
+  ok  B1_Independent macro_recall mean                     computed 0.696   paper 0.696
+  ok  B1_Independent macro_recall sd                       computed 0.037   paper 0.037
+  ok  B1_Independent macro_f1 mean                         computed 0.670   paper 0.670
+  ok  B1_Independent macro_f1 sd                           computed 0.037   paper 0.037
+  ok  B1_Independent balanced_acc_binary mean              computed 0.800   paper 0.800
+  ok  B1_Independent balanced_acc_binary sd                computed 0.006   paper 0.006
+  ok  B1_Independent fpr_binary mean                       computed 0.362   paper 0.362
+  ok  B1_Independent fpr_binary sd                         computed 0.006   paper 0.006
+  ok  B1_Independent fnr_binary mean                       computed 0.039   paper 0.039
+  ok  B1_Independent fnr_binary sd                         computed 0.007   paper 0.007
+  ok  B1_Independent agreement_with_detector mean          computed 0.886   paper 0.886
+  ok  B1_Independent agreement_with_detector sd            computed 0.034   paper 0.034
+  ok  B2_FedAvg msr_gt mean                                computed 0.573   paper 0.573
+  ok  B2_FedAvg msr_gt sd                                  computed 0.043   paper 0.043
+  ok  B2_FedAvg macro_recall mean                          computed 0.607   paper 0.607
+  ok  B2_FedAvg macro_recall sd                            computed 0.036   paper 0.036
+  ok  B2_FedAvg macro_f1 mean                              computed 0.571   paper 0.571
+  ok  B2_FedAvg macro_f1 sd                                computed 0.042   paper 0.042
+  ok  B2_FedAvg balanced_acc_binary mean                   computed 0.713   paper 0.713
+  ok  B2_FedAvg balanced_acc_binary sd                     computed 0.059   paper 0.059
+  ok  B2_FedAvg fpr_binary mean                            computed 0.549   paper 0.549
+  ok  B2_FedAvg fpr_binary sd                              computed 0.116   paper 0.116
+  ok  B2_FedAvg fnr_binary mean                            computed 0.024   paper 0.024
+  ok  B2_FedAvg fnr_binary sd                              computed 0.005   paper 0.005
+  ok  B2_FedAvg agreement_with_detector mean               computed 0.744   paper 0.744
+  ok  B2_FedAvg agreement_with_detector sd                 computed 0.070   paper 0.070
+  ok  B3_FedProx msr_gt mean                               computed 0.646   paper 0.646
+  ok  B3_FedProx msr_gt sd                                 computed 0.029   paper 0.029
+  ok  B3_FedProx macro_recall mean                         computed 0.670   paper 0.670
+  ok  B3_FedProx macro_recall sd                           computed 0.032   paper 0.032
+  ok  B3_FedProx macro_f1 mean                             computed 0.641   paper 0.641
+  ok  B3_FedProx macro_f1 sd                               computed 0.032   paper 0.032
+  ok  B3_FedProx balanced_acc_binary mean                  computed 0.778   paper 0.778
+  ok  B3_FedProx balanced_acc_binary sd                    computed 0.003   paper 0.003
+  ok  B3_FedProx fpr_binary mean                           computed 0.412   paper 0.412
+  ok  B3_FedProx fpr_binary sd                             computed 0.008   paper 0.008
+  ok  B3_FedProx fnr_binary mean                           computed 0.031   paper 0.031
+  ok  B3_FedProx fnr_binary sd                             computed 0.005   paper 0.005
+  ok  B3_FedProx agreement_with_detector mean              computed 0.857   paper 0.857
+  ok  B3_FedProx agreement_with_detector sd                computed 0.024   paper 0.024
+  ok  B4_Fuzzy msr_gt mean                                 computed 0.690   paper 0.690
+  ok  B4_Fuzzy msr_gt sd                                   computed 0.020   paper 0.020
+  ok  B4_Fuzzy macro_recall mean                           computed 0.712   paper 0.712
+  ok  B4_Fuzzy macro_recall sd                             computed 0.022   paper 0.022
+  ok  B4_Fuzzy macro_f1 mean                               computed 0.688   paper 0.688
+  ok  B4_Fuzzy macro_f1 sd                                 computed 0.024   paper 0.024
+  ok  B4_Fuzzy balanced_acc_binary mean                    computed 0.795   paper 0.795
+  ok  B4_Fuzzy balanced_acc_binary sd                      computed 0.004   paper 0.004
+  ok  B4_Fuzzy fpr_binary mean                             computed 0.368   paper 0.368
+  ok  B4_Fuzzy fpr_binary sd                               computed 0.018   paper 0.018
+  ok  B4_Fuzzy fnr_binary mean                             computed 0.042   paper 0.042
+  ok  B4_Fuzzy fnr_binary sd                               computed 0.009   paper 0.009
+  ok  B4_Fuzzy agreement_with_detector mean                computed 0.904   paper 0.904
+  ok  B4_Fuzzy agreement_with_detector sd                  computed 0.019   paper 0.019
+  ok  Detector_only msr_gt                                 computed 0.701   paper 0.701
+  ok  Detector_only macro_recall                           computed 0.729   paper 0.729
+  ok  Detector_only macro_f1                               computed 0.708   paper 0.708
+  ok  Detector_only balanced_acc_binary                    computed 0.780   paper 0.780
+  ok  Detector_only fpr_binary                             computed 0.388   paper 0.388
+  ok  Detector_only fnr_binary                             computed 0.053   paper 0.053
+  ok  L1 TEST windows High                                 computed 957   paper 957
+  ok  L1 TEST windows Medium                               computed 541   paper 541
+  ok  L1 TEST windows Low                                  computed 409   paper 409
+  ok  L1 B4 recall_High                                    computed 0.973   paper 0.973
+  ok  L1 B4 recall_Medium                                  computed 0.036   paper 0.036
+  ok  L1 B4 recall_Low                                     computed 0.074   paper 0.074
+  ok  L1 B4 fpr_binary                                     computed 0.926   paper 0.926
+  ok  L1 B4 fnr_binary                                     computed 0.035   paper 0.035
+  ok  L1 detector fpr                                      computed 0.861   paper 0.861
+  ok  L1 detector fnr                                      computed 0.087   paper 0.087
+  ok  L2 TEST windows High                                 computed 765   paper 765
+  ok  L2 TEST windows Medium                               computed 362   paper 362
+  ok  L2 TEST windows Low                                  computed 818   paper 818
+  ok  L2 B4 recall_High                                    computed 0.994   paper 0.994
+  ok  L2 B4 recall_Medium                                  computed 0.557   paper 0.557
+  ok  L2 B4 recall_Low                                     computed 0.041   paper 0.041
+  ok  L2 B4 fpr_binary                                     computed 0.959   paper 0.959
+  ok  L2 B4 fnr_binary                                     computed 0.022   paper 0.022
+  ok  L2 detector fpr                                      computed 0.939   paper 0.939
+  ok  L2 detector fnr                                      computed 0.035   paper 0.035
+  ok  L3 TEST windows High                                 computed 192   paper 192
+  ok  L3 TEST windows Medium                               computed 1084   paper 1084
+  ok  L3 TEST windows Low                                  computed 613   paper 613
+  ok  L3 B4 recall_High                                    computed 0.622   paper 0.622
+  ok  L3 B4 recall_Medium                                  computed 0.959   paper 0.959
+  ok  L3 B4 recall_Low                                     computed 0.406   paper 0.406
+  ok  L3 B4 fpr_binary                                     computed 0.594   paper 0.594
+  ok  L3 B4 fnr_binary                                     computed 0.027   paper 0.027
+  ok  L3 detector fpr                                      computed 0.525   paper 0.525
+  ok  L3 detector fnr                                      computed 0.012   paper 0.012
+  ok  L4 TEST windows High                                 computed 96   paper 96
+  ok  L4 TEST windows Medium                               computed 271   paper 271
+  ok  L4 TEST windows Low                                  computed 1637   paper 1637
+  ok  L4 B4 recall_High                                    computed 0.729   paper 0.729
+  ok  L4 B4 recall_Medium                                  computed 0.018   paper 0.018
+  ok  L4 B4 recall_Low                                     computed 0.943   paper 0.943
+  ok  L4 B4 fpr_binary                                     computed 0.057   paper 0.057
+  ok  L4 B4 fnr_binary                                     computed 0.088   paper 0.088
+  ok  L4 detector fpr                                      computed 0.170   paper 0.170
+  ok  L4 detector fnr                                      computed 0.041   paper 0.041
+  ok  L5 TEST windows High                                 computed 383   paper 383
+  ok  L5 TEST windows Medium                               computed 542   paper 542
+  ok  L5 TEST windows Low                                  computed 1023   paper 1023
+  ok  L5 B4 recall_High                                    computed 0.786   paper 0.786
+  ok  L5 B4 recall_Medium                                  computed 0.731   paper 0.731
+  ok  L5 B4 recall_Low                                     computed 0.964   paper 0.964
+  ok  L5 B4 fpr_binary                                     computed 0.036   paper 0.036
+  ok  L5 B4 fnr_binary                                     computed 0.078   paper 0.078
+  ok  L5 detector fpr                                      computed 0.023   paper 0.023
+  ok  L5 detector fnr                                      computed 0.082   paper 0.082
+  ok  TEST windows total                                   computed 9693   paper 9693
+  ok  B4 JFI over link macro-recall                        computed 0.932   paper 0.932
+  ok  B4 worst-link macro-recall                           computed 0.361   paper 0.361
+  ok  Welch t B4 vs B3 BA                                  computed 5.66   paper 5.66
+  ok  Welch p B4_Fuzzy_vs_B3_FedProx_balanced_acc_binary   computed 0.009   paper 0.009
+  ok  Welch p B4_Fuzzy_vs_B3_FedProx_macro_f1              computed 0.117   paper 0.117
+  ok  Welch p B4_Fuzzy_vs_B3_FedProx_msr_gt                computed 0.110   paper 0.110
+  ok  Welch p B4_Fuzzy_vs_B1_Independent_balanced_acc_binary computed 0.370   paper 0.370
+  ok  detector ECE                                         computed 0.223   paper 0.223
+  ok  detector mean confidence                             computed 0.918   paper 0.918
+  ok  detector accuracy                                    computed 0.701   paper 0.701
+  ok  DIAD capture files                                   computed 122   paper 122
+
+== gt_cic: Ground-truth record-level CICIoT2023 re-evaluation by part file (tab:gt_cic, tab:gt_cic_links, text) -- PASS
+  ok  B1_Independent msr_gt mean                           computed 0.999   paper 0.999
+  ok  B1_Independent msr_gt sd                             computed 0.000   paper 0.000
+  ok  B1_Independent macro_recall mean                     computed 0.999   paper 0.999
+  ok  B1_Independent macro_recall sd                       computed 0.000   paper 0.000
+  ok  B1_Independent macro_f1 mean                         computed 0.999   paper 0.999
+  ok  B1_Independent macro_f1 sd                           computed 0.000   paper 0.000
+  ok  B1_Independent balanced_acc_binary mean              computed 0.999   paper 0.999
+  ok  B1_Independent balanced_acc_binary sd                computed 0.000   paper 0.000
+  ok  B1_Independent fpr_binary mean                       computed 0.001   paper 0.001
+  ok  B1_Independent fpr_binary sd                         computed 0.000   paper 0.000
+  ok  B1_Independent fnr_binary mean                       computed 0.000   paper 0.000
+  ok  B1_Independent fnr_binary sd                         computed 0.000   paper 0.000
+  ok  B1_Independent agreement_with_detector mean          computed 1.000   paper 1.000
+  ok  B1_Independent agreement_with_detector sd            computed 0.000   paper 0.000
+  ok  B2_FedAvg msr_gt mean                                computed 0.935   paper 0.935
+  ok  B2_FedAvg msr_gt sd                                  computed 0.063   paper 0.063
+  ok  B2_FedAvg macro_recall mean                          computed 0.935   paper 0.935
+  ok  B2_FedAvg macro_recall sd                            computed 0.063   paper 0.063
+  ok  B2_FedAvg macro_f1 mean                              computed 0.934   paper 0.934
+  ok  B2_FedAvg macro_f1 sd                                computed 0.064   paper 0.064
+  ok  B2_FedAvg balanced_acc_binary mean                   computed 0.931   paper 0.931
+  ok  B2_FedAvg balanced_acc_binary sd                     computed 0.058   paper 0.058
+  ok  B2_FedAvg fpr_binary mean                            computed 0.101   paper 0.101
+  ok  B2_FedAvg fpr_binary sd                              computed 0.089   paper 0.089
+  ok  B2_FedAvg fnr_binary mean                            computed 0.037   paper 0.037
+  ok  B2_FedAvg fnr_binary sd                              computed 0.063   paper 0.063
+  ok  B2_FedAvg agreement_with_detector mean               computed 0.935   paper 0.935
+  ok  B2_FedAvg agreement_with_detector sd                 computed 0.063   paper 0.063
+  ok  B3_FedProx msr_gt mean                               computed 0.978   paper 0.978
+  ok  B3_FedProx msr_gt sd                                 computed 0.016   paper 0.016
+  ok  B3_FedProx macro_recall mean                         computed 0.978   paper 0.978
+  ok  B3_FedProx macro_recall sd                           computed 0.016   paper 0.016
+  ok  B3_FedProx macro_f1 mean                             computed 0.978   paper 0.978
+  ok  B3_FedProx macro_f1 sd                               computed 0.016   paper 0.016
+  ok  B3_FedProx balanced_acc_binary mean                  computed 0.985   paper 0.985
+  ok  B3_FedProx balanced_acc_binary sd                    computed 0.013   paper 0.013
+  ok  B3_FedProx fpr_binary mean                           computed 0.005   paper 0.005
+  ok  B3_FedProx fpr_binary sd                             computed 0.002   paper 0.002
+  ok  B3_FedProx fnr_binary mean                           computed 0.024   paper 0.024
+  ok  B3_FedProx fnr_binary sd                             computed 0.025   paper 0.025
+  ok  B3_FedProx agreement_with_detector mean              computed 0.979   paper 0.979
+  ok  B3_FedProx agreement_with_detector sd                computed 0.016   paper 0.016
+  ok  B4_Fuzzy msr_gt mean                                 computed 0.984   paper 0.984
+  ok  B4_Fuzzy msr_gt sd                                   computed 0.013   paper 0.013
+  ok  B4_Fuzzy macro_recall mean                           computed 0.984   paper 0.984
+  ok  B4_Fuzzy macro_recall sd                             computed 0.013   paper 0.013
+  ok  B4_Fuzzy macro_f1 mean                               computed 0.984   paper 0.984
+  ok  B4_Fuzzy macro_f1 sd                                 computed 0.013   paper 0.013
+  ok  B4_Fuzzy balanced_acc_binary mean                    computed 0.989   paper 0.989
+  ok  B4_Fuzzy balanced_acc_binary sd                      computed 0.013   paper 0.013
+  ok  B4_Fuzzy fpr_binary mean                             computed 0.008   paper 0.008
+  ok  B4_Fuzzy fpr_binary sd                               computed 0.006   paper 0.006
+  ok  B4_Fuzzy fnr_binary mean                             computed 0.013   paper 0.013
+  ok  B4_Fuzzy fnr_binary sd                               computed 0.022   paper 0.022
+  ok  B4_Fuzzy agreement_with_detector mean                computed 0.985   paper 0.985
+  ok  B4_Fuzzy agreement_with_detector sd                  computed 0.013   paper 0.013
+  ok  Detector_only msr_gt                                 computed 0.999   paper 0.999
+  ok  Detector_only macro_recall                           computed 0.999   paper 0.999
+  ok  Detector_only macro_f1                               computed 0.999   paper 0.999
+  ok  Detector_only balanced_acc_binary                    computed 0.999   paper 0.999
+  ok  Detector_only fpr_binary                             computed 0.001   paper 0.001
+  ok  Detector_only fnr_binary                             computed 0.000   paper 0.000
+  ok  B1 agreement with detector (text, %)                 computed 99.96   paper 99.96
+  ok  TEST windows total                                   computed 8580   paper 8580
+  ok  B4 worst-link macro-recall (Edge-L)                  computed 0.951   paper 0.951
+  ok  L1 TEST windows High                                 computed 1144   paper 1144
+  ok  L1 TEST windows Medium                               computed 553   paper 553
+  ok  L1 TEST windows Low                                  computed 260   paper 260
+  ok  L1 B4 recall_High                                    computed 0.999   paper 0.999
+  ok  L1 B4 recall_Medium                                  computed 0.921   paper 0.921
+  ok  L1 B4 recall_Low                                     computed 1.000   paper 1.000
+  ok  L1 B4 fpr_binary                                     computed 0.000   paper 0.000
+  ok  L1 B4 fnr_binary                                     computed 0.026   paper 0.026
+  ok  L1 detector fpr                                      computed 0.000   paper 0.000
+  ok  L1 detector fnr                                      computed 0.000   paper 0.000
+  ok  L2 TEST windows High                                 computed 915   paper 915
+  ok  L2 TEST windows Medium                               computed 369   paper 369
+  ok  L2 TEST windows Low                                  computed 519   paper 519
+  ok  L2 B4 recall_High                                    computed 0.998   paper 0.998
+  ok  L2 B4 recall_Medium                                  computed 0.993   paper 0.993
+  ok  L2 B4 recall_Low                                     computed 1.000   paper 1.000
+  ok  L2 B4 fpr_binary                                     computed 0.000   paper 0.000
+  ok  L2 B4 fnr_binary                                     computed 0.002   paper 0.002
+  ok  L2 detector fpr                                      computed 0.000   paper 0.000
+  ok  L2 detector fnr                                      computed 0.000   paper 0.000
+  ok  L3 TEST windows High                                 computed 229   paper 229
+  ok  L3 TEST windows Medium                               computed 1107   paper 1107
+  ok  L3 TEST windows Low                                  computed 391   paper 391
+  ok  L3 B4 recall_High                                    computed 1.000   paper 1.000
+  ok  L3 B4 recall_Medium                                  computed 0.974   paper 0.974
+  ok  L3 B4 recall_Low                                     computed 0.997   paper 0.997
+  ok  L3 B4 fpr_binary                                     computed 0.003   paper 0.003
+  ok  L3 B4 fnr_binary                                     computed 0.021   paper 0.021
+  ok  L3 detector fpr                                      computed 0.000   paper 0.000
+  ok  L3 detector fnr                                      computed 0.000   paper 0.000
+  ok  L4 TEST windows High                                 computed 114   paper 114
+  ok  L4 TEST windows Medium                               computed 277   paper 277
+  ok  L4 TEST windows Low                                  computed 1040   paper 1040
+  ok  L4 B4 recall_High                                    computed 1.000   paper 1.000
+  ok  L4 B4 recall_Medium                                  computed 0.872   paper 0.872
+  ok  L4 B4 recall_Low                                     computed 0.980   paper 0.980
+  ok  L4 B4 fpr_binary                                     computed 0.020   paper 0.020
+  ok  L4 B4 fnr_binary                                     computed 0.000   paper 0.000
+  ok  L4 detector fpr                                      computed 0.003   paper 0.003
+  ok  L4 detector fnr                                      computed 0.000   paper 0.000
+  ok  L5 TEST windows High                                 computed 458   paper 458
+  ok  L5 TEST windows Medium                               computed 554   paper 554
+  ok  L5 TEST windows Low                                  computed 650   paper 650
+  ok  L5 B4 recall_High                                    computed 1.000   paper 1.000
+  ok  L5 B4 recall_Medium                                  computed 0.999   paper 0.999
+  ok  L5 B4 recall_Low                                     computed 0.996   paper 0.996
+  ok  L5 B4 fpr_binary                                     computed 0.004   paper 0.004
+  ok  L5 B4 fnr_binary                                     computed 0.000   paper 0.000
+  ok  L5 detector fpr                                      computed 0.000   paper 0.000
+  ok  L5 detector fnr                                      computed 0.000   paper 0.000
+  ok  B4 Edge-L Medium recall                              computed 0.872   paper 0.872
+  ok  Welch p B4_Fuzzy_vs_B3_FedProx_balanced_acc_binary   computed 0.736   paper 0.736
+  ok  Welch p B4_Fuzzy_vs_B3_FedProx_macro_f1              computed 0.673   paper 0.673
+  ok  Welch p B4_Fuzzy_vs_B1_Independent_balanced_acc_binary computed 0.297   paper 0.297
+  ok  Welch p B4_Fuzzy_vs_B1_Independent_macro_f1          computed 0.173   paper 0.173
+  ok  detector ECE                                         computed 0.0007   paper 0.0007
+  ok  detector mean confidence                             computed 0.999   paper 0.999
+  ok  detector accuracy                                    computed 0.999   paper 0.999
+  ok  CIC part files                                       computed 169   paper 169
+  ok  CIC part files train                                 computed 118   paper 118
+  ok  CIC part files val                                   computed 25   paper 25
+  ok  CIC part files test                                  computed 26   paper 26
+  ok  seed 42 evaluation_test_original B2_FedAvg macro-recall computed 0.906   paper 0.906
+  ok  seed 42 evaluation_test_original B3_FedProx macro-recall computed 0.931   paper 0.931
+  ok  seed 42 evaluation_test_original B4_Fuzzy macro-recall computed 0.940   paper 0.940
+  ok  seed 42 evaluation_test.json B2_FedAvg macro-recall  computed 0.997   paper 0.997
+  ok  seed 42 evaluation_test.json B3_FedProx macro-recall computed 0.996   paper 0.996
+  ok  seed 42 evaluation_test.json B4_Fuzzy macro-recall   computed 0.995   paper 0.995
+
+== fidelity: Decision-level rule-vs-policy fidelity on the ground-truth splits (tab:fidelity, text) -- PASS
+  ok  reeval_diad L1 fidelity                              computed 0.849   paper 0.849
+  ok  reeval_diad L1 rule acc                              computed 0.432   paper 0.432
+  ok  reeval_diad L1 policy acc                            computed 0.514   paper 0.514
+  ok  reeval_diad L2 fidelity                              computed 0.896   paper 0.896
+  ok  reeval_diad L2 rule acc                              computed 0.425   paper 0.425
+  ok  reeval_diad L2 policy acc                            computed 0.512   paper 0.512
+  ok  reeval_diad L3 fidelity                              computed 0.161   paper 0.161
+  ok  reeval_diad L3 rule acc                              computed 0.244   paper 0.244
+  ok  reeval_diad L3 policy acc                            computed 0.745   paper 0.745
+  ok  reeval_diad L4 fidelity                              computed 0.160   paper 0.160
+  ok  reeval_diad L4 rule acc                              computed 0.103   paper 0.103
+  ok  reeval_diad L4 policy acc                            computed 0.808   paper 0.808
+  ok  reeval_diad L5 fidelity                              computed 0.478   paper 0.478
+  ok  reeval_diad L5 rule acc                              computed 0.458   paper 0.458
+  ok  reeval_diad L5 policy acc                            computed 0.864   paper 0.864
+  ok  reeval_diad all windows fidelity                     computed 0.507   paper 0.507
+  ok  reeval_diad all windows rule acc                     computed 0.331   paper 0.331
+  ok  reeval_diad all windows policy acc                   computed 0.690   paper 0.690
+  ok  reeval_diad share of windows with a firing rule      computed 1.000   paper 1.000
+  ok  DIAD rule action RATE_LIMIT (text, %)                computed 2.0   paper 2.0
+  ok  DIAD rule action BLOCK (text, %)                     computed 74.6   paper 74.6
+  ok  reeval_cic L1 fidelity                               computed 0.717   paper 0.717
+  ok  reeval_cic L1 rule acc                               computed 0.717   paper 0.717
+  ok  reeval_cic L1 policy acc                             computed 0.977   paper 0.977
+  ok  reeval_cic L2 fidelity                               computed 0.795   paper 0.795
+  ok  reeval_cic L2 rule acc                               computed 0.795   paper 0.795
+  ok  reeval_cic L2 policy acc                             computed 0.998   paper 0.998
+  ok  reeval_cic L3 fidelity                               computed 0.359   paper 0.359
+  ok  reeval_cic L3 rule acc                               computed 0.359   paper 0.359
+  ok  reeval_cic L3 policy acc                             computed 0.982   paper 0.982
+  ok  reeval_cic L4 fidelity                               computed 0.817   paper 0.817
+  ok  reeval_cic L4 rule acc                               computed 0.806   paper 0.806
+  ok  reeval_cic L4 policy acc                             computed 0.961   paper 0.961
+  ok  reeval_cic L5 fidelity                               computed 0.665   paper 0.665
+  ok  reeval_cic L5 rule acc                               computed 0.667   paper 0.667
+  ok  reeval_cic L5 policy acc                             computed 0.998   paper 0.998
+  ok  reeval_cic all windows fidelity                      computed 0.668   paper 0.668
+  ok  reeval_cic all windows rule acc                      computed 0.667   paper 0.667
+  ok  reeval_cic all windows policy acc                    computed 0.984   paper 0.984
+  ok  reeval_cic share of windows with a firing rule       computed 1.000   paper 1.000
+  ok  CIC windows with rule action RATE_LIMIT              computed 0   paper 0
+
+== stability: Explanation stability and counterfactual consistency (tab:stability, sec:r11_stability text) -- PASS
+  ok  reeval_diad policy reproduced on every window        computed 1.000   paper 1.000
+  ok  reeval_diad fidelity without change = tab:fidelity   computed 0.507   paper 0.507
+  ok  reeval_diad eps=0.05 policy unchanged                computed 0.982   paper 0.982
+  ok  reeval_diad eps=0.05 rule unchanged                  computed 0.995   paper 0.995
+  ok  reeval_diad eps=0.05 fidelity after noise            computed 0.508   paper 0.508
+  ok  reeval_diad eps=0.1 policy unchanged                 computed 0.962   paper 0.962
+  ok  reeval_diad eps=0.1 rule unchanged                   computed 0.990   paper 0.990
+  ok  reeval_diad eps=0.1 fidelity after noise             computed 0.508   paper 0.508
+  ok  reeval_diad eps=0.2 policy unchanged                 computed 0.929   paper 0.929
+  ok  reeval_diad eps=0.2 rule unchanged                   computed 0.981   paper 0.981
+  ok  reeval_diad eps=0.2 fidelity after noise             computed 0.510   paper 0.510
+  ok  reeval_diad counterfactual cases                     computed 135678   paper 135678
+  ok  reeval_diad cf policy changed                        computed 0.426   paper 0.426
+  ok  reeval_diad cf policy kept action (text, %)          computed 57.4   paper 57.4
+  ok  reeval_diad cf policy follows rule                   computed 0.374   paper 0.374
+  ok  reeval_diad cf faithful cases                        computed 57685   paper 57685
+  ok  reeval_diad cf faithful follows rule                 computed 0.326   paper 0.326
+  ok  reeval_diad per-seed faithful follows min (text)     computed 0.27   paper 0.27
+  ok  reeval_diad per-seed faithful follows max (text)     computed 0.37   paper 0.37
+  ok  reeval_cic policy reproduced on every window         computed 1.000   paper 1.000
+  ok  reeval_cic fidelity without change = tab:fidelity    computed 0.668   paper 0.668
+  ok  reeval_cic eps=0.05 policy unchanged                 computed 0.998   paper 0.998
+  ok  reeval_cic eps=0.05 rule unchanged                   computed 1.000   paper 1.000
+  ok  reeval_cic eps=0.05 fidelity after noise             computed 0.668   paper 0.668
+  ok  reeval_cic eps=0.1 policy unchanged                  computed 0.997   paper 0.997
+  ok  reeval_cic eps=0.1 rule unchanged                    computed 1.000   paper 1.000
+  ok  reeval_cic eps=0.1 fidelity after noise              computed 0.668   paper 0.668
+  ok  reeval_cic eps=0.2 policy unchanged                  computed 0.990   paper 0.990
+  ok  reeval_cic eps=0.2 rule unchanged                    computed 1.000   paper 1.000
+  ok  reeval_cic eps=0.2 fidelity after noise              computed 0.669   paper 0.669
+  ok  reeval_cic counterfactual cases                      computed 126231   paper 126231
+  ok  reeval_cic cf policy changed                         computed 0.339   paper 0.339
+  ok  reeval_cic cf policy kept action (text, %)           computed 66.1   paper 66.1
+  ok  reeval_cic cf policy follows rule                    computed 0.263   paper 0.263
+  ok  reeval_cic cf faithful cases                         computed 86703   paper 86703
+  ok  reeval_cic cf faithful follows rule                  computed 0.202   paper 0.202
+  ok  reeval_cic per-seed faithful follows min (text)      computed 0.13   paper 0.13
+  ok  reeval_cic per-seed faithful follows max (text)      computed 0.32   paper 0.32
+  ok  largest state reproduction error (text)              computed 0.0015   paper 0.0015
+
+== variants: Matched B4 controls on the ground-truth splits (tab:variants, sec:r12_variants text) -- PASS
+  ok  reeval_diad rules macro-recall mean                  computed 0.728   paper 0.728
+  ok  reeval_diad rules macro-recall sd                    computed 0.010   paper 0.010
+  ok  reeval_diad rules BA                                 computed 0.793   paper 0.793
+  ok  reeval_diad rules FPR                                computed 0.381   paper 0.381
+  ok  reeval_diad rules FNR                                computed 0.034   paper 0.034
+  ok  reeval_diad nofuzzy macro-recall mean                computed 0.710   paper 0.710
+  ok  reeval_diad nofuzzy macro-recall sd                  computed 0.024   paper 0.024
+  ok  reeval_diad nofuzzy paired p vs rules                computed 0.44   paper 0.44
+  ok  reeval_diad nofuzzy BA                               computed 0.796   paper 0.796
+  ok  reeval_diad nofuzzy FPR                              computed 0.372   paper 0.372
+  ok  reeval_diad nofuzzy FNR                              computed 0.037   paper 0.037
+  ok  reeval_diad shuffled macro-recall mean               computed 0.714   paper 0.714
+  ok  reeval_diad shuffled macro-recall sd                 computed 0.026   paper 0.026
+  ok  reeval_diad shuffled paired p vs rules               computed 0.56   paper 0.56
+  ok  reeval_diad shuffled BA                              computed 0.796   paper 0.796
+  ok  reeval_diad shuffled FPR                             computed 0.370   paper 0.370
+  ok  reeval_diad shuffled FNR                             computed 0.037   paper 0.037
+  ok  reeval_diad random macro-recall mean                 computed 0.710   paper 0.710
+  ok  reeval_diad random macro-recall sd                   computed 0.026   paper 0.026
+  ok  reeval_diad random paired p vs rules                 computed 0.47   paper 0.47
+  ok  reeval_diad random BA                                computed 0.793   paper 0.793
+  ok  reeval_diad random FPR                               computed 0.380   paper 0.380
+  ok  reeval_diad random FNR                               computed 0.035   paper 0.035
+  ok  reeval_diad lookup macro-recall mean                 computed 0.684   paper 0.684
+  ok  reeval_diad lookup macro-recall sd                   computed 0.040   paper 0.040
+  ok  reeval_diad lookup paired p vs rules                 computed 0.22   paper 0.22
+  ok  reeval_diad lookup BA                                computed 0.790   paper 0.790
+  ok  reeval_diad lookup FPR                               computed 0.385   paper 0.385
+  ok  reeval_diad lookup FNR                               computed 0.035   paper 0.035
+  ok  reeval_diad noL9 macro-recall mean                   computed 0.687   paper 0.687
+  ok  reeval_diad noL9 macro-recall sd                     computed 0.023   paper 0.023
+  ok  reeval_diad noL9 paired p vs rules                   computed 0.10   paper 0.10
+  ok  reeval_diad noL9 BA                                  computed 0.793   paper 0.793
+  ok  reeval_diad noL9 FPR                                 computed 0.377   paper 0.377
+  ok  reeval_diad noL9 FNR                                 computed 0.037   paper 0.037
+  ok  reeval_diad full macro-recall mean                   computed 0.706   paper 0.706
+  ok  reeval_diad full macro-recall sd                     computed 0.025   paper 0.025
+  ok  reeval_diad full paired p vs rules                   computed 0.38   paper 0.38
+  ok  reeval_diad full BA                                  computed 0.791   paper 0.791
+  ok  reeval_diad full FPR                                 computed 0.383   paper 0.383
+  ok  reeval_diad full FNR                                 computed 0.034   paper 0.034
+  ok  reeval_diad link_only macro-recall mean              computed 0.693   paper 0.693
+  ok  reeval_diad link_only macro-recall sd                computed 0.025   paper 0.025
+  ok  reeval_diad link_only paired p vs rules              computed 0.19   paper 0.19
+  ok  reeval_diad link_only BA                             computed 0.780   paper 0.780
+  ok  reeval_diad link_only FPR                            computed 0.383   paper 0.383
+  ok  reeval_diad link_only FNR                            computed 0.056   paper 0.056
+  ok  reeval_diad pbrs macro-recall mean                   computed 0.707   paper 0.707
+  ok  reeval_diad pbrs macro-recall sd                     computed 0.021   paper 0.021
+  ok  reeval_diad pbrs paired p vs rules                   computed 0.35   paper 0.35
+  ok  reeval_diad pbrs BA                                  computed 0.793   paper 0.793
+  ok  reeval_diad pbrs FPR                                 computed 0.380   paper 0.380
+  ok  reeval_diad pbrs FNR                                 computed 0.035   paper 0.035
+  ok  reeval_diad scalar macro-recall mean                 computed 0.702   paper 0.702
+  ok  reeval_diad scalar macro-recall sd                   computed 0.042   paper 0.042
+  ok  reeval_diad scalar paired p vs rules                 computed 0.31   paper 0.31
+  ok  reeval_diad scalar BA                                computed 0.798   paper 0.798
+  ok  reeval_diad scalar FPR                               computed 0.365   paper 0.365
+  ok  reeval_diad scalar FNR                               computed 0.040   paper 0.040
+  ok  reeval_cic rules macro-recall mean                   computed 0.971   paper 0.971
+  ok  reeval_cic rules macro-recall sd                     computed 0.029   paper 0.029
+  ok  reeval_cic rules BA                                  computed 0.980   paper 0.980
+  ok  reeval_cic rules FPR                                 computed 0.011   paper 0.011
+  ok  reeval_cic rules FNR                                 computed 0.029   paper 0.029
+  ok  reeval_cic nofuzzy macro-recall mean                 computed 0.982   paper 0.982
+  ok  reeval_cic nofuzzy macro-recall sd                   computed 0.019   paper 0.019
+  ok  reeval_cic nofuzzy paired p vs rules                 computed 0.25   paper 0.25
+  ok  reeval_cic nofuzzy BA                                computed 0.985   paper 0.985
+  ok  reeval_cic nofuzzy FPR                               computed 0.011   paper 0.011
+  ok  reeval_cic nofuzzy FNR                               computed 0.019   paper 0.019
+  ok  reeval_cic shuffled macro-recall mean                computed 0.975   paper 0.975
+  ok  reeval_cic shuffled macro-recall sd                  computed 0.038   paper 0.038
+  ok  reeval_cic shuffled paired p vs rules                computed 0.73   paper 0.73
+  ok  reeval_cic shuffled BA                               computed 0.979   paper 0.979
+  ok  reeval_cic shuffled FPR                              computed 0.010   paper 0.010
+  ok  reeval_cic shuffled FNR                              computed 0.031   paper 0.031
+  ok  reeval_cic random macro-recall mean                  computed 0.979   paper 0.979
+  ok  reeval_cic random macro-recall sd                    computed 0.027   paper 0.027
+  ok  reeval_cic random paired p vs rules                  computed 0.25   paper 0.25
+  ok  reeval_cic random BA                                 computed 0.984   paper 0.984
+  ok  reeval_cic random FPR                                computed 0.005   paper 0.005
+  ok  reeval_cic random FNR                                computed 0.027   paper 0.027
+  ok  reeval_cic lookup macro-recall mean                  computed 0.969   paper 0.969
+  ok  reeval_cic lookup macro-recall sd                    computed 0.025   paper 0.025
+  ok  reeval_cic lookup paired p vs rules                  computed 0.74   paper 0.74
+  ok  reeval_cic lookup BA                                 computed 0.983   paper 0.983
+  ok  reeval_cic lookup FPR                                computed 0.006   paper 0.006
+  ok  reeval_cic lookup FNR                                computed 0.027   paper 0.027
+  ok  reeval_cic noL9 macro-recall mean                    computed 0.971   paper 0.971
+  ok  reeval_cic noL9 macro-recall sd                      computed 0.031   paper 0.031
+  ok  reeval_cic noL9 paired p vs rules                    computed 0.96   paper 0.96
+  ok  reeval_cic noL9 BA                                   computed 0.975   paper 0.975
+  ok  reeval_cic noL9 FPR                                  computed 0.016   paper 0.016
+  ok  reeval_cic noL9 FNR                                  computed 0.034   paper 0.034
+  ok  reeval_cic full macro-recall mean                    computed 0.961   paper 0.961
+  ok  reeval_cic full macro-recall sd                      computed 0.029   paper 0.029
+  ok  reeval_cic full paired p vs rules                    computed 0.49   paper 0.49
+  ok  reeval_cic full BA                                   computed 0.961   paper 0.961
+  ok  reeval_cic full FPR                                  computed 0.043   paper 0.043
+  ok  reeval_cic full FNR                                  computed 0.035   paper 0.035
+  ok  reeval_cic link_only macro-recall mean               computed 0.977   paper 0.977
+  ok  reeval_cic link_only macro-recall sd                 computed 0.031   paper 0.031
+  ok  reeval_cic link_only paired p vs rules               computed 0.46   paper 0.46
+  ok  reeval_cic link_only BA                              computed 0.982   paper 0.982
+  ok  reeval_cic link_only FPR                             computed 0.005   paper 0.005
+  ok  reeval_cic link_only FNR                             computed 0.030   paper 0.030
+  ok  reeval_cic pbrs macro-recall mean                    computed 0.977   paper 0.977
+  ok  reeval_cic pbrs macro-recall sd                      computed 0.021   paper 0.021
+  ok  reeval_cic pbrs paired p vs rules                    computed 0.40   paper 0.40
+  ok  reeval_cic pbrs BA                                   computed 0.984   paper 0.984
+  ok  reeval_cic pbrs FPR                                  computed 0.009   paper 0.009
+  ok  reeval_cic pbrs FNR                                  computed 0.022   paper 0.022
+  ok  reeval_cic scalar macro-recall mean                  computed 0.988   paper 0.988
+  ok  reeval_cic scalar macro-recall sd                    computed 0.006   paper 0.006
+  ok  reeval_cic scalar paired p vs rules                  computed 0.33   paper 0.33
+  ok  reeval_cic scalar BA                                 computed 0.988   paper 0.988
+  ok  reeval_cic scalar FPR                                computed 0.013   paper 0.013
+  ok  reeval_cic scalar FNR                                computed 0.010   paper 0.010
+  ok  DIAD noL9 macro-recall p (text)                      computed 0.105   paper 0.105
+  ok  DIAD noL9 lower on every seed (text)                 computed 1   paper 1
+  ok  DIAD scalar BA paired p (text)                       computed 0.021   paper 0.021
+  ok  DIAD scalar BA Holm-adjusted p (text)                computed 0.19   paper 0.19
+  ok  smallest Holm-adjusted p, macro-recall/BA (caption)  computed 0.19   paper 0.19
+  ok  reeval_diad max |change| nofuzzy/shuffled/random (text) computed 0.019   paper 0.019
+  ok  reeval_cic max |change| nofuzzy/shuffled/random (text) computed 0.011   paper 0.011
+  ok  DIAD random macro-recall p (text)                    computed 0.47   paper 0.47
+  ok  DIAD lookup lower on 2 of 3 seeds (text)             computed 2   paper 2
+
+== compute: Absolute compute costs quoted in limitation L5 (experiments/compute_profile.json) -- PASS
+  ok  detector parameters                                  computed 127107   paper 127107
+  ok  detector KiB                                         computed 497   paper 497
+  ok  DQN parameters                                       computed 14147   paper 14147
+  ok  DQN KiB                                              computed 55   paper 55
+  ok  communication per round KiB                          computed 553   paper 553
+  ok  rule mining min s/link                               computed 0.1   paper 0.1
+  ok  rule mining max s/link                               computed 0.6   paper 0.6
+  ok  rule inference min ms/transition                     computed 0.005   paper 0.005
+  ok  rule inference max ms/transition                     computed 0.013   paper 0.013
+  ok  reeval_diad CPU decision ms                          computed 2.0   paper 2.0
+  ok  reeval_diad CPU detector ms                          computed 1.9   paper 1.9
+  ok  reeval_diad CPU DQN ms                               computed 0.04   paper 0.04
+  ok  reeval_diad GPU batch-1 not faster than CPU         
+  ok  reeval_cic CPU decision ms                           computed 2.0   paper 2.0
+  ok  reeval_cic CPU detector ms                           computed 1.9   paper 1.9
+  ok  reeval_cic CPU DQN ms                                computed 0.05   paper 0.05
+  ok  reeval_cic GPU batch-1 not faster than CPU          
+  ok  CPU throughput min (x100 windows/s)                  computed 52   paper 52
+  ok  CPU throughput max (x100)                            computed 58   paper 58
+  ok  GPU throughput min (x1000 windows/s)                 computed 46   paper 46
+  ok  GPU throughput max (x1000)                           computed 51   paper 51
+  ok  peak GPU memory GB                                   computed 1.1   paper 1.1
+
+ALL TABLES MATCH (21 table group(s) checked)

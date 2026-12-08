@@ -3,8 +3,8 @@
 Code and processed results for the manuscript
 
 > Fadel, A. H., Karimpour, J., and Salmanian, Z.
-> *Fuzzy Rule-Guided Exploration for Multi-Objective Federated Deep Reinforcement
-> Learning in SDN-IoT Intrusion Detection.* Manuscript under review (MDPI), 2026.
+> *Fuzzy Rule-Guided Federated Deep Q-Learning with a Multi-Component Security
+> Reward for SDN-IoT Intrusion Response.* Manuscript under review (MDPI), 2026.
 
 ```
 scripts/       training, evaluation, preprocessing, ablation and analysis code

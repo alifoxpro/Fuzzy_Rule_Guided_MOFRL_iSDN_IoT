@@ -1,0 +1,31 @@
+\begin{table*}[!htbp]
+\centering
+\caption{Matched B4 controls on the ground-truth TEST splits. Every variant restarts from the same
+B3 (FedProx) models of the seed and retrains phase B4 for the same number of rounds; only the B4
+reward or rule base differs. Mean $\pm$ standard deviation over seeds $\{42, 123, 2026\}$; $p$:
+two-sided paired $t$-test against the matched baseline (pairs $=$ seeds, $n=3$), unadjusted; after
+Holm correction over the nine comparisons per dataset and metric, no difference in macro-recall or BA is
+significant (smallest adjusted $p = 0.19$). Source:
+\texttt{experiments/variants\_summary.json} (\texttt{scripts/reeval\_diad/summarise\_variants.py}).}\label{tab:variants}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lcccccccccc@{}}
+\toprule
+& \multicolumn{5}{c}{\textbf{DIAD2024 (capture-disjoint)}} & \multicolumn{5}{c}{\textbf{CICIoT2023 (by part file)}} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-11}
+\textbf{B4 variant} & \textbf{Macro-recall} & $p$ & \textbf{BA} & \textbf{FPR} & \textbf{FNR} & \textbf{Macro-recall} & $p$ & \textbf{BA} & \textbf{FPR} & \textbf{FNR} \\
+\midrule
+rules (matched B4) & $0.728{\pm}0.010$ & --- & $0.793$ & $0.381$ & $0.034$ & $0.971{\pm}0.029$ & --- & $0.980$ & $0.011$ & $0.029$ \\
+\midrule
+no rule bonus ($\lambda=0$) & $0.710{\pm}0.024$ & $0.44$ & $0.796$ & $0.372$ & $0.037$ & $0.982{\pm}0.019$ & $0.25$ & $0.985$ & $0.011$ & $0.019$ \\
+shuffled consequents & $0.714{\pm}0.026$ & $0.56$ & $0.796$ & $0.370$ & $0.037$ & $0.975{\pm}0.038$ & $0.73$ & $0.979$ & $0.010$ & $0.031$ \\
+random rules & $0.710{\pm}0.026$ & $0.47$ & $0.793$ & $0.380$ & $0.035$ & $0.979{\pm}0.027$ & $0.25$ & $0.984$ & $0.005$ & $0.027$ \\
+crisp lookup (non-fuzzy) & $0.684{\pm}0.040$ & $0.22$ & $0.790$ & $0.385$ & $0.035$ & $0.969{\pm}0.025$ & $0.74$ & $0.983$ & $0.006$ & $0.027$ \\
+rules mined without L9 & $0.687{\pm}0.023$ & $0.10$ & $0.793$ & $0.377$ & $0.037$ & $0.971{\pm}0.031$ & $0.96$ & $0.975$ & $0.016$ & $0.034$ \\
+rules + active $R_{\text{link}}$ & $0.706{\pm}0.025$ & $0.38$ & $0.791$ & $0.383$ & $0.034$ & $0.961{\pm}0.029$ & $0.49$ & $0.961$ & $0.043$ & $0.035$ \\
+$R_{\text{link}}$ only ($\lambda=0$) & $0.693{\pm}0.025$ & $0.19$ & $0.780$ & $0.383$ & $0.056$ & $0.977{\pm}0.031$ & $0.46$ & $0.982$ & $0.005$ & $0.030$ \\
+PBRS instead of $R_{\text{fuzzy}}$ & $0.707{\pm}0.021$ & $0.35$ & $0.793$ & $0.380$ & $0.035$ & $0.977{\pm}0.021$ & $0.40$ & $0.984$ & $0.009$ & $0.022$ \\
+scalar reward ($\lambda=\mu=0$) & $0.702{\pm}0.042$ & $0.31$ & $0.798$ & $0.365$ & $0.040$ & $0.988{\pm}0.006$ & $0.33$ & $0.988$ & $0.013$ & $0.010$ \\
+\bottomrule
+\end{tabular}
+\end{table*}

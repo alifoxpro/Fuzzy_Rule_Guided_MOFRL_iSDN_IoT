@@ -1,8 +1,7 @@
 # Reproducibility guide
 
-This repository accompanies the manuscript *"Fuzzy Rule-Guided Exploration for
-Multi-Objective Federated Deep Reinforcement Learning in SDN-IoT Intrusion
-Detection"*. It contains the training and evaluation code (`scripts/`) and the
+This repository accompanies the manuscript *"Fuzzy Rule-Guided Federated Deep Q-Learning with a Multi-Component Security
+Reward for SDN-IoT Intrusion Response"*. It contains the training and evaluation code (`scripts/`) and the
 processed result files written by that code (`experiments/`), from which every
 results table of the manuscript can be recomputed.
 
@@ -18,8 +17,12 @@ The script rebuilds each table from `experiments/` and compares every cell with
 the value printed in the manuscript, at the manuscript's precision. Its output for
 this release is saved in
 [`scripts/reproduce/verification_report.txt`](scripts/reproduce/verification_report.txt):
-**all 494 values reproduce** (`ALL TABLES MATCH`): 460 cells of the 12 results tables
-and 34 derived numbers quoted in the text (group `text`). Section 3
+**all 1059 values reproduce** (`ALL TABLES MATCH`, 21 check groups): the cells of the
+results tables, the derived numbers quoted in the text (group `text`), the per-run
+rule-activity table (`fuzzy_activity`), the realised client partition
+(`role_partition`), the ground-truth DIAD2024 and CICIoT2023 tables (`gt_diad`, `gt_cic`) and the decision-level rule fidelity (`fidelity`, from `scripts/reeval_diad/fidelity.py`), the stability and counterfactual consistency of the rule explanation (`stability`, from `scripts/reeval_diad/stability.py`; run with `scripts/reeval_diad/run_stability.ps1`), the matched B4 controls (`variants`) and the compute costs (`compute`).
+`python scripts/reproduce/make_checksums.py --check` confirms the SHA-256 of every
+result file against `experiments/CHECKSUMS.sha256`. Section 3
 lists the result files that were completed or re-evaluated for this release.
 
 ## 2. Where each table comes from
@@ -38,10 +41,19 @@ lists the result files that were completed or re-evaluated for this release.
 | Record-level test split (`tab:rls_test`, `tab:rls_balanced`, `tab:rls_l9_mitigation`) | `results_StrategyB_rls/{dataset}/evaluation_on_test.json`; CICIoT2023 B2/B3 from `evaluation_on_test_reevaluated.json`; CICIoT2023 pre-mitigation B4 from `results_StrategyB_rls_noL9_eps/ciciot2023/evaluation_on_test.json` | `scripts/training/evaluate_on_test_legacy.py` (50-episode evaluator used for these tables) |
 | Five-seed replication (`tab:multiseed`) | `results_StrategyB` (42), `_s123`, `_s2026` (CICIoT2023) / `_seed_2026` (DIAD2024), `_seed_7`, `_seed_314` | training script with `--seed` |
 | λ-sensitivity figure (`fig:lambda_sensitivity`) | CICIoT2023: the four λ-table runs; DIAD2024: the μ = 0.10 runs of the (λ, μ) sweep | `scripts/charts/plot_lambda_sensitivity.py` |
+| Rule bonus active/inactive per run (`tab:fuzzy_activity`) | `history.fuzzy_reward_avg` in each run's `fuzzy_retrain/results.json` (constant -0.05 = no rule fired) | computed in `verify_paper_tables.py` |
+| Client partition (`tab:role_partition`) | `partition/{dataset}_distribution_report.json` | `scripts/data/split_and_visualize.py` |
+| Ground-truth DIAD2024 (`tab:gt_diad`, `tab:gt_diad_links`, calibration, run-level tests) | `reeval_diad/paper_tables_gt.json` (from `reeval_diad/seed_*/evaluation_test.json`, `reeval_diad/data`, `reeval_diad/detectors`) | `scripts/reeval_diad/run_reeval_diad.ps1`, then `scripts/reeval_diad/paper_tables_gt.py` |
+| Ground-truth CICIoT2023, split by part file (`tab:gt_cic`, calibration, run-level tests, seed-42 re-run) | `reeval_cic/paper_tables_gt.json` (from `reeval_cic/seed_*/evaluation_test*.json`, `reeval_cic/data`, `reeval_cic/detectors`) | `scripts/reeval_cic/run_reeval_cic.ps1` (runs all stages, including `paper_tables_gt.py`) |
 | Ablation cells (`tab:ablation_6cell`) | `results_StrategyB_cell_a_scalar`, `_cell_b_mosar_only`, `_cell_d_mosar_afras`, `results_StrategyB`, `_pbrs` | `scripts/ablations/run_major_revision_queue.py`, `run_tier3_queue.py` |
+| Decision-level rule fidelity (`tab:fidelity`) | `reeval_{diad,cic}/fidelity.json` | `scripts/reeval_diad/fidelity.py` |
+| Stability and counterfactual consistency of the rule explanation (`tab:stability`) | `reeval_{diad,cic}/stability.json` | `scripts/reeval_diad/stability.py` (run both datasets with `scripts/reeval_diad/run_stability.ps1`; no training) |
+| Matched B4 controls, 10 configurations x 3 seeds x 2 datasets (`tab:variants`) | `reeval_{diad,cic}/seed_*/variants/<variant>/evaluation_test.json`, summary `variants_summary.json` | `scripts/reeval_diad/run_variants.ps1` -> `run_variant.py`, then `summarise_variants.py` |
+| Absolute compute costs (limitation L5) | `compute_profile.json` | `scripts/reeval_diad/profile_compute.py` |
 
-Model checkpoints (`*.pt`), Mamba embedding caches (`*.npy`) and the datasets are
-not included. The datasets are public: CICIoT2023
+Model checkpoints (`*.pt`), Mamba embedding caches (`*.npy`), the processed
+ground-truth windows (`reeval_*/data/*.npz`, rebuilt by `scripts/reeval_diad/build_dataset.py` and
+`scripts/reeval_cic/build_dataset_cic.py`) and the datasets are not included. The datasets are public: CICIoT2023
 (<https://www.unb.ca/cic/datasets/iotdataset-2023.html>) and CIC IoT-DIAD 2024
 (<https://www.unb.ca/cic/datasets/iot-diad-2024.html>); `scripts/data/` contains
 the preprocessing and record-level split scripts.
@@ -102,3 +114,33 @@ read correctly:
 7. **λ = 0.25 row of the λ ablation** comes from `results_StrategyB_mini_lam0.25`,
    a B4-only retraining (3 rounds × 2 local episodes) from the canonical B1–B3
    checkpoints; the other rows are full 30-round runs.
+8. **Reference labels.** In `SDNEnvironmentB` (main pipeline and
+   `evaluate_on_test_legacy.py`) the reference severity of each window is the arg-max
+   of the Mamba detector softmax, not the dataset label. All Strategy B MSR/FPR/FNR
+   values in the main tables therefore measure agreement with the detector. Strategy A
+   uses the dataset label of the last record of each window. The ground-truth,
+   capture-disjoint re-evaluation (`scripts/reeval_diad/`, DIAD2024, 3 seeds) uses the
+   dataset labels and is reported separately in the manuscript, as is the ground-truth
+   CICIoT2023 re-evaluation (`scripts/reeval_cic/`, split by part file, record-level, 3 seeds).
+9. **Severity labels** come from the attack-family folder of each file
+   (`scripts/data/split_and_visualize.py`): DDoS/Mirai = High, DoS = Medium,
+   Recon/Benign = Low. Unknown labels now raise an error instead of defaulting to Low.
+10. **Why rules did not fire** (note 2): in the main pipeline the rules are fitted on
+   scaled window means but matched against unscaled feature values. The ground-truth
+   re-evaluation mines and matches them on the same scaled features (firing rate 100%).
+11. **Rule mining** runs once per client in phase B0, on training windows labelled with
+   the detector's prediction; it does not use agent transitions.
+12. **`service_availability`** in the result files equals 1 - FPR (specificity); it is
+   not a measured availability. New runs also write it as `specificity`.
+13. **Feature selection.** The 14 features (`data/unified_selected_14.json`) were
+   chosen by a SHAP/LIME consensus on the full datasets, before any split.
+14. **Partition.** The five clients are a synthetic split by severity proportions
+   (`scripts/data/split_and_visualize.py`); there is no topology-based lookup table.
+15. **CICIoT2023 ground truth.** The merged CSV files have no capture IDs, so the split is by
+   part file (118/25/26 files) and is record-level; the detector alone reaches macro-recall
+   0.999, which suggests near-duplicate records across splits. Seed 42 was trained twice
+   with identical code, data and seed (GPU training is not bit-deterministic): the first run
+   is kept as `reeval_cic/seed_42/evaluation_test_original_2026-11-18.json` and differs by up
+   to 9 pp in the federated phases. `scripts/reeval_diad/train_agents.py` now skips a phase
+   whose `results.json` exists, and `run_reeval_cic.ps1` skips seeds that are already evaluated.
+16. **Matched controls.** `run_variant.py` restarts every control from the same B3 (FedProx) models of a seed and retrains only phase B4. The neighbour term is computed only when `ACTIVE_NEIGHBOR = True`, which is set by the `full` and `link_only` controls; every other run keeps `R_link = 0` (note 1). The `random` and `lookup` controls were added after the first eight controls were known (manuscript limitation L14).

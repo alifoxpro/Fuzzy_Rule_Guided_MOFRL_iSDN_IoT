@@ -1,0 +1,56 @@
+[
+  {
+    "rule_id": 0,
+    "antecedents": [
+      [
+        "pkt_len_variance",
+        "Low"
+      ],
+      [
+        "flow_duration",
+        "Low"
+      ]
+    ],
+    "consequent": "BLOCK",
+    "consequent_action": 2,
+    "confidence": 1.0,
+    "support": 2853,
+    "cell_id": 0
+  },
+  {
+    "rule_id": 1,
+    "antecedents": [
+      [
+        "pkt_len_variance",
+        "Low"
+      ],
+      [
+        "flow_duration",
+        "Low"
+      ]
+    ],
+    "consequent": "RATE_LIMIT",
+    "consequent_action": 1,
+    "confidence": 1.0,
+    "support": 2661,
+    "cell_id": 17
+  },
+  {
+    "rule_id": 2,
+    "antecedents": [
+      [
+        "pkt_len_variance",
+        "High"
+      ],
+      [
+        "flow_duration",
+        "High"
+      ]
+    ],
+    "consequent": "ALLOW",
+    "consequent_action": 0,
+    "confidence": 1.0,
+    "support": 2945,
+    "cell_id": 49
+  }
+]

@@ -106,7 +106,10 @@ def split_one_link(csv_path: Path, out_dir: Path, seed: int) -> dict:
     df[feature_cols] = df[feature_cols].fillna(0.0)
 
     # ---- Map severity to integer labels ------------------------------------
-    df['label'] = df['severity'].map(SEV_MAP).fillna(2).astype(np.int64)
+    unknown = sorted(set(df['severity'].unique()) - set(SEV_MAP))
+    if unknown:  # never default an unknown label to Low (assessment C01)
+        raise ValueError(f'unknown severity labels: {unknown}')
+    df['label'] = df['severity'].map(SEV_MAP).astype(np.int64)
 
     # ---- Class counts (before split) ---------------------------------------
     class_before = df['label'].value_counts().to_dict()

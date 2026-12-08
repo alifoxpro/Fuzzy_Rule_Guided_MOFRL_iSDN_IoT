@@ -1,0 +1,62 @@
+[
+  {
+    "rule_id": 0,
+    "antecedents": [
+      [
+        "pkt_len_variance",
+        "Low"
+      ],
+      [
+        "ack_flag_count",
+        "Low"
+      ]
+    ],
+    "consequent": "BLOCK",
+    "consequent_action": 2,
+    "confidence": 1.0,
+    "support": 4651,
+    "cell_id": 3,
+    "priority": 12.667578770457832,
+    "rank": 1
+  },
+  {
+    "rule_id": 1,
+    "antecedents": [
+      [
+        "pkt_len_variance",
+        "Low"
+      ],
+      [
+        "ack_flag_count",
+        "Low"
+      ]
+    ],
+    "consequent": "RATE_LIMIT",
+    "consequent_action": 1,
+    "confidence": 1.0,
+    "support": 4550,
+    "cell_id": 12,
+    "priority": 8.423102268016642,
+    "rank": 2
+  },
+  {
+    "rule_id": 2,
+    "antecedents": [
+      [
+        "pkt_len_variance",
+        "High"
+      ],
+      [
+        "ack_flag_count",
+        "High"
+      ]
+    ],
+    "consequent": "ALLOW",
+    "consequent_action": 0,
+    "confidence": 1.0,
+    "support": 4215,
+    "cell_id": 45,
+    "priority": 6.677313672176959,
+    "rank": 3
+  }
+]
